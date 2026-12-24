@@ -1,0 +1,18 @@
+[package]
+name = "chronos-atlas"
+version = "2.0.0"
+description = "Dig through 4.5 billion years of history on an interactive globe."
+license = "GPL-3.0-or-later"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+# The pictures are already compressed, so the default asset compression is left out.
+[dependencies]
+tauri = { version = "2", default-features = false, features = ["wry", "common-controls-v6", "dynamic-acl", "x11"] }
+tauri-plugin-opener = "2"
+
+[profile.release]
+strip = true
+lto = "thin"

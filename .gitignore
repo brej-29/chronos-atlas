@@ -5,3 +5,6 @@ dist/
 src-tauri/target/
 src-tauri/gen/
 .cache/
+dist-desktop/
+.wrangler/
+*.log

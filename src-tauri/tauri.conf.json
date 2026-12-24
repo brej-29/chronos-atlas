@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Chronos Atlas",
+  "version": "2.0.0",
+  "identifier": "io.github.brej29.chronosatlas",
+  "build": { "frontendDist": "../dist-desktop", "beforeBuildCommand": "npm run build:desktop" },
+  "app": {
+    "windows": [{ "title": "Chronos Atlas", "width": 1380, "height": 860, "minWidth": 380, "minHeight": 560, "center": true, "backgroundColor": "#0B2E4A" }],
+    "security": { "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost https://en.wikipedia.org" }
+  },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.ico", "icons/icon.icns"], "category": "Education", "copyright": "GPL-3.0", "shortDescription": "Interactive history atlas", "windows": { "nsis": { "installMode": "currentUser" } } }
+}

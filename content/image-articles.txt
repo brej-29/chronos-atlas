@@ -1,0 +1,188 @@
+earth-forms|Kīlauea
+cambrian|Anomalocaris;Opabinia
+out-of-africa|Skhul and Qafzeh hominins;Skhul 5
+sulawesi-pig|Celebes warty pig;Caves in the Maros-Pangkep karst
+bone-flute|Hohle Fels;Geissenklösterle
+farming-begins|Emmer;Einkorn wheat
+horses|Przewalski's horse
+uruk|Mask of Warka;White Temple and ziggurat
+sargon|Victory Stele of Naram-Sin;Akkadian royal inscription
+minoans|Knossos;Bull-Leaping Fresco
+sinuhe|Papyrus;Ostracon
+olmec|Olmec colossal heads
+bronze-collapse|Medinet Habu;Sea Peoples
+phoenicians|Ahiram sarcophagus;Byblos
+zhou|Da He ding;Western Zhou
+david-jerusalem|Tel Dan Stele;City of David
+roman-republic|Roman Forum;Curia Julia
+socrates|The Death of Socrates
+yayoi|Dōtaku;Yoshinogari site
+augustus-empire|Augustus of Prima Porta;Ara Pacis
+cai-lun-paper|Cai Lun;Papermaking
+gupta|Iron pillar of Delhi;Chandragupta II
+srivijaya|Muaro Jambi Temple Compounds;Candi of Muara Takus
+iceland-althing|Þingvellir
+hastings|Bayeux Tapestry
+dom-it-2|Archiginnasio of Bologna
+mali-constitution|Kora (instrument);Griot
+mongol-pax|Karakorum;Erdene Zuu Monastery
+ottoman-founding|Osman I
+swahili-kilwa|Great Mosque of Kilwa;Kilwa Kisiwani
+black-death|The Triumph of Death;Danse Macabre
+dom-pl-1|Collegium Maius, Kraków
+medici|Lorenzo de' Medici;Palazzo Medici Riccardi
+dom-my-2|Malacca Sultanate Palace Museum;A Famosa
+zheng-he|Chinese treasure ship;Zheng He
+inca|Sacsayhuamán;Ollantaytambo
+hangul-korea|Hunminjeongeum Haerye;Sejong the Great
+dom-uae-2|Dhow
+luther|Martin Luther
+dom-ru-1|Ivan the Terrible;Saint Basil's Cathedral
+dom-nl-1|William the Silent
+gregorian|Pope Gregory XIII;Christopher Clavius
+kepler|Johannes Kepler
+qing|Kangxi Emperor
+royal-society|Micrographia;Robert Hooke
+dom-uk-3|Anne, Queen of Great Britain
+dom-cuba-1|Trinidad, Cuba;Manaca Iznaga
+dom-it-4|Alessandro Volta
+abolition-uk|Olaudah Equiano;William Wilberforce
+dom-de-3|Bavarian Ludwig Railway;Friedrich List
+liberia|Joseph Jenkins Roberts;Monrovia
+red-cross|Henry Dunant
+dom-pl-3|Manufaktura;Izrael Poznański Palace
+dom-nz-2|Dunedin (1874 ship);William Soltau Davidson
+picasso|Pablo Picasso
+poles|Roald Amundsen
+dom-us-3|King Oliver;Original Dixieland Jass Band
+turkey-republic|Mustafa Kemal Atatürk;Anıtkabir
+dom-de-4|Werner Heisenberg
+dom-in-4|C. V. Raman
+bretton-woods|Mount Washington Hotel;Bretton Woods Conference
+cold-war|Berlin Wall;Checkpoint Charlie
+transistor-1947|Point-contact transistor;Transistor
+rock-roll|Elvis Presley;Chuck Berry
+dom-us-5|Robert Noyce;Traitorous eight
+cultural-revolution|Quotations from Chairman Mao Tse-tung;Red Guards
+green-revolution|Norman Borlaug
+oil-crisis|Filling station;Oil platform
+hip-hop|1520 Sedgwick Avenue;DJ Kool Herc
+dom-es-5|Adolfo Suárez;Palacio de las Cortes, Madrid
+dom-au-4|Cochlear implant
+dom-pl-5|Lech Wałęsa;Monument to the Fallen Shipyard Workers of 1970
+smallpox-end|Bifurcated needle;Smallpox vaccine
+dom-ca-5|Pierre Trudeau;Parliament Hill
+dom-nz-5|Haka;Wharenui
+ussr-end|Mikhail Gorbachev;1991 Soviet coup attempt
+dom-de-5|MP3 player;Karlheinz Brandenburg
+dom-pal-5|Oslo I Accord;Yasser Arafat
+harry-potter|J. K. Rowling;London King's Cross railway station
+iphone|IPhone (1st generation);Steve Jobs
+bitcoin|Bitcoin ATM;Mining rig
+paris-climate|Wind farm;Wind power;Solar power
+gravitational-waves|LIGO;Virgo interferometer
+alphago|Go (game);Lee Sedol
+climate-strikes|Greta Thunberg
+dom-uae-5|H-IIA;Hope (spacecraft)
+ukraine-war|Volodymyr Zelenskyy;Battle of Kyiv (2022)
+c:AD|Santa Coloma d'Andorra;Sant Joan de Caselles;Escaldes–Engordany
+c:BS|Exuma;Nassau, Bahamas
+c:BF|Cascades of Karfiguéla;Grand Mosque of Bobo-Dioulasso
+c:CI|Grand-Bassam;Yamoussoukro;Abidjan
+c:DO|Alcázar de Colón;Santo Domingo
+c:FJ|Mamanuca Islands;Suva
+c:GA|Lopé National Park;Libreville
+c:KI|South Tarawa;Kiritimati
+c:KW|Kuwait City;Failaka Island
+c:LV|Riga;Turaida Castle
+c:NR|Yaren District;Anibare Bay
+c:MK|Ohrid;Lake Ohrid
+c:OM|Nizwa Fort;Muscat
+c:PA|Casco Viejo, Panama;Panama City
+c:QA|Souq Waqif;Doha
+c:RW|Mountain gorilla;Kigali
+c:SA|Hegra (Mada'in Salih);Diriyah;Riyadh
+c:SK|Spiš Castle;Bratislava Castle;Bratislava
+c:MY|Batu Caves;Kuala Lumpur
+c:TW|Taroko National Park;Taipei
+islam|Birmingham Quran manuscript;Great Mosque of Mecca
+columbus-1492|Santa María (ship);Christopher Columbus
+homo-sapiens|Jebel Irhoud;Omo remains
+dogs|Wolf
+palmares|Zumbi;Zumbi dos Palmares
+caral|Caral–Supe civilization;Sacred City of Caral-Supe
+dinosaurs-end|Tyrannosaurus;Cretaceous–Paleogene extinction event
+indus|Mohenjo-daro
+songhai|Tomb of Askia
+coins|Croeseid;Electrum
+cook|James Cook
+germany-unification|Otto von Bismarck
+jamestown|Jamestown Settlement;Pocahontas
+asante|Golden Stool;Kente cloth
+lisbon|Praça do Comércio;Carmo Convent (Lisbon)
+islamic-expansion|Umayyad Mosque
+great-oxidation|Banded iron formation
+tambora|Mount Tambora
+toba|Lake Toba
+sepoy|Rani of Jhansi;The Residency, Lucknow
+mechanical-clock|Salisbury Cathedral clock;Prague astronomical clock
+dom-in-3|Chhatrapati Shivaji Terminus;Darjeeling Himalayan Railway
+first-tools|Oldowan;Stone tool
+neanderthals-end|Neanderthal;La Chapelle-aux-Saints 1
+slave-trade|Elmina Castle;Door of No Return
+wheel|Ljubljana Marshes Wheel;Standard of Ur
+seismoscope|Zhang Heng
+mercator|Gerardus Mercator
+tibet-songtsen|Jokhang;Potala Palace
+hansa|Holstentor
+oxford|Radcliffe Camera;Merton College, Oxford
+blombos|Blombos Cave;Ochre
+ghana-empire|Oualata;Akan goldweights
+copper|Ötzi
+last-glacial-max|Woolly mammoth
+climate-42|Tassili n'Ajjer
+trail-of-tears|John Ross (Cherokee chief)
+younger-dryas|Dryas octopetala
+antonine-plague|Marcus Aurelius
+bantu|Bantu peoples;Great Lakes Bantu languages
+black-hole|File:Black hole - Messier 87 crop max res.jpg
+chatgpt|File:Cern datacenter.jpg
+dom-cuba-2|File:Carlos Manuel de Cespedes y del Castillo.jpg
+dom-it-3|File:Venezia Ducato 1400.jpg
+dom-nl-4|File:Port of Rotterdam, 2012.jpg
+dom-uae-3|File:Gulf Offshore Platform.jpg
+dom-tw-5|File:Wild-lily-movement.jpg
+dom-tw-3|File:臺中車站.jpg
+dom-gr-2|File:BMC 193.jpg
+dom-ca-4|File:C. H. Best and F. G. Banting ca. 1924 Insulin P10103 0001.jpg
+fall-of-rome|File:Cole Thomas The Course of Empire Destruction 1836.jpg
+ford|File:Ford assembly line - 1913 (restored).jpg
+granada|File:La Rendición de Granada - Pradilla.jpg
+eyeglasses|File:Tommaso da modena, ritratti di domenicani (Ugo di Provenza) 1352 150cm, treviso, ex convento di san niccolò, sala del capitolo.jpg
+india-independence|File:Lord Mountbatten swears in Jawaharlal Nehru as the first Prime Minister of free India on Aug 15, 1947.jpg
+iron-africa|File:Nok sculpture Louvre 70-1998-11-1.jpg
+lapita|File:"Prehistoric pottery from the island of Taumako".jpg
+silk-road|File:Caravane sur la Route de la soie - Atlas catalan.jpg
+wright-brothers|File:First flight2.jpg
+personal-computer|File:Apple II typical configuration 1977.png
+world-wide-web|File:The world’s first web server, exhibited at CERN in Geneva. DSC03299.jpg
+panama|File:Agua Clara Locks 09 2019 0822.jpg
+photograph|File:View from the Window at Le Gras, Joseph Nicéphore Niépce.jpg
+renaissance-florence|File:Dome of Santa Maria del Fiore, Florence, Italy.jpg
+writing|File:P1150884 Louvre Uruk III tablette écriture précunéiforme AO19936 rwk.jpg
+wine|File:Georgian Kvevri.jpg
+uae-union-1971|File:Khalifa and Zayed Al Nahyan.jpg
+singapore-independence|File:Prime Minister Lee Kuan Yew of Singapore Making a Toast at a State Dinner Held in His Honor, 1975.jpg
+haiti|File:Général Toussaint Louverture.jpg
+rwanda|File:Kigali Genocide Memorial (6817416143).jpg
+c:CU|File:El Capitolio Havana Cuba.jpg
+c:GN|File:Fouta Djallon (14582291826).jpg
+c:WS|File:Samoa waterfall scenery.jpg
+c:DJ|File:DjiboutiLacAssal.jpg
+c:BI|File:Bujumbura Burundi Lac Tanganyika 13.jpg
+c:MW|File:Nkhata Bay, Malawi.jpg
+c:SB|File:Medium shot of idyllic villages beach near Auki, the capital of Malaita. (10702263414).jpg
+great-dying|File:Lystrosaurus BW.jpg
+copernicus-heliocentric|File:Jan Matejko-Astronomer Copernicus-Conversation with God.jpg
+dolly|File:Dollyscotland (crop).jpg
+eight-billion|File:Crowd in street.jpg

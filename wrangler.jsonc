@@ -1,0 +1,6 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "chronos-atlas",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./dist" }
+}
