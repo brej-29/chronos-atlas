@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chronos Atlas — World History &amp; Science Interactive Map</title>
+  <meta name="description" content="Explore documented human history and scientific breakthroughs across time on an interactive 3D globe and flat world atlas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- FULL-BLEED INTERACTIVE MAP CANVAS -->
+  <div class="map-stage">
+    <canvas id="atlas-canvas" aria-label="Interactive world history and science map"></canvas>
+  </div>
+
+  <!-- TOP NAVIGATION HUD -->
+  <header class="top-hud">
+    <div class="brand-pill glass">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3.6 9h16.8M3.6 15h16.8"></path>
+          <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">Chronos Atlas</div>
+        <div class="brand-subtitle">History &amp; Science</div>
+      </div>
+    </div>
+
+    <nav class="aspect-switcher glass" aria-label="Knowledge aspect filter">
+      <button class="aspect-btn active" data-aspect="both" title="Show both History and Science">
+        All
+      </button>
+      <button class="aspect-btn" data-aspect="history" title="Rise and fall of empires, battles, treaties &amp; culture">
+        <span class="dot dot-gold"></span> History
+      </button>
+      <button class="aspect-btn" data-aspect="science" title="Discoveries, mathematics, medicine &amp; engineering">
+        <span class="dot dot-teal"></span> Science
+      </button>
+      <button class="aspect-btn" data-aspect="economics" title="Markets, trade routes &amp; global finance">
+        <span class="dot dot-amber"></span> Economics
+      </button>
+      <button class="aspect-btn" data-aspect="culture" title="Art, language &amp; iconic architecture">
+        <span class="dot dot-violet"></span> Culture
+      </button>
+      <span class="aspect-divider" aria-hidden="true"></span>
+      <button class="icon-btn" id="btn-nations" title="Explore how major countries formed" style="height:28px; font-size:12px;">
+        Countries
+      </button>
+      <button class="icon-btn" id="btn-compare" title="Compare two countries or historical worlds side by side" style="height:28px; font-size:12px;">
+        Compare
+      </button>
+    </nav>
+
+    <div class="action-bar glass">
+      <button class="icon-btn tour-btn" id="btn-world-tour" title="Start a step-by-step chronological World Tour across all eras">
+        <span class="btn-label">World Tour</span>
+      </button>
+      <button class="icon-btn detective-btn" id="btn-detective" title="Play Time Detective: solve 3 clues and pin the mystery location on the globe!">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+          <path d="M11 8v6"></path>
+          <path d="M8 11h6"></path>
+        </svg>
+        <span class="btn-label">Detective</span>
+      </button>
+      <button class="icon-btn primary" id="btn-journeys" title="Open guided journeys through history &amp; science">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="19" r="3"></circle>
+          <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>
+          <circle cx="18" cy="5" r="3"></circle>
+        </svg>
+        <span class="btn-label">Journeys</span>
+      </button>
+
+      <button class="icon-btn" id="btn-search" title="Search events, empires, scientists, or books (Ctrl+K)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <span class="btn-label">Search</span>
+        <span class="kbd">Ctrl+K</span>
+      </button>
+
+      <button class="icon-btn" id="btn-saved" title="View your saved reading list &amp; bookmarks">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span class="badge-count" id="saved-count" style="display:none;">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- LAYER TOGGLES -->
+  <div class="layer-toggles" id="layer-toggles">
+    <button class="chip-toggle active" id="toggle-empires" title="Toggle historical empire territory overlays">
+      Empires
+    </button>
+    <button class="chip-toggle active" id="toggle-routes" title="Toggle animated historical trade, voyaging &amp; campaign routes">
+      Routes
+    </button>
+    <button class="chip-toggle" id="btn-routes-guide" title="Open Routes Guide &amp; inspect all 8 animated historical corridors">
+      Routes Guide &#9662;
+    </button>
+    <button class="chip-toggle" id="toggle-alltime" title="Show events near the selected year or all documented events at once">
+      All Eras
+    </button>
+    <button class="chip-toggle" id="toggle-theme" title="Switch between Midnight Atlas and Daylight Parchment map styles">
+      Parchment Mode
+    </button>
+    <button class="chip-toggle" id="btn-glossary" title="Browse plain-English definitions of historical, scientific &amp; economic terms">
+      Glossary
+    </button>
+    <button class="passport-pill" id="passport-pill" title="Open your Explorer Passport &amp; visited progress" style="cursor:pointer;">
+      Stamps: <span id="passport-count">0</span>
+    </button>
+    <span id="filter-count-pill" class="chip-toggle" style="pointer-events:none; opacity:0.88;"></span>
+  </div>
+
+  <!-- FLOATING ROUTES EXPLORER PANEL -->
+  <aside class="routes-panel glass" id="routes-panel" aria-label="Animated Trade, Voyaging and Campaign Routes">
+    <div class="routes-panel-head">
+      <div>
+        <div class="routes-panel-kicker">Animated Corridors</div>
+        <h3 class="routes-panel-title">Trade, Voyaging &amp; Campaigns</h3>
+      </div>
+      <div class="routes-panel-head-actions">
+        <button type="button" class="routes-clear-btn" id="routes-clear-btn" disabled>Clear Highlight</button>
+        <button type="button" class="round-btn" id="routes-panel-close" title="Close Routes Guide" aria-label="Close Routes Guide">&times;</button>
+      </div>
+    </div>
+    <label class="routes-master-row" for="routes-master-switch">
+      <span>Show Animated Routes on Map</span>
+      <input type="checkbox" id="routes-master-switch" checked />
+    </label>
+    <div class="routes-panel-list" id="routes-panel-list"></div>
+  </aside>
+
+  <!-- FLOATING COUNTRY FOCUS BANNER -->
+  <div class="country-focus-bar glass" id="country-focus-bar" aria-label="Country Deep-Dive Mode">
+    <div class="cf-label">
+      <span class="cf-dot" aria-hidden="true"></span>
+      <span class="cf-country" id="cf-country-name">Country</span>
+      <span class="cf-tag">Deep-Dive Mode</span>
+    </div>
+    <div class="cf-actions">
+      <button class="cf-btn cf-btn-tour" id="cf-tour-btn" title="Tour all chronological moments inside this country">Tour Country</button>
+      <button class="cf-btn" id="cf-dossier-btn" title="Open the 5-tab country dossier">Open Dossier</button>
+      <button class="cf-btn" id="cf-compare-btn" title="Compare this country side by side with another">Compare &#8644;</button>
+      <button class="cf-btn cf-btn-exit" id="cf-exit-btn" title="Exit Country Deep-Dive Mode">Exit to World</button>
+    </div>
+  </div>
+
+  <!-- GUIDED JOURNEY FLOATING HUD -->
+  <aside class="journey-hud glass" id="journey-hud" aria-label="Guided journey navigation">
+    <div class="journey-hud-header">
+      <div>
+        <div class="journey-kicker" id="jh-kicker">Guided Journey · 1 / 5</div>
+        <div class="journey-hud-title" id="jh-title">Rise &amp; Fall of Rome</div>
+      </div>
+      <button class="round-btn" id="jh-close" title="Exit journey" aria-label="Exit journey">&times;</button>
+    </div>
+    <div class="journey-progress" id="jh-progress"></div>
+    <div class="journey-bridge" id="jh-bridge"></div>
+    <div class="jh-quiz-slot" id="jh-quiz-slot"></div>
+    <div class="journey-controls">
+      <button class="j-btn" id="jh-prev">&larr; Previous</button>
+      <button class="j-btn next" id="jh-next">Next Stop &rarr;</button>
+    </div>
+  </aside>
+
+  <!-- TIME DETECTIVE GLOBE CHALLENGE HUD -->
+  <aside class="detective-hud glass" id="detective-hud" aria-label="Time Detective Globe Challenge">
+    <div class="det-top-bar">
+      <div>
+        <div class="det-kicker" id="det-kicker">Time Detective &middot; Case 1 of 5</div>
+        <div class="det-score-badge" id="det-score-badge">Score: 0 &middot; &#128293; 0</div>
+      </div>
+      <button type="button" class="round-btn" id="det-close-btn" title="Exit Time Detective (Esc)" aria-label="Exit Time Detective">&times;</button>
+    </div>
+    <div class="det-diff-pills" id="det-difficulty-pills" role="group" aria-label="Difficulty filter">
+      <button type="button" class="det-diff-pill active" data-det-diff="all">All</button>
+      <button type="button" class="det-diff-pill" data-det-diff="explorer">Explorer</button>
+      <button type="button" class="det-diff-pill" data-det-diff="historian">Historian</button>
+      <button type="button" class="det-diff-pill" data-det-diff="grandmaster">Grandmaster</button>
+    </div>
+    <div class="det-body" id="det-body"></div>
+  </aside>
+
+  <!-- LEFT MAP CONTROLS -->
+  <div class="map-controls">
+    <div class="control-group glass" role="group" aria-label="Map projection">
+      <button class="ctrl-btn active" id="btn-mode-globe" title="3D Interactive Globe">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"></path>
+        </svg>
+      </button>
+      <button class="ctrl-btn" id="btn-mode-flat" title="2D Flat World Atlas">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+          <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+          <line x1="8" y1="2" x2="8" y2="18"></line>
+          <line x1="16" y1="6" x2="16" y2="22"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="control-group glass" role="group" aria-label="Zoom controls">
+      <button class="ctrl-btn" id="btn-zoom-in" title="Zoom in">+</button>
+      <button class="ctrl-btn" id="btn-zoom-out" title="Zoom out">&minus;</button>
+      <button class="ctrl-btn" id="btn-reset" title="Reset camera view">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+          <path d="M3 3v5h5"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- HOVER TOOLTIP -->
+  <div class="map-tooltip glass" id="map-tooltip" role="tooltip">
+    <div class="tt-meta">
+      <span class="tt-year" id="tt-year"></span>
+      <span id="tt-aspect"></span>
+    </div>
+    <div class="tt-title" id="tt-title"></div>
+    <div class="tt-summary" id="tt-summary"></div>
+  </div>
+
+  <!-- BOTTOM TIMELINE DOCK -->
+  <footer class="timeline-dock glass" aria-label="Historical timeline scrubber">
+    <div class="timeline-top">
+      <div class="year-readout">
+        <div class="year-number" id="year-display">1500 CE</div>
+        <div class="era-label" id="era-display">Ottoman &amp; Renaissance</div>
+      </div>
+
+      <div class="era-pills" id="era-pills"></div>
+
+      <button class="play-btn" id="btn-play" title="Play through time">
+        <svg id="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="6 4 20 12 6 20 6 4"></polygon>
+        </svg>
+        <svg id="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+          <rect x="6" y="4" width="4" height="16"></rect>
+          <rect x="14" y="4" width="4" height="16"></rect>
+        </svg>
+      </button>
+    </div>
+
+    <div class="scrubber-wrap">
+      <div class="density-ticks" id="density-ticks" aria-hidden="true"></div>
+      <input type="range" id="time-slider" min="-600" max="2010" value="1500" step="1" aria-label="Select year from 600 BCE to 2010 CE" />
+    </div>
+
+    <div class="timeline-axis" style="position:relative; height:14px;">
+      <span style="position:absolute; left:0%;">600 BCE</span>
+      <span style="position:absolute; left:22.99%; transform:translateX(-50%);">1 CE</span>
+      <span style="position:absolute; left:42.15%; transform:translateX(-50%);">500 CE</span>
+      <span style="position:absolute; left:61.30%; transform:translateX(-50%);">1000 CE</span>
+      <span style="position:absolute; left:78.66%; transform:translateX(-50%);">1453 CE</span>
+      <span style="position:absolute; left:90.04%; transform:translateX(-50%);">1750 CE</span>
+      <span style="position:absolute; right:0%;">2010 CE</span>
+    </div>
+  </footer>
+
+  <!-- RIGHT EDITORIAL DRAWER (Event Reader / Region Explorer) -->
+  <aside class="drawer glass" id="event-drawer" aria-label="Event details">
+    <div class="drawer-scroll" id="drawer-content"></div>
+  </aside>
+
+  <!-- JOURNEYS MODAL -->
+  <div class="modal-backdrop" id="modal-journeys" role="dialog" aria-modal="true" aria-labelledby="mj-title">
+    <div class="modal glass">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mj-title">Guided Journeys</h2>
+          <p class="modal-subtitle">Follow curated stories across empires, centuries, and breakthroughs.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-journeys" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="journeys-grid" id="journeys-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COUNTRIES MODAL -->
+  <div class="modal-backdrop" id="modal-nations" role="dialog" aria-modal="true" aria-labelledby="mn-title">
+    <div class="modal glass">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mn-title">Major Countries</h2>
+          <p class="modal-subtitle">How each nation formed—from early roots to modern sovereignty.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-nations" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="journeys-grid" id="nations-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH MODAL -->
+  <div class="modal-backdrop" id="modal-search" role="dialog" aria-modal="true" aria-labelledby="ms-title">
+    <div class="modal glass">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="ms-title">Explore the Atlas</h2>
+          <p class="modal-subtitle">Search events, empires, places, scientists, or recommended books.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-search" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" class="search-input" id="search-input" placeholder="Try: Ottoman, Rome, Galileo, Baghdad, Paper, Gravity..." autocomplete="off" />
+        <div class="search-results" id="search-results"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAVED READING LIST MODAL -->
+  <div class="modal-backdrop" id="modal-saved" role="dialog" aria-modal="true" aria-labelledby="mv-title">
+    <div class="modal glass">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mv-title">Saved Reading List</h2>
+          <p class="modal-subtitle">Your bookmarked events and curated book picks, stored locally in this browser.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-saved" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="saved-body"></div>
+    </div>
+  </div>
+
+  <!-- COMPARE TWO WORLDS MODAL -->
+  <div class="modal-backdrop" id="modal-compare" role="dialog" aria-modal="true" aria-labelledby="mc-title">
+    <div class="modal glass modal-compare-wide">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mc-title">Compare Two Worlds</h2>
+          <p class="modal-subtitle">Contrast any two countries across eras, or inspect two civilizations at the exact same moment in history.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-compare" aria-label="Close">&times;</button>
+      </div>
+      <div class="compare-mode-bar" role="tablist" aria-label="Comparison mode">
+        <button class="compare-mode-btn active" data-compare-mode="countries" role="tab" aria-selected="true">Compare Any 2 Countries</button>
+        <button class="compare-mode-btn" data-compare-mode="snapshots" role="tab" aria-selected="false">Historical World Snapshots</button>
+      </div>
+      <div class="modal-body" id="compare-body"></div>
+    </div>
+  </div>
+
+  <!-- PLAIN-ENGLISH GLOSSARY MODAL -->
+  <div class="modal-backdrop" id="modal-glossary" role="dialog" aria-modal="true" aria-labelledby="mg-title">
+    <div class="modal glass modal-glossary-wide">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mg-title">Plain-English Glossary</h2>
+          <p class="modal-subtitle">Clear definitions for historical, scientific, legal, economic &amp; cultural terms across the atlas.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-glossary" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" class="search-input" id="glossary-search-input" placeholder="Search terms like Republic, Silk Road, Gravity, Mercantilism..." autocomplete="off" />
+        <div class="glossary-cat-pills" id="glossary-category-pills">
+          <button class="glossary-cat-pill active" data-glossary-cat="All">All</button>
+          <button class="glossary-cat-pill" data-glossary-cat="Governance">Governance</button>
+          <button class="glossary-cat-pill" data-glossary-cat="Diplomacy & Law">Diplomacy &amp; Law</button>
+          <button class="glossary-cat-pill" data-glossary-cat="Science & Tech">Science &amp; Tech</button>
+          <button class="glossary-cat-pill" data-glossary-cat="Economics & Trade">Economics &amp; Trade</button>
+          <button class="glossary-cat-pill" data-glossary-cat="Culture & Arts">Culture &amp; Arts</button>
+        </div>
+        <div class="glossary-results" id="glossary-results"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPLORER PASSPORT STAMP BOOK MODAL -->
+  <div class="modal-backdrop" id="modal-passport" role="dialog" aria-modal="true" aria-labelledby="mp-title">
+    <div class="modal glass modal-passport-wide">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mp-title">Explorer Passport &amp; Stamp Book</h2>
+          <p class="modal-subtitle">Your global voyages, vintage country stamps, regional progress rings, and mastery seals.</p>
+        </div>
+        <button class="round-btn" data-close-modal="modal-passport" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="passport-body"></div>
+    </div>
+  </div>
+
+  <!-- FLOATING GOLD STAMP TOAST -->
+  <div id="stamp-toast" class="stamp-toast glass" aria-live="polite"></div>
+
+  <!-- FLOATING GLOSSARY POPOVER -->
+  <div class="glossary-popover glass" id="glossary-popover" role="tooltip" aria-hidden="true"></div>
+
+  <!-- OFFLINE VENDOR LIBRARIES (zero build step, works directly via file://) -->
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/world-data.js"></script>
+
+  <!-- CURATED DATA -->
+  <script src="data/eras.js"></script>
+  <script src="data/nations.js"></script>
+  <script src="data/chronicles-oceania-asia.js"></script>
+  <script src="data/chronicles-mideast-americas.js"></script>
+  <script src="data/chronicles-europe.js"></script>
+  <script src="data/events.js"></script>
+  <script src="data/journeys.js"></script>
+  <script src="data/glossary.js"></script>
+  <script src="data/comparisons.js"></script>
+  <script src="data/lenses-global.js"></script>
+  <script src="data/lenses-domestic.js"></script>
+  <script src="data/routes.js"></script>
+  <script src="data/challenges.js"></script>
+  <script src="data/quizzes.js"></script>
+
+  <!-- APPLICATION ENGINE -->
+  <script src="js/map-engine.js"></script>
+  <script src="js/knowledge-loader.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
