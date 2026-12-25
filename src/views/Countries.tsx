@@ -10,7 +10,7 @@ export default function Countries() {
   return (
     <div className="wrap">
       <h1>The journey of every country</h1>
-      <p className="lead">{countries.length} countries, each with its own timeline, rulers and turning points.</p>
+      <p className="lead">{countries.length} countries, each with its own timeline and turning points.</p>
       <div className="filters">
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a country or capital" aria-label="Find a country or capital" />
         <div className="chips" role="group" aria-label="Region"><button type="button" aria-pressed={!r} onClick={() => setR('')}>All</button>{REGION_IDS.map((x) => <button key={x} type="button" aria-pressed={r === x} onClick={() => setR(x)}>{REGIONS[x]}</button>)}</div>

@@ -29,7 +29,7 @@ window.CHRONO_EVENT_LENSES['cyrus-cylinder'] = {
   causalChain: {
     cause: 'Earlier Near Eastern empires ruled conquered cities through terror, forced deportations, and the destruction of local temples—breeding constant rebellion.',
     turningPoint: 'When Cyrus the Great entered Babylon in 539 BCE, he spared its sanctuaries, allowed exiled communities to return home, and inscribed his policy of local respect on a baked-clay cylinder.',
-    ripple: 'By governing provinces through local customs, standard coinage, and fast Royal Road couriers, Persia ran a peaceful multi-ethnic empire for two centuries and inspired later rulers like Ashoka.',
+    ripple: 'By governing provinces through local customs, standard coinage, and fast Royal Road couriers, Persia held together an empire of many peoples for two centuries, though not without wars and revolts.',
     causeEventId: null,
     rippleEventId: 'ashoka-edicts'
   },
@@ -105,7 +105,7 @@ window.CHRONO_EVENT_LENSES['eratosthenes-earth'] = {
   causalChain: {
     cause: 'Travelers reported that noon sunlight hit the bottom of a deep well in southern Syene on the summer solstice—a clue waiting to be matched with geometry from Euclid’s Elements.',
     turningPoint: 'Around 240 BCE, Alexandria’s chief librarian Eratosthenes measured a 7.2-degree stick shadow in Alexandria on that exact same day and multiplied the distance between the two cities by 50.',
-    ripple: 'He calculated Earth’s circumference within a few percent of modern values, founded scientific geography, and proved educated scholars knew Earth was round long before Copernicus.',
+    ripple: 'His result was somewhere between nearly perfect and about 15 percent too large. It shows that scholars knew the Earth was round 1,700 years before Columbus sailed.',
     causeEventId: 'euclid-elements',
     rippleEventId: 'copernicus-heliocentric'
   },
@@ -117,7 +117,7 @@ window.CHRONO_EVENT_LENSES['eratosthenes-earth'] = {
     hope: 'Watching your dusty foot-miles turn into the most accurate map of the known world ever drawn'
   },
   kidSummary: 'Using just a wooden stick’s shadow at noon and a little smart math, a librarian in Egypt measured how big around the whole planet Earth is!',
-  funFact: 'Eratosthenes was nicknamed "Beta" (the second letter of the Greek alphabet) by jealous rivals who joked he was second-best at everything—even though he was actually the first person to measure the Earth and coin the word "geography"!'
+  funFact: 'Eratosthenes was nicknamed "Beta" (the second letter of the Greek alphabet) by jealous rivals who joked he was second-best at everything—even though his is the oldest measurement of the Earth whose method we know, and he coined the word "geography"!'
 };
 
 window.CHRONO_EVENT_LENSES['silk-road'] = {
@@ -199,7 +199,7 @@ window.CHRONO_EVENT_LENSES['fall-of-rome'] = {
 window.CHRONO_EVENT_LENSES['aryabhata-zero'] = {
   causalChain: {
     cause: 'Prosperous cities and thriving astronomy schools in Gupta-era India demanded faster ways to calculate planetary cycles, calendars, and temple architecture.',
-    turningPoint: 'In 499 CE at age 23, Aryabhata composed the Aryabhatiya—using place-value notation, precise π estimates, trigonometric sine tables, and proposing Earth spins daily on its axis.',
+    turningPoint: 'In 499 CE at age 23, Aryabhata composed the Aryabhatiya—using place value, a close estimate of π, trigonometric sine tables, and proposing Earth spins daily on its axis.',
     ripple: 'Indian decimal numerals (0–9) and sine tables traveled to Baghdad, empowering Al-Khwarizmi’s algebra and forming the numeral system used worldwide today.',
     causeEventId: 'ashoka-edicts',
     rippleEventId: 'al-khwarizmi-algebra'
@@ -211,7 +211,7 @@ window.CHRONO_EVENT_LENSES['aryabhata-zero'] = {
     food: 'Fragrant rice, spiced lentil khichdi, jaggery sweets & spiced milk',
     hope: 'Predicting the next lunar eclipse to the exact minute so villagers know shadows are natural, not curses'
   },
-  kidSummary: 'At just 23 years old, Indian mathematician Aryabhata helped pioneer our 0–9 place-value numbers, explained eclipses as shadows, and figured out Earth spins every day!',
+  kidSummary: 'At just 23 years old, Indian mathematician Aryabhata gave a rule for writing numbers by place, explained eclipses as shadows, and said that the Earth spins every day!',
   funFact: 'Aryabhata wrote his entire math and astronomy masterpiece as 121 short poems so students could memorize complicated formulas like song lyrics!'
 };
 
@@ -233,7 +233,7 @@ window.CHRONO_EVENT_LENSES['hagia-sophia'] = {
     hope: 'Stepping back onto the gallery floor on opening day to see sunlight shimmer across your golden ceiling'
   },
   kidSummary: 'Two math geniuses built a church in Istanbul with a giant dome ringed by 40 windows so it looked like it was floating on sunbeams!',
-  funFact: 'Hagia Sophia’s dome was so huge and daring that it was the largest enclosed indoor space in the world for nearly 1,000 years—and its workers finished it in an astonishing five years!'
+  funFact: 'Hagia Sophia was the largest church in the world for nearly 1,000 years, and its workers finished it in less than six years!'
 };
 
 window.CHRONO_EVENT_LENSES['house-of-wisdom'] = {
@@ -270,7 +270,7 @@ window.CHRONO_EVENT_LENSES['al-khwarizmi-algebra'] = {
     food: 'Spiced rice with pistachios, cucumber yogurt, fresh dates & mint tea',
     hope: 'Mastering step-by-step rules that solve any unknown number cleanly and fairly every single time'
   },
-  kidSummary: 'Baghdad mathematician Al-Khwarizmi invented systematic rules for solving mystery numbers—giving us both the word "algebra" and the computer word "algorithm"!',
+  kidSummary: 'Baghdad mathematician Al-Khwarizmi wrote down clear rules for finding unknown numbers—giving us both the word "algebra" and the computer word "algorithm"!',
   funFact: 'Every time you use "algorithm" to talk about TikTok, Google, or video games, you are actually saying a 1,200-year-old nickname for Al-Khwarizmi!'
 };
 
@@ -278,7 +278,7 @@ window.CHRONO_EVENT_LENSES['ibn-al-haytham'] = {
   causalChain: {
     cause: 'For over a thousand years, scholars argued over whether human eyes shot invisible rays outward or passively received light—with few performing controlled physical tests.',
     turningPoint: 'In 1021 CE in Cairo, Ibn al-Haytham used a dark room with a tiny pinhole (camera obscura) to prove light travels in straight lines from objects into the eye, demanding repeatable experiments.',
-    ripple: 'His Book of Optics laid the foundation for the modern scientific method and directly inspired eyeglasses, microscopes, cameras, and Galileo’s telescope.',
+    ripple: 'His Book of Optics was translated into Latin and studied for centuries by people who worked on light and lenses, from Roger Bacon to Kepler.',
     causeEventId: 'house-of-wisdom',
     rippleEventId: 'galileo-telescope'
   },
@@ -289,8 +289,8 @@ window.CHRONO_EVENT_LENSES['ibn-al-haytham'] = {
     food: 'Simmered fava beans (ful), warm sesame bread, pickled lemons & tamarind drink',
     hope: 'Understanding how lenses bend light so aging scholars can read fine manuscripts comfortably again'
   },
-  kidSummary: 'Ibn al-Haytham proved how eyes see light by setting up dark-room pinhole experiments—helping invent the modern scientific method of testing ideas!',
-  funFact: 'Because Ibn al-Haytham used a dark room ("qamara" in Arabic) with a pinhole to project upside-down images, his experiments literally gave us the word "camera"!'
+  kidSummary: 'Ibn al-Haytham proved how eyes see light by setting up dark-room pinhole experiments—and he told others to test ideas and not just believe them.',
+  funFact: 'Light through a small hole into a dark room makes an upside-down picture on the wall. Ibn al-Haytham studied this. The Latin name for such a dark room, camera obscura, gave us the word “camera”.'
 };
 
 window.CHRONO_EVENT_LENSES['mongol-pax'] = {
@@ -349,7 +349,7 @@ window.CHRONO_EVENT_LENSES['renaissance-florence'] = {
     hope: 'Earning permission from the master painter to paint the background hills on a grand altarpiece'
   },
   kidSummary: 'In Florence, wealthy patrons hired brilliant artists and architects like Brunelleschi and Leonardo da Vinci to study nature closely and create lifelike art and giant domes.',
-  funFact: 'Florence’s famous cathedral sat with a giant hole in its roof for over 100 years because nobody knew how to build a dome that big—until goldsmith Filippo Brunelleschi invented a clever herringbone brick pattern that didn’t even need wooden scaffolding!'
+  funFact: 'Florence’s famous cathedral waited for decades with a giant hole in its roof because nobody knew how to build a dome that big, until goldsmith Filippo Brunelleschi used a clever herringbone brick pattern, so the dome held itself up without a giant wooden frame underneath!'
 };
 
 window.CHRONO_EVENT_LENSES['gutenberg-press'] = {
@@ -367,7 +367,7 @@ window.CHRONO_EVENT_LENSES['gutenberg-press'] = {
     food: 'Dark rye bread, cabbage stew, salted herring & watered small beer',
     hope: 'Learning to read the Latin and German pages drying on overhead ropes—a skill your grandparents never dreamed of having'
   },
-  kidSummary: 'Before Gutenberg, every book had to be copied by hand like homework! His metal-letter stamp press printed whole books in days so regular people could finally afford to read.',
+  kidSummary: 'Before Gutenberg, nearly every book in Europe was copied by hand, like homework! In China and Korea people already printed books. His metal-letter stamp press printed many copies in the time a scribe needed for one, so more people could finally afford to read.',
   funFact: 'Early printers stored capital letters in the top wooden case and small letters in the bottom case—which is literally why we still call them "uppercase" and "lowercase"!'
 };
 
@@ -471,8 +471,8 @@ window.CHRONO_EVENT_LENSES['galileo-telescope'] = {
 window.CHRONO_EVENT_LENSES['newton-principia'] = {
   causalChain: {
     cause: 'Galileo’s motion studies and Kepler’s elliptical planetary orbits left one giant mystery unsolved: what single invisible force guided both falling objects and orbiting worlds?',
-    turningPoint: 'In 1687, Isaac Newton published the Principia, uniting three laws of motion and universal gravitation using calculus to prove one math formula governed apples and planets alike.',
-    ripple: 'Newtonian mechanics powered Industrial-Age engineering like Watt’s steam engine and still calculates spacecraft trajectories today.',
+    turningPoint: 'In 1687, Isaac Newton published the Principia, uniting three laws of motion and universal gravitation. With geometry he showed that one law governs apples and planets alike.',
+    ripple: 'Newton’s laws are still used to work out the paths of spacecraft.',
     causeEventId: 'galileo-telescope',
     rippleEventId: 'steam-engine'
   },
@@ -484,7 +484,7 @@ window.CHRONO_EVENT_LENSES['newton-principia'] = {
     hope: 'Finishing the final signature pages cleanly so ships can predict ocean tides far more accurately'
   },
   kidSummary: 'Isaac Newton discovered the laws of motion and gravity—proving the exact same invisible pull makes an apple drop to the grass and keeps the Moon circling Earth!',
-  funFact: 'Newton invented a whole new branch of math—calculus—partly on a bet/challenge from astronomer Edmond Halley just so he could prove planetary orbits were ovals!'
+  funFact: 'The astronomer Edmond Halley asked Newton what path a planet would follow. Newton said at once: an ellipse. Halley talked him into writing the book, and paid for the printing!'
 };
 
 window.CHRONO_EVENT_LENSES['steam-engine'] = {
@@ -579,7 +579,7 @@ window.CHRONO_EVENT_LENSES['meiji-restoration'] = {
     hope: 'Using new public schools and rail lines to build a strong, independent country no foreign fleet can bully'
   },
   kidSummary: 'Starting in 1868, Japan zoomed from samurai castles to steam trains, public schools, and modern factories in just one lifetime!',
-  funFact: 'To learn modern science and industry fast, Japan sent top leaders—and even five young Japanese girls, including 6-year-old Tsuda Umeko—on a two-year study trip around America and Europe!'
+  funFact: 'To learn modern science and industry fast, Japan sent top leaders—on a journey of almost two years around America and Europe. Five girls went along to go to school in America. The youngest, Tsuda Umeko, was six and stayed for ten years!'
 };
 
 // ================= MODERN WORLD =================
@@ -625,7 +625,7 @@ window.CHRONO_EVENT_LENSES['penicillin'] = {
 window.CHRONO_EVENT_LENSES['dna-structure'] = {
   causalChain: {
     cause: 'Biologists knew traits passed from parents to children, yet nobody knew what shape the mysterious DNA molecule took or how a cell copied it.',
-    turningPoint: 'In early 1953, Rosalind Franklin and Raymond Gosling’s crisp X-ray "Photo 51" in London revealed a helical pattern, enabling James Watson and Francis Crick in Cambridge to build the double-helix model.',
+    turningPoint: 'In May 1952 Rosalind Franklin and Raymond Gosling took a crisp X-ray, ”Photo 51”, in London. It showed the pattern of a helix. James Watson saw it in January 1953 without Franklin being asked, and by March he and Francis Crick had built the double-helix model in Cambridge.',
     ripple: 'Decoding the A-T-C-G genetic alphabet launched modern biotechnology, forensics, genome sequencing, and CRISPR medicine.',
     causeEventId: 'penicillin',
     rippleEventId: null
@@ -684,7 +684,7 @@ window.CHRONO_EVENT_LENSES['world-wide-web'] = {
 window.CHRONO_EVENT_LENSES['nz-treaty-waitangi'] = {
   causalChain: {
     cause: 'Centuries after Polynesian navigators settled Aotearoa, growing numbers of European whalers, missionaries, and land buyers brought conflict and lawlessness to Māori coastal communities.',
-    turningPoint: 'In February 1840 at Waitangi, over 500 Māori chiefs (rangatira) and British Crown officials signed Te Tiriti o Waitangi in both Māori and English.',
+    turningPoint: 'On 6 February 1840 at Waitangi, more than 40 Māori chiefs (rangatira) and the British governor signed Te Tiriti o Waitangi. By September over 500 chiefs across the country had signed, almost all of them the Māori text.',
     ripple: 'Despite generations of disputed translations and land loss, Te Tiriti remains Aotearoa New Zealand’s founding constitutional partnership—later joined by Pacific nation-building like Australia’s 1901 federation.',
     causeEventId: 'columbus-1492',
     rippleEventId: 'australia-federation'
@@ -715,7 +715,7 @@ window.CHRONO_EVENT_LENSES['australia-federation'] = {
     food: 'Mutton meat pie, damper bread with golden syrup, peaches & billy tea',
     hope: 'Traveling freely from Sydney to Melbourne without border taxes or passport stops'
   },
-  kidSummary: 'In 1901, six separate Australian colonies held public votes and peacefully teamed up to become one united country!',
+  kidSummary: 'Between 1898 and 1900 people in six separate Australian colonies voted on joining up. On 1 January 1901 they became one country!',
   funFact: 'Because Sydney and Melbourne couldn’t stop arguing over which city should be the new capital, Australia solved the fight by building a brand-new planned city—Canberra—right in between them!'
 };
 
@@ -740,7 +740,7 @@ window.CHRONO_EVENT_LENSES['us-independence'] = {
 
 window.CHRONO_EVENT_LENSES['canada-confederation'] = {
   causalChain: {
-    cause: 'Political deadlock between French- and English-speaking provinces, combined with fears of expansion from the newly independent United States during the Civil War, pressed British North America to unite.',
+    cause: 'Political deadlock between the French- and English-speaking halves of the Province of Canada, combined with fears of the powerful United States during and after the Civil War, pressed British North America to unite.',
     turningPoint: 'Through calm diplomatic conferences at Charlottetown and Quebec, four provinces united under the British North America Act on July 1, 1867.',
     ripple: 'Canada modeled peaceful parliamentary decolonization—directly inspiring Australia’s federation in 1901—while tying its vast geography together by coast-to-coast railway.',
     causeEventId: 'us-independence',
@@ -836,7 +836,7 @@ window.CHRONO_EVENT_LENSES['singapore-independence'] = {
 window.CHRONO_EVENT_LENSES['uae-union-1971'] = {
   causalChain: {
     cause: 'Decades after WWII reshaped British global commitments, Britain withdrew from the Gulf in 1971, leaving seven neighboring Trucial States deciding how to secure their future.',
-    turningPoint: 'Guided by Sheikh Zayed bin Sultan Al Nahyan’s diplomacy, seven emirates peacefully united on December 2, 1971 to form the United Arab Emirates.',
+    turningPoint: 'Guided by Sheikh Zayed bin Sultan Al Nahyan’s diplomacy, six emirates peacefully united on December 2, 1971 to form the United Arab Emirates. Ras Al Khaimah joined as the seventh in February 1972.',
     ripple: 'Investing oil revenues in schools, ports, and solar-era cities turned coastal pearling towns into global aviation and trade hubs—standing firm through regional crises like the 1991 Gulf War.',
     causeEventId: 'world-war-2',
     rippleEventId: 'gulf-war'
@@ -877,7 +877,7 @@ window.CHRONO_EVENT_LENSES['enigma-bletchley'] = {
   causalChain: {
     cause: 'Early in World War II, Nazi Germany coordinated U-boats and armies using Enigma cipher machines believed to have 150 quintillion unbreakable combinations.',
     turningPoint: 'Building on brilliant Polish mathematical breakthroughs, Alan Turing, Gordon Welchman, and thousands of codebreakers at Bletchley Park engineered the Bombe and Colossus to crack daily codes.',
-    ripple: 'Decrypted Ultra intelligence saved millions of lives at sea and D-Day, while electronic codebreaking propelled Bell Labs toward the 1947 transistor and modern computing.',
+    ripple: 'Decrypted Ultra intelligence is thought to have shortened the war and saved very many lives, and the machines built there were among the first steps towards the electronic computer, though they stayed secret until the 1970s.',
     causeEventId: 'world-war-2',
     rippleEventId: 'transistor-1947'
   },
@@ -914,7 +914,7 @@ window.CHRONO_EVENT_LENSES['battle-of-atlantic'] = {
 window.CHRONO_EVENT_LENSES['d-day-normandy'] = {
   causalChain: {
     cause: 'With the Atlantic sea lanes secured in 1943, Western Allies prepared to reopen a western front in France to liberate occupied Europe.',
-    turningPoint: 'On June 6, 1944, after decoy armies fooled German commanders, over 156,000 Allied troops stormed five Normandy beaches supported by paratroopers and 5,000 ships.',
+    turningPoint: 'On June 6, 1944, after decoy armies fooled German commanders, over 156,000 Allied troops landed by sea and air in Normandy, on five beaches and behind them, with nearly 7,000 ships and boats.',
     ripple: 'Breaching the Atlantic Wall liberated Paris in August 1944, ended Nazi rule eleven months later, and paved the way for nations to sign the UN Charter in 1945.',
     causeEventId: 'battle-of-atlantic',
     rippleEventId: 'un-charter'
@@ -952,7 +952,7 @@ window.CHRONO_EVENT_LENSES['cold-war'] = {
 window.CHRONO_EVENT_LENSES['gulf-war'] = {
   causalChain: {
     cause: 'As the Cold War wound down in August 1990, Iraq invaded neighboring Kuwait over oil and debt disputes, prompting rare UN Security Council unity—including Gulf partners like the UAE.',
-    turningPoint: 'In January–February 1991, a 42-nation UN coalition launched Operation Desert Storm using stealth jets, GPS navigation, and a 100-hour ground campaign to liberate Kuwait.',
+    turningPoint: 'In January–February 1991, a US-led coalition of about 35 countries, approved by the United Nations, launched Operation Desert Storm using stealth jets, GPS navigation, and a 100-hour ground campaign to liberate Kuwait.',
     ripple: 'The war demonstrated post-Cold War coalition diplomacy while ushering in 24-hour live satellite news and leaving lasting geopolitical ripples across the Middle East.',
     causeEventId: 'uae-union-1971',
     rippleEventId: null
@@ -964,7 +964,7 @@ window.CHRONO_EVENT_LENSES['gulf-war'] = {
     food: 'Falafel pita wraps, black tea with mint & late-night takeaway coffee',
     hope: 'Seeing families return safely to freed Kuwaiti neighborhoods and clear skies return over the Gulf'
   },
-  kidSummary: 'In 1991, 42 countries teamed up under the United Nations to free Kuwait after Iraq invaded—using GPS and stealth planes in the first war broadcast live on 24-hour TV.',
+  kidSummary: 'In 1991, about 35 countries teamed up, with the approval of the United Nations, to free Kuwait after Iraq invaded—using GPS and stealth planes in the first war broadcast live on 24-hour TV.',
   funFact: 'GPS navigation was so new during the 1991 Gulf War that there weren’t enough military receivers to go around—so many soldiers had their families buy commercial handheld GPS units at sporting-goods stores back home and mail them over!'
 };
 
@@ -992,7 +992,7 @@ window.CHRONO_EVENT_LENSES['wright-brothers'] = {
 window.CHRONO_EVENT_LENSES['transistor-1947'] = {
   causalChain: {
     cause: 'Wartime computers like Bletchley Park’s Colossus relied on thousands of fragile glass vacuum tubes that ran scorching hot and burned out constantly.',
-    turningPoint: 'In December 1947 at Bell Labs in New Jersey, John Bardeen, Walter Brattain, and William Shockley built the first tiny solid-state transistor switch.',
+    turningPoint: 'In December 1947 at Bell Labs in New Jersey, John Bardeen and Walter Brattain, in William Shockley’s group, built the first tiny solid-state transistor switch.',
     ripple: 'Shrinking billions of transistors onto silicon microchips made smartphones, AI, satellites, and the World Wide Web physically possible.',
     causeEventId: 'enigma-bletchley',
     rippleEventId: 'world-wide-web'
@@ -1014,7 +1014,7 @@ window.CHRONO_EVENT_LENSES['dutch-stock-exchange'] = {
   causalChain: {
     cause: 'Oceanic spice routes opened after 1492 were staggeringly expensive and risky for any single merchant or king to fund alone.',
     turningPoint: 'In 1602 in Amsterdam, the Dutch East India Company (VOC) sold tradable public shares to everyday citizens, creating the world’s first modern stock market.',
-    ripple: 'Pooling shared capital funded vast global trade and engineering—from colonial fleets to the 1869 Suez Canal and modern global finance.',
+    ripple: 'Pooling shared capital funded vast global trade and engineering—and shares are still traded in this way today.',
     causeEventId: 'columbus-1492',
     rippleEventId: 'suez-canal'
   },
@@ -1026,13 +1026,13 @@ window.CHRONO_EVENT_LENSES['dutch-stock-exchange'] = {
     hope: 'Collecting an annual spice dividend big enough to buy your own brick bakery oven someday'
   },
   kidSummary: 'Instead of one rich king paying for a giant ship, Amsterdam invented the first stock market so lots of regular people could pitch in together and share the profits!',
-  funFact: 'The oldest surviving share certificate ever found belonged to a Dutch maidservant who invested in the VOC in 1606!'
+  funFact: 'One of the first people to buy a share in the VOC in 1602 was a maidservant in Amsterdam, Neeltgen Cornelis!'
 };
 
 window.CHRONO_EVENT_LENSES['suez-canal'] = {
   causalChain: {
     cause: 'Steamships powered by Watt’s engine and surging global markets after the Dutch exchange made looping all the way around Africa painfully slow and costly.',
-    turningPoint: 'Over a decade of grueling desert excavation, engineers opened the 120-mile sea-level Suez Canal in November 1869, linking the Mediterranean and Red Seas directly.',
+    turningPoint: 'Over a decade of grueling desert excavation, engineers opened the 164-kilometre Suez Canal in November 1869, linking the Mediterranean and Red Seas directly.',
     ripple: 'Cutting weeks off Europe–Asia sea voyages remade world supply chains and set the stage for coordinated international commerce rules at Bretton Woods.',
     causeEventId: 'dutch-stock-exchange',
     rippleEventId: 'bretton-woods'
@@ -1044,7 +1044,7 @@ window.CHRONO_EVENT_LENSES['suez-canal'] = {
     food: 'Warm baladi flatbread, stewed fava beans, fresh dates & sweet mint tea',
     hope: 'Seeing safe shipping jobs and fresh irrigation gardens bloom in new towns along the canal banks'
   },
-  kidSummary: 'Workers dug a giant 120-mile shortcut waterway through the Egyptian desert in 1869 so ships between Europe and Asia didn’t have to sail all the way around Africa!',
+  kidSummary: 'Workers dug a giant shortcut, a waterway 164 kilometres long, through the Egyptian desert in 1869 so ships between Europe and Asia didn’t have to sail all the way around Africa!',
   funFact: 'Around 12% of ALL global trade still squeezes through the Suez Canal every single day!'
 };
 
@@ -1070,7 +1070,7 @@ window.CHRONO_EVENT_LENSES['bretton-woods'] = {
 window.CHRONO_EVENT_LENSES['hangul-korea'] = {
   causalChain: {
     cause: 'Cheap paper and East Asian printing spread books, yet reading Korean required memorizing thousands of difficult classical Chinese characters—locking out farmers, artisans, and women.',
-    turningPoint: 'In 1443, King Sejong the Great unveiled Hangul, an ingenious 24-letter phonetic alphabet whose consonants mirror the shape of the mouth, teeth, and tongue.',
+    turningPoint: 'In 1443, King Sejong the Great unveiled Hangul, an ingenious alphabet of 28 letters (24 are used today) whose consonants mirror the shape of the mouth, teeth, and tongue.',
     ripple: 'Ordinary Koreans could suddenly learn to read and write in days rather than years—preserving Korean culture and making Hangul celebrated by linguists worldwide.',
     causeEventId: 'cai-lun-paper',
     rippleEventId: null
@@ -1082,7 +1082,7 @@ window.CHRONO_EVENT_LENSES['hangul-korea'] = {
     food: 'Steamed barley rice, fermented cabbage kimchi, soy-simmered tofu & warm roasted-barley tea',
     hope: 'Writing letters in your own voice to relatives in distant villages without paying a scholar to translate'
   },
-  kidSummary: 'A kind Korean king wanted everyone—not just rich scholars—to read books, so he invented a super-easy 24-letter alphabet where the letters are shaped like your mouth when you say them!',
+  kidSummary: 'A kind Korean king wanted everyone—not just rich scholars—to read books, so he invented an alphabet that is easy to learn, where many letters show the shape your mouth makes when you say them!',
   funFact: 'South Korea celebrates a national holiday—Hangul Day—every October 9 just to honor its alphabet!'
 };
 
@@ -1108,8 +1108,8 @@ window.CHRONO_EVENT_LENSES['taj-mahal'] = {
 window.CHRONO_EVENT_LENSES['ibn-sina-canon'] = {
   causalChain: {
     cause: 'Baghdad’s House of Wisdom had gathered Greek, Indian, and Persian medical treatises, creating a pressing need to organize clinical knowledge and test treatments systematically.',
-    turningPoint: 'In 1025 CE, Persian polymath Ibn Sina (Avicenna) completed the five-volume Canon of Medicine, describing contagious spread, 40-day quarantine, and rules for testing drugs on patients.',
-    ripple: 'Translated into Latin, the Canon served as the premier medical textbook from Baghdad to Paris for 600 years, paving the way for preventive breakthroughs like Jenner’s vaccine.',
+    turningPoint: 'In 1025 CE, Persian polymath Ibn Sina (Avicenna) completed the five-volume Canon of Medicine, with rules for testing medicines and the observation that some illnesses pass from person to person.',
+    ripple: 'Translated into Latin, the Canon served as the premier medical textbook from Baghdad to Paris for about 600 years.',
     causeEventId: 'house-of-wisdom',
     rippleEventId: 'jenner-vaccine'
   },
@@ -1120,7 +1120,7 @@ window.CHRONO_EVENT_LENSES['ibn-sina-canon'] = {
     food: 'Pomegranate-glazed chicken, flatbread, fresh herbs, walnuts & warm almond milk',
     hope: 'Testing herbal remedies carefully one ingredient at a time so patients recover rather than relying on lucky guesses'
   },
-  kidSummary: 'Nearly 1,000 years ago, a brilliant young Persian doctor wrote the world’s favorite medical guidebook—explaining how germs spread and how keeping sick people separated stops outbreaks!',
+  kidSummary: 'Nearly 1,000 years ago, a brilliant young Persian doctor wrote a medical guidebook that doctors from Persia to Europe used for centuries—with hundreds of medicines, and the advice to test each one with care. Nobody knew about germs yet.',
   funFact: 'Ibn Sina finished mastering all known medicine by the time he was just 18 years old!'
 };
 
@@ -1178,7 +1178,7 @@ window.CHRONO_EVENT_LENSES['italy-unification'] = {
     hope: 'Trading foreign princes and border tolls for one free Italian parliament and shared schools'
   },
   kidSummary: 'After being split into separate little kingdoms for over 1,300 years, Italy’s regions came together in 1861 through smart politics and brave red-shirted volunteers!',
-  funFact: 'Red-and-green-and-white Margherita pizza got its famous colors—red tomato, white mozzarella, and green basil—to match the Italian flag after unification!'
+  funFact: 'People say that Margherita pizza was made in the colours of the new Italian flag: red tomato, white cheese, green basil. But people in Naples ate pizza like that before Italy was one country.'
 };
 
 window.CHRONO_EVENT_LENSES['germany-unification'] = {
@@ -1197,7 +1197,7 @@ window.CHRONO_EVENT_LENSES['germany-unification'] = {
     hope: 'Building modern factories, universities, and railways across one connected nation without border delays'
   },
   kidSummary: 'Dozens of separate German kingdoms and towns joined into one powerhouse country in 1871—and after being split during the Cold War, peacefully reunited again in 1990!',
-  funFact: 'Before unification, traveling across German states meant stopping to change money and pay customs taxes dozens of times—almost like crossing into a new country every hour by train!'
+  funFact: 'Before unification, traveling across German states meant meeting other coins, other laws and even other clocks. Customs barriers had mostly gone in 1834, but there was still no single German money.'
 };
 
 window.CHRONO_EVENT_LENSES['turkey-republic'] = {

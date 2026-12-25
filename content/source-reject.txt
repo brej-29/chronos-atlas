@@ -469,3 +469,7 @@ rampa|https://www.indianculture.gov.in/node/2796629|the portal says page not fou
 rampa|http://www.indianculture.gov.in/node/2796629|the portal says page not found|Alluri Sitarama Raju, Indian Culture Portal, Government of India
 potti-sreeramulu|https://indianculture.gov.in/node/2796636|the portal says page not found|Potti Sriramulu, Indian Culture Portal, Government of India
 potti-sreeramulu|http://indianculture.gov.in/node/2796636|the portal says page not found|Potti Sriramulu, Indian Culture Portal, Government of India
+taj-mahal|https://asi.nic.in/pages/Agra/HQ/monument|off topic, dead or a duplicate|World Heritage Sites – Agra – Taj Mahal, asi.nic.in
+zimbabwe-1980|https://2009-2017.state.gov/j/drl/rls/hrrpt/humanrightsreport/index.htm?year=2015&dlid=252745|off topic, dead or a duplicate|Zimbabwe 2015 Human Rights Report, 2009-2017.state.gov
+bone-flute|https://doi.org/10.1038/nature07995|off topic, dead or a duplicate|A female figurine from the basal Aurignacian of Hohle Fels Cave in southwestern 
+anti-hindi|https://openlibrary.org/isbn/9788125011927|off topic, dead or a duplicate|More, Political Evolution of Muslims in Tamil Nadu and Madras 1930–1947, Orient 

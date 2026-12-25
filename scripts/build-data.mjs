@@ -1,8 +1,6 @@
 // Merges content/ with the open datasets into the JSON the app loads.
 import fs from 'node:fs'
-import { feature } from 'topojson-client'
 import { loadEvents, loadCountries, loadLegacy, COUNTRIES, WORLD, LEGACY_CC, resolveId, clean, loadFlags, loadLessons, loadUnits, loadFaq, loadVoices, loadYoung, kindOf } from './lib.mjs'
-import { toShapes, polityAt } from '../src/lib/geo.ts'
 import { ERAS, THREADS, ROUTES } from '../content/world.mjs'
 import { SHOWS } from '../content/shows.mjs'
 import { shardOf, SHARDS } from '../src/lib/shard.ts'
@@ -19,7 +17,7 @@ const regionOf = (c) => {
 }
 const byCc = Object.fromEntries(WORLD.map((c) => [c.cca2, c]))
 const read = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : d)
-const w = loadLegacy(), events = loadEvents(), images = clean(read('content/images.json', {})), capitals = read('content/capitals.json', {})
+const w = loadLegacy(), events = loadEvents(), images = clean(read('content/images.json', {}))
 const sources = clean(read('content/sources.json', {})), films = clean(read('content/films.json', {}))
 const ids = new Set(events.map((e) => e.id)), yearOf = Object.fromEntries(events.map((e) => [e.id, e.year]))
 const fail = (m) => { throw new Error(m) }
@@ -65,27 +63,11 @@ if (!stats || process.argv.includes('--stats')) {
     countries: Object.fromEntries(COUNTRIES.map((c) => [c.cca2, { pop: pop[code(c)], lifeExp: life[code(c)], gdp: gdp[code(c)] }])) }
   fs.writeFileSync('content/stats.json', JSON.stringify(stats))
 }
+// The global series guess where no count exists. Singapore's own census found 10,683 people in 1824, and the Emirates sold no oil before 1962.
+stats.countries.SG.pop = stats.countries.SG.pop.filter(([y]) => y > 1825).toSpliced(0, 0, [1800, 1000], [1824, 10700])
+stats.countries.AE.gdp = stats.countries.AE.gdp.filter(([y]) => y >= 1970)
 
-// ---------- who ruled each capital, sampled from the border snapshots
 const borderYears = read('content/border-years.json')
-let rulers = read('content/rulers.json')
-if (!rulers || process.argv.includes('--rulers')) {
-  const near = [[0, 0], ...[0.25, 0.6, 1].flatMap((d) => [[d, 0], [-d, 0], [0, d], [0, -d], [d, d], [-d, -d], [d, -d], [-d, d]])]
-  rulers = {}
-  for (const y of borderYears) {
-    const topo = read(`public/borders/${y}.json`), shapes = toShapes(feature(topo, topo.objects.p).features)
-    for (const c of COUNTRIES) {
-      const [lat, lon] = capitals[c.cca2] || c.latlng
-      let hit
-      for (const [dx, dy] of near) { hit = polityAt(shapes, [lon + dx, lat + dy]); if (hit) break }
-      const n = hit ? (hit.s && hit.s !== hit.n ? `${hit.n} (${hit.s})` : hit.n) : null
-      const list = (rulers[c.cca2] ??= []), last = list.at(-1)
-      if (last && last[1] === n) continue
-      list.push([y, n])
-    }
-  }
-  fs.writeFileSync('content/rulers.json', JSON.stringify(rulers))
-}
 
 // ---------- countries
 const legacyByCc = Object.fromEntries(Object.entries(LEGACY_CC).map(([k, v]) => [v, k]))
@@ -97,7 +79,7 @@ const countries = loadCountries().map(({ cc, tagline, milestones }) => {
 }).sort((a, b) => a.n.localeCompare(b.n))
 const deep = Object.fromEntries(countries.map(({ cc }) => {
   const k = legacyByCc[cc], d = w.CHRONO_DEEP_CHRONICLES[k], n = nations[k], im = images['c:' + cc]
-  return [cc, { ...stats.countries[cc], rulers: rulers[cc], img: im && { title: im.title, artist: im.artist, license: im.license, licenseUrl: im.licenseUrl, page: im.page },
+  return [cc, { ...stats.countries[cc], img: im && { title: im.title, artist: im.artist, license: im.license, licenseUrl: im.licenseUrl, page: im.page },
     ...(d && { overview: n.overview, facts: d.quickFacts, eras: d.eras, pillars: d.pillars, figures: d.figures, life: w.CHRONO_NATION_DAILY_LIFE[k], quiz: w.CHRONO_QUIZZES.nations[k], books: n.books }) }]
 }))
 

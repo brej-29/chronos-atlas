@@ -14,7 +14,7 @@ A world history atlas for pupils from 7 to 18 and their teachers. Dig through 4.
 | Same time | A wall chart of seven world regions side by side, with each region's share of all people alive. |
 | Journeys | 46 guided stories, such as how writing, medicine or money evolved, or how South India won its freedom. The globe flies from stop to stop, and a guided tour can read them aloud. |
 | Watch it happen | 10 moving maps: the years run, borders shift and places light up, for the Silk Road, the Black Death, the Mongols, the fight for freedom in South India and more. |
-| Countries | A timeline, rulers, charts and turning points for 197 countries, and a page to compare any two. |
+| Countries | A timeline, charts and turning points for 197 countries, and a page to compare any two. |
 | Learn | 46 lessons. Each has one big idea, its stories, a common mistake, something to do and questions about causes, change and evidence. Wrong answers come back under Practise. |
 | Ask a question | Type a question and get a prepared answer with the stories behind it. It is a search and not a chatbot, so it says so when it has no answer, and you can keep the question for your teacher. |
 | Games | Put events in order, find a mystery place from clues, or take a fresh ten-question quiz. |
@@ -80,7 +80,7 @@ Everything readable is in `content/`, in plain text files:
 
 `node scripts/check-links.mjs` looks for links that have died.
 
-`npm run data` merges these with the open datasets into the files the app loads. The other scripts in `scripts/` rebuild borders, relief, capitals and pictures from their sources.
+`npm run data` merges these with the open datasets into the files the app loads. The other scripts in `scripts/` rebuild borders, relief and pictures from their sources.
 
 To fix a fact, edit the text file and open a pull request with a source.
 

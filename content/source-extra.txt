@@ -168,3 +168,6 @@ potti-sreeramulu|@Andhra Pradesh
 malabar-1921|@Mappila Muslims
 malabar-1921|@Malabar District
 kattabomman|@Tirunelveli
+montesinos|Antonio de Montesinos’s sermon of 1511 as recorded by Las Casas, Digital History, University of Houston|https://www.digitalhistory.uh.edu/active_learning/explorations/spain/spain_montesinos.cfm
+bone-flute|Caves and Ice Age Art in the Swabian Jura, UNESCO World Heritage|https://whc.unesco.org/en/list/1527
+anti-hindi|India’s Language Riots, The Press, 16 February 1965, Papers Past, National Library of New Zealand|https://paperspast.natlib.govt.nz/newspapers/CHP19650216.2.107

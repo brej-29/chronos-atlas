@@ -16,7 +16,7 @@ window.CHRONO_CHALLENGES = [
     difficulty: 'Historian',
     clues: [
       'Around 240 BCE, a chief librarian noticed that at noon on the summer solstice, sunlight reached the bottom of a deep vertical well without casting any shadow.',
-      'By measuring a 7.2-degree shadow angle cast by an obelisk in a northern city on that exact same day and multiplying by 50, he calculated our planet’s circumference within a few percent.',
+      'By measuring a 7.2-degree shadow angle in a northern city on that exact same day and multiplying by 50, he calculated our planet’s circumference within a few percent.',
       'Trace the Nile Valley between the ancient library port of Alexandria and the southern river town of Syene (modern Aswan).'
     ],
     debrief: 'Eratosthenes proved that geometry and simple sunlight observations along the Nile could measure the entire Earth two millennia before satellites.'
@@ -151,7 +151,7 @@ window.CHRONO_CHALLENGES = [
     domain: 'culture',
     difficulty: 'Explorer',
     clues: [
-      'In 1420, a civic guild challenged builders to cap a massive octagonal cathedral whose opening was too wide for any wooden scaffolding of the era.',
+      'In 1418, a civic guild challenged builders to cap a massive octagonal cathedral whose opening was too wide for any wooden scaffolding of the era.',
       'A brilliant architect solved the riddle using a double-shelled dome of herringbone brickwork that locked each ring tightly in place as it rose.',
       'Find the Tuscan city of Florence beside the Arno River in north-central Italy.'
     ],
@@ -186,7 +186,7 @@ window.CHRONO_CHALLENGES = [
     difficulty: 'Explorer',
     clues: [
       'In 1602, merchants tired of risking personal bankruptcy on single dangerous voyages pooled permanent capital into a chartered overseas trading giant.',
-      'Ordinary citizens—from bakers to magistrates—could buy tradable paper shares in an open courtyard exchange, splitting both ocean risks and profits.',
+      'Ordinary citizens—from bakers to magistrates—could buy shares, written down in the company’s books, and sell them on, splitting both ocean risks and profits.',
       'Zero in on the canal-ringed port city of Amsterdam along the Amstel River.'
     ],
     debrief: 'The founding of the VOC and the Amsterdam Stock Exchange invented modern corporate equity and continuous public capital markets.'
@@ -202,7 +202,7 @@ window.CHRONO_CHALLENGES = [
     domain: 'science',
     difficulty: 'Historian',
     clues: [
-      'In January 1610, a mathematics professor ground his own lenses to improve a Dutch novelty tube into a 20-power astronomical instrument.',
+      'In 1609, a mathematics professor ground his own lenses and turned a Dutch novelty tube into a 20-power instrument. In January 1610 he pointed it at Jupiter.',
       'Night after night, he sketched four tiny bright specks shifting around Jupiter—proving visually that not all heavenly bodies orbit the Earth.',
       'Pinpoint the university city of Padua and nearby Venice in northeastern Italy.'
     ],
@@ -237,7 +237,7 @@ window.CHRONO_CHALLENGES = [
     difficulty: 'Historian',
     clues: [
       'Prompted by a 1684 coffeehouse bet among astronomers about why planets sweep elliptical paths, a reclusive fellow spent eighteen months drafting a three-volume masterpiece.',
-      'Using fluxions (calculus) and three laws of motion, his Principia proved that the exact same inverse-square force pulling a fruit downward holds the Moon in orbit.',
+      'With geometry and three laws of motion, his Principia proved that the exact same inverse-square force pulling a fruit downward holds the Moon in orbit.',
       'Find the university town of Cambridge along the River Cam northeast of London.'
     ],
     debrief: 'Newton’s Principia unified terrestrial and celestial mechanics under universal mathematical laws that still guide spacecraft trajectories today.'
@@ -255,7 +255,7 @@ window.CHRONO_CHALLENGES = [
     clues: [
       'While repairing a clunky mine-pumping engine in the 1760s, an instrument maker noticed that three-quarters of its coal was wasted reheating the main cylinder on every stroke.',
       'By routing exhaust vapor into a separate chilled chamber and converting up-and-down motion into rotary power, he multiplied fuel efficiency and freed factories from riverbanks.',
-      'Target the Industrial Revolution workshop hub of Birmingham in the English Midlands.'
+      'He had the idea in Glasgow. But look for Birmingham in the English Midlands, where he and his partner built the engines.'
     ],
     debrief: 'James Watt’s separate condenser turned steam into reliable rotary power for mills, mines, and locomotives, accelerating the Industrial Revolution.'
   },
@@ -304,7 +304,7 @@ window.CHRONO_CHALLENGES = [
     domain: 'economics',
     difficulty: 'Explorer',
     clues: [
-      'In November 1869, an imperial yacht parade inaugurated a 193-kilometer sea-level waterway carved across desert lakes without a single lock.',
+      'In November 1869, an imperial yacht parade inaugurated a 164-kilometer sea-level waterway carved across desert lakes without a single lock.',
       'By slicing straight through a narrow sandy isthmus, steamships bound from Europe to Mumbai avoided a 9,000-kilometer detour around the southern tip of Africa.',
       'Locate the port of Suez at the northern mouth of the Red Sea linking to Port Said on the Mediterranean.'
     ],
@@ -339,7 +339,7 @@ window.CHRONO_CHALLENGES = [
     difficulty: 'Grandmaster',
     clues: [
       'On January 1, 1901, cheering crowds gathered in a sunlit public park to witness the birth of a continental commonwealth forged without a single battle.',
-      'Six separate self-governing colonies kept different railway gauges and customs tariffs until voters approved a shared federal constitution in public referendums.',
+      'Six separate self-governing colonies charged customs at each other’s borders until voters approved a shared federal constitution in public referendums.',
       'Locate Sydney’s Centennial Park on the southeastern Pacific coast (where Federation was proclaimed before Canberra was built).'
     ],
     debrief: 'Australia’s 1901 Federation demonstrated that rival colonies could negotiate a continental democracy peacefully through constitutional conventions and referendums.'

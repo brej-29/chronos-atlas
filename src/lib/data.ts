@@ -30,7 +30,7 @@ export type Faq = { q: string; also: string; a: string; evs: string[] }
 export type Unit = { frame: string; stage: string; title: string; url: string; keys: string[] }
 export type Lessons = { lessons: Record<string, Lesson>; bank: Bank; units: Unit[]; faq: Faq[]; voices: Record<string, Voice> }
 export type CountryDetail = {
-  pop?: Series; lifeExp?: Series; gdp?: Series; life?: { eraBadge: string; persona: string; scene: string }[]; rulers?: [number, string | null][]; img?: Credit; overview?: string[]; facts?: Record<string, string>
+  pop?: Series; lifeExp?: Series; gdp?: Series; life?: { eraBadge: string; persona: string; scene: string }[]; img?: Credit; overview?: string[]; facts?: Record<string, string>
   eras?: { period: string; title: string; narrative: string; keyMoment: string }[]; pillars?: Record<string, string>; figures?: { name: string; role: string }[]
   quiz?: Quiz; books?: Detail['books']
 }

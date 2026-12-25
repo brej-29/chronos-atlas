@@ -5,7 +5,7 @@
 window.CHRONO_QUIZZES = {
   journeys: {
     'rome-arc': {
-      question: 'Why did the Roman Republic’s fall in the West not mean the end of Roman law and statecraft?',
+      question: 'Why did the end of the Western Roman Empire in 476 not mean the end of Roman law and government?',
       options: [
         'Roman senators relocated the entire Mediterranean fleet and capital permanently to Alexandria.',
         'Its Eastern half in Constantinople preserved Roman legal codes, Greek learning, and imperial institutions for another millennium.',
@@ -271,7 +271,7 @@ window.CHRONO_QUIZZES = {
       badgeTitle: 'Eurasian Analyst'
     },
     'uae': {
-      question: 'How did seven Gulf emirates lay the foundation for the modern United Arab Emirates in 1971?',
+      question: 'How did the Gulf emirates lay the foundation for the modern United Arab Emirates in 1971?',
       options: [
         'By rejecting maritime trade and closing Gulf ports after Britain withdrew.',
         'Through peaceful negotiation under Sheikh Zayed and fellow rulers, pooling oil wealth into shared infrastructure, ports, and a stable federal union.',

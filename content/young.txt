@@ -119,7 +119,7 @@ A Chinese monk called Xuanzang studied there. When he went home he took 657 book
 @aryabhata-zero
 Aryabhata lived in India and loved numbers. When he was 23 he wrote a book about them, all in poems, so that students could learn it by heart.
 He said something that sounded very strange then: the sky does not turn round us. The Earth itself is spinning, like a top.
-He also wrote numbers by place. In 25 the 2 means twenty, in 52 it means two. With a zero for an empty place, ten signs are enough for every number.
+He also explained that in a number each place is worth ten times the one before. That is why the 2 means twenty in 25 but only two in 52. We still write numbers that way.
 @islam
 Muhammad was a merchant in the city of Mecca. People knew him as an honest man. Muslims believe that an angel brought him the words of God.
 He taught that there is one God and that the rich must help the poor. The powerful people of Mecca did not like this. So in 622 he and his friends moved to the city of Medina.

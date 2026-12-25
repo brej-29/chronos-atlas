@@ -62,7 +62,7 @@ window.CHRONO_NATION_DAILY_LIFE['japan'] = [
     persona: 'Young Electronics Technician in Akihabara',
     scene: 'After watching the sleek blue-and-white bullet train glide out of Tokyo Station on live television, you solder tiny transistors onto pocket radio boards while Olympic athletes walk past newly built concrete expressways.',
     tools: 'Soldering iron, oscilloscope, mechanical slide rule & transistor radio chassis',
-    food: 'Steaming beef curry rice, pickled radish & canned coffee from a street counter',
+    food: 'Steaming beef curry rice, pickled radish & a glass of milk from a street counter',
     hope: 'Turning precision postwar engineering into household inventions exported around the world'
   }
 ];
@@ -73,7 +73,7 @@ window.CHRONO_NATION_DAILY_LIFE['korea'] = [
     persona: 'Village Potter & Night-School Learner',
     scene: 'After shaping celadon-glazed jars on a kick-wheel all afternoon, you sit by pine-resin light tracing King Sejong’s new 28-letter Hangul phonetic chart—finally able to write a letter to your cousin without memorizing thousands of classical characters.',
     tools: 'Wooden potter’s wheel, bamboo calligraphy brush & Hangul woodblock primer',
-    food: 'Barley-mixed steamed rice, spicy fermented cabbage kimchi & dried anchovy soup',
+    food: 'Barley-mixed steamed rice, salted fermented vegetables (kimchi, not yet with chili) & dried anchovy soup',
     hope: 'Reading farming manuals aloud so every household in the valley survives the next drought'
   },
   {
@@ -92,7 +92,7 @@ window.CHRONO_NATION_DAILY_LIFE['malaysia'] = [
     persona: '16-Year-Old Harbor Interpreter at Malacca Port',
     scene: 'Monsoon winds bring Gujarati cotton ships and Ming porcelain junks into the river mouth on the same tide, so you spend the morning translating clove and nutmeg weights between Malay, Arabic, and Hokkien merchants.',
     tools: 'Brass dacing balance scale, palm-leaf tally strips & betel-nut pouch',
-    food: 'Coconut-steamed nasi lemak with grilled mackerel, chili sambal & mangosteen',
+    food: 'Coconut-steamed nasi lemak with grilled mackerel, pepper-and-shrimp relish & mangosteen',
     hope: 'Earning your harbor master’s seal before the northeast monsoon shifts the fleet home'
   },
   {
@@ -112,7 +112,7 @@ window.CHRONO_NATION_DAILY_LIFE['singapore'] = [
     scene: 'Wooden bumboats (twakow) bob against stone steps loaded with tin ingots and gambier bales while rickshaw bells ring down crowded streets lined with pastel Peranakan shophouses and fragrant spice warehouses.',
     tools: 'Wooden abacus, brass ink stamp & canvas sun hat',
     food: 'Hainanese chicken rice, prawn noodles & iced sugar-cane juice',
-    hope: 'Sending enough silver Straits dollars back to family while building a home in the port'
+    hope: 'Sending enough silver dollars back to family while building a home in the port'
   },
   {
     eraBadge: '1972 · Toa Payoh New Town',
@@ -147,7 +147,7 @@ window.CHRONO_NATION_DAILY_LIFE['china'] = [
   {
     eraBadge: 'c. 1100 · Song Dynasty Hangzhou',
     persona: 'Canal Silk Weaver & Teahouse Regular',
-    scene: 'Water-powered spinning frames hum beside willow-lined canals while paper money changes hands in bustling night markets—a century before Europe even knows printed currency or movable type.',
+    scene: 'Water-powered spinning frames hum beside willow-lined canals while paper money changes hands in bustling night markets—centuries before Europe has printed money or movable type.',
     tools: 'Foot-treadle drawloom, iron-tipped bamboo stylus & woodblock printed paper banknotes',
     food: 'Steamed pork dumplings, West Lake vinegar fish & fragrant jasmine tea',
     hope: 'Sending your younger brother to pass the imperial civil service exams in the capital'
@@ -244,7 +244,7 @@ window.CHRONO_NATION_DAILY_LIFE['iraq'] = [
     persona: 'Paper-Maker & Apprentice Copyist near the Round City',
     scene: 'Mule caravans unload Greek manuscripts from Syria and linen rags for Baghdad’s new paper mills while scholars in the House of Wisdom debate algebra and star charts beneath cool courtyard palms along the Tigris.',
     tools: 'Reed qalam pen, iron-gall inkpot & rag-pulp bamboo paper screen',
-    food: 'Masgouf grilled Tigris carp, sesame flatbread, dates & mint tea',
+    food: 'Masgouf grilled Tigris carp, sesame flatbread, dates & fruit sherbet',
     hope: 'Mastering both Arabic poetry and Indian numerals to earn a stipend at the royal library'
   },
   {
@@ -263,7 +263,7 @@ window.CHRONO_NATION_DAILY_LIFE['palestine'] = [
     persona: 'Cotton Weigher & Olive-Oil Merchant’s Daughter',
     scene: 'Donkey trains wind down limestone hills from Nazareth carrying snowy sacks of raw cotton to Acre’s stone quays, where French and Levantine captains load cargo while church bells and the call to prayer echo across the bay.',
     tools: 'Steelyard iron balance beam, woven burlap sacks & carved olive-wood tally beads',
-    food: 'Warm flatbread dipped in olive oil and wild thyme (za’atar), roasted chicken & mint tea',
+    food: 'Warm flatbread dipped in olive oil and wild thyme (za’atar), roasted chicken & coffee',
     hope: 'Keeping the autumn olive harvest plentiful and sea lanes safe from winter storms'
   },
   {
@@ -318,7 +318,7 @@ window.CHRONO_NATION_DAILY_LIFE['united-kingdom'] = [
   {
     eraBadge: '1599 · Shakespearean London',
     persona: 'Thames Waterman & Groundling Playgoer',
-    scene: 'After rowing passengers across the crowded Thames past London Bridge’s timber shops, you pay a single copper penny to stand in the open yard of the new Globe Theatre—cheering swordfights and catching every pun in Hamlet.',
+    scene: 'After rowing passengers across the crowded Thames past London Bridge’s timber shops, you pay a single silver penny to stand in the open yard of the new Globe Theatre—cheering swordfights and catching every pun in Hamlet.',
     tools: 'Ashwood sculling oars, leather coin purse & wool flat cap',
     food: 'Spiced mutton pasty, roasted chestnuts, sharp cheddar & small ale',
     hope: 'Affording a dry gallery seat by next winter while keeping your skiff busy in the fog'
@@ -326,7 +326,7 @@ window.CHRONO_NATION_DAILY_LIFE['united-kingdom'] = [
   {
     eraBadge: '1835 · Railway-Age Manchester',
     persona: '24-Year-Old Locomotive Stoker on the Liverpool Line',
-    scene: 'Soot and white steam billow over brick cotton mills as your iron locomotive thunders down steel rails at thirty miles an hour—astonishing farmhands who have never seen anything move faster than a galloping horse.',
+    scene: 'Soot and white steam billow over brick cotton mills as your iron locomotive thunders down iron rails at thirty miles an hour—astonishing farmhands who have never seen anything move faster than a galloping horse.',
     tools: 'Coal shovel, brass pressure gauge & heavy wool railway coat',
     food: 'Beef stew with potatoes, oatcakes & hot sweetened tea from a tin flask',
     hope: 'Winning shorter shifts and safer tracks while cheap rail travel connects working families'
@@ -440,7 +440,7 @@ window.CHRONO_NATION_DAILY_LIFE['netherlands'] = [
   {
     eraBadge: '1985 · High-Tech Eindhoven & Rotterdam',
     persona: 'Optical Lithography Engineer',
-    scene: 'You bike past wind-swept dikes and towering container cranes at dawn, then spend the day aligning ultraviolet mirrors at startup ASML—never imagining those precision lenses will one day print nearly every advanced smartphone chip on Earth.',
+    scene: 'You cycle to work past flat green fields at dawn, then spend the day lining up lenses at the young company ASML near Eindhoven—never imagining those precision lenses will one day print nearly every advanced smartphone chip on Earth.',
     tools: 'Laser interferometer, cleanroom optics bench & bicycle rain poncho',
     food: 'Warm caramel stroopwafel, hearty pea soup (snert) & filter coffee',
     hope: 'Turning Dutch optical craftsmanship into the quiet engine of global computing'
@@ -451,7 +451,7 @@ window.CHRONO_NATION_DAILY_LIFE['poland'] = [
   {
     eraBadge: 'c. 1515 · Renaissance Kraków',
     persona: 'Astronomy Student at Jagiellonian University',
-    scene: 'Trumpet calls echo hourly from St. Mary’s brick tower across Europe’s largest market square while you walk beneath university arcades carrying star tables by former alumnus Nicolaus Copernicus, debating whether Earth itself circles the Sun.',
+    scene: 'Trumpet calls echo hourly from St. Mary’s brick tower across Europe’s largest market square while you walk beneath university arcades where Nicolaus Copernicus studied twenty years ago. A few friends are passing round a short text of his that says Earth itself circles the Sun.',
     tools: 'Wooden triquetrum star-sighting rod, parchment tables & brass dividers',
     food: 'Rye sour soup (żurek), poppy-seed pastries, roasted apples & warm mead',
     hope: 'Publishing accurate planetary tables while religious tolerance keeps Polish scholarship open'
@@ -567,7 +567,7 @@ window.CHRONO_EVENT_LENSES['dom-nz-1'] = {
 window.CHRONO_EVENT_LENSES['dom-nz-2'] = {
   causalChain: {
     cause: 'New Zealand sheep farms produced millions of surplus carcasses that could only be sold for wool or tallow because fresh meat spoiled on long ocean voyages.',
-    turningPoint: 'Engineers fitted a coal-powered Bell-Coleman freezing engine onto the clipper SS Dunedin in 1882, delivering nearly 5,000 frozen carcasses safely to London.',
+    turningPoint: 'Engineers fitted a coal-powered Bell-Coleman freezing engine onto the sailing ship Dunedin in 1882, delivering nearly 5,000 frozen carcasses safely to London.',
     ripple: 'Refrigerated meat and dairy exports transformed New Zealand into a prosperous agricultural nation and funded rural towns, railways, and social reforms.',
     causeEventId: 'dom-nz-1',
     rippleEventId: 'dom-nz-3'
@@ -670,7 +670,7 @@ window.CHRONO_EVENT_LENSES['dom-au-2'] = {
 window.CHRONO_EVENT_LENSES['dom-au-3'] = {
   causalChain: {
     cause: 'South Australian suffragists argued that women needed not only the ballot, but also the legal right to help write the laws in Parliament.',
-    turningPoint: 'In 1894, South Australia passed a landmark bill granting women both the vote and the right to run as parliamentary candidates—a world first.',
+    turningPoint: 'In 1894, South Australia passed a landmark bill granting women both the vote and the right to run as parliamentary candidates, a first in the British Empire.',
     ripple: 'Paved the way for women’s national voting rights across federated Australia in 1902 and set a global democratic benchmark.',
     causeEventId: 'dom-au-2',
     rippleEventId: 'australia-federation'
@@ -687,7 +687,7 @@ window.CHRONO_EVENT_LENSES['dom-au-3'] = {
 window.CHRONO_EVENT_LENSES['dom-au-4'] = {
   causalChain: {
     cause: 'Profoundly deaf people with damaged inner-ear hair cells could not benefit from ordinary acoustic hearing aids.',
-    turningPoint: 'Inspired by watching seashells and blades of grass, Melbourne surgeon Graeme Clark implanted the first multi-channel cochlear implant in 1978.',
+    turningPoint: 'Inspired by watching seashells and blades of grass, Melbourne surgeon Graeme Clark implanted his multi-channel cochlear implant in 1978. It grew into the first widely used one.',
     ripple: 'Restored speech comprehension to hundreds of thousands of children and adults worldwide and anchored Australia’s medical-tech sector.',
     causeEventId: null,
     rippleEventId: 'dom-au-5'
@@ -722,7 +722,7 @@ window.CHRONO_EVENT_LENSES['dom-au-5'] = {
 window.CHRONO_EVENT_LENSES['dom-jp-1'] = {
   causalChain: {
     cause: 'Peaceful Heian court life in Kyoto cultivated refined literacy in native Japanese kana script among aristocratic women.',
-    turningPoint: 'Court lady Murasaki Shikibu completed The Tale of Genji around 1008 CE, crafting the world’s first full-length psychological novel.',
+    turningPoint: 'Court lady Murasaki Shikibu was writing The Tale of Genji. By 1008 people at court were already reading parts of it.',
     ripple: 'Set enduring literary standards for Japanese prose, seasonal aesthetics, and storytelling across East Asia and the world.',
     causeEventId: null,
     rippleEventId: 'dom-jp-2'
@@ -1151,7 +1151,7 @@ window.CHRONO_EVENT_LENSES['dom-tw-5'] = {
 // ---------------- CHINA (dom-cn-1..5) ----------------
 window.CHRONO_EVENT_LENSES['dom-cn-1'] = {
   causalChain: {
-    cause: 'Seasonal snowmelt turned Sichuan’s Min River into a deadly flood every spring, drowning farms before leaving the Chengdu plain parched in summer.',
+    cause: 'Seasonal snowmelt and rain turned the Min River into a deadly flood in summer and left the Chengdu plain dry in winter.',
     turningPoint: 'Around 256 BCE, Governor Li Bing carved a spillway channel and fish-mouth levee at Dujiangyan that divided floodwater naturally without blocking the river.',
     ripple: 'Turned the Chengdu plain into China’s "Land of Abundance" and still irrigates vast farmland more than 2,200 years later.',
     causeEventId: null,
@@ -1203,7 +1203,7 @@ window.CHRONO_EVENT_LENSES['dom-cn-3'] = {
 window.CHRONO_EVENT_LENSES['dom-cn-4'] = {
   causalChain: {
     cause: 'Qing dynasty defeats, foreign concessions, and failed top-down reforms convinced revolutionaries that only a republic could modernize China.',
-    turningPoint: 'An accidental bomb blast in Wuchang on October 10, 1911 sparked a soldiers’ uprising that rapidly spread across provinces and ended imperial rule.',
+    turningPoint: 'An accidental bomb blast in Hankou on 9 October 1911 sparked a soldiers’ uprising in Wuchang the next evening. It rapidly spread across provinces and ended imperial rule.',
     ripple: 'Overthrew over 2,000 years of dynastic monarchy and opened China’s turbulent search for modern republican governance.',
     causeEventId: 'dom-cn-3',
     rippleEventId: 'dom-cn-5'
@@ -1255,7 +1255,7 @@ window.CHRONO_EVENT_LENSES['dom-in-1'] = {
 window.CHRONO_EVENT_LENSES['dom-in-2'] = {
   causalChain: {
     cause: 'Rich delta irrigation and Chola maritime trade across the Bay of Bengal financed monumental granite architecture in Tamil Nadu.',
-    turningPoint: 'Completed in 1010 CE by Raja Raja Chola I, Thanjavur’s 66-meter granite Brihadeeswarar Temple crowned South Indian stone engineering.',
+    turningPoint: 'Completed in 1010 CE by Raja Raja Chola I, Thanjavur’s granite Brihadeeswarar Temple, about 60 metres high, crowned South Indian stone engineering.',
     ripple: 'Showcased Chola bronze casting, temple administration, and cultural links reaching across Southeast Asia.',
     causeEventId: 'dom-in-1',
     rippleEventId: 'dom-in-3'
@@ -1513,7 +1513,7 @@ window.CHRONO_EVENT_LENSES['dom-iran-1'] = {
 window.CHRONO_EVENT_LENSES['dom-iran-2'] = {
   causalChain: {
     cause: 'Drifting seasonal calendars disrupted Persian spring tax collection, farming schedules, and traditional Nowruz celebrations.',
-    turningPoint: 'In 1079 CE, astronomer-poet Omar Khayyam led scholars near Nishapur and Isfahan to design the Jalali solar calendar, accurate to one day in 5,000 years.',
+    turningPoint: 'In 1079 CE, astronomer-poet Omar Khayyam led scholars in Isfahan to design the Jalali solar calendar, which begins each year at the spring equinox.',
     ripple: 'Gave Iran one of the most astronomically exact calendars in human history, still used for the Iranian solar year today.',
     causeEventId: 'dom-iran-1',
     rippleEventId: 'dom-iran-3'
@@ -1548,7 +1548,7 @@ window.CHRONO_EVENT_LENSES['dom-iran-4'] = {
   causalChain: {
     cause: 'Royal debt, foreign concessions, and arbitrary rule sparked broad demands from merchants, clergy, and intellectuals for constitutional limits on power.',
     turningPoint: 'Mass peaceful protests in Tehran forced the Qajar Shah in 1906 to sign Iran’s first Constitution and convene an elected parliament (Majlis).',
-    ripple: 'Marked the Middle East’s first modern constitutional movement, inspiring democratic aspirations across the region.',
+    ripple: 'Gave Iran its first parliament and constitution, one of the earliest in the Middle East, and inspired hopes for democracy across the region.',
     causeEventId: 'dom-iran-3',
     rippleEventId: 'dom-iran-5'
   },
@@ -1582,7 +1582,7 @@ window.CHRONO_EVENT_LENSES['dom-iran-5'] = {
 window.CHRONO_EVENT_LENSES['dom-iraq-1'] = {
   causalChain: {
     cause: 'Assyrian King Ashurbanipal sought to collect every known medical, astronomical, legal, and literary work across Mesopotamia before tablets vanished.',
-    turningPoint: 'Around 650 BCE at Nineveh (near Mosul), royal scribes cataloged over 30,000 baked clay cuneiform tablets in the world’s first systematic library.',
+    turningPoint: 'Around 650 BCE at Nineveh (near Mosul), royal scribes cataloged over 30,000 baked clay cuneiform tablets in a library sorted by subject, one of the oldest that we know.',
     ripple: 'Preserved the Epic of Gilgamesh, ancient astronomy, and dictionaries that later unlocked Mesopotamian history for modern scholars.',
     causeEventId: null,
     rippleEventId: 'dom-iraq-2'
@@ -1668,7 +1668,7 @@ window.CHRONO_EVENT_LENSES['dom-iraq-5'] = {
 window.CHRONO_EVENT_LENSES['dom-pal-1'] = {
   causalChain: {
     cause: 'Mediterranean temples and households prized Arabian frankincense and myrrh, requiring a fortified port at the end of the desert caravan trail.',
-    turningPoint: 'By 332 BCE, Gaza thrived as the Mediterranean terminus of the Nabataean Incense Route across the Negev desert.',
+    turningPoint: 'By 332 BCE Gaza was already a rich port where Arabian incense reached the Mediterranean. In the next centuries the Nabataeans built up their own road across the Negev desert.',
     ripple: 'Connected southern Arabia and East Africa directly to Greek, Egyptian, and Roman maritime commerce for centuries.',
     causeEventId: null,
     rippleEventId: 'dom-pal-2'
@@ -1788,7 +1788,7 @@ window.CHRONO_EVENT_LENSES['dom-egypt-2'] = {
 window.CHRONO_EVENT_LENSES['dom-egypt-3'] = {
   causalChain: {
     cause: 'European and Asian steamships faced a grueling 10,000-kilometer detour around southern Africa to trade between the Mediterranean and Indian Ocean.',
-    turningPoint: 'Opened in 1869 across the Isthmus of Suez at Ismailia, the 193-kilometer sea-level Suez Canal joined the Mediterranean and Red Seas directly.',
+    turningPoint: 'Opened in 1869 across the Isthmus of Suez at Ismailia, the 164-kilometer sea-level Suez Canal joined the Mediterranean and Red Seas directly.',
     ripple: 'Transformed global maritime trade routes forever and placed Egypt at the strategic crossroads of world commerce.',
     causeEventId: 'dom-egypt-2',
     rippleEventId: 'dom-egypt-4'
@@ -1994,7 +1994,7 @@ window.CHRONO_EVENT_LENSES['dom-us-4'] = {
 window.CHRONO_EVENT_LENSES['dom-us-5'] = {
   causalChain: {
     cause: 'Bulky vacuum tubes and hand-soldered transistor circuits overheated and limited early computers and space guidance systems.',
-    turningPoint: 'In 1959 in Palo Alto, Robert Noyce and Fairchild Semiconductor engineers built the planar silicon integrated circuit—etching entire circuits onto one tiny chip.',
+    turningPoint: 'In 1959 in Palo Alto, Robert Noyce of Fairchild Semiconductor worked out how to print a whole circuit on one tiny silicon chip. His colleagues, led by Jay Last, had the first ones working in 1960.',
     ripple: 'Launched Silicon Valley and enabled microprocessors, personal computers, smartphones, and spacecraft navigation.',
     causeEventId: 'transistor-1947',
     rippleEventId: 'apollo-11'
@@ -2046,7 +2046,7 @@ window.CHRONO_EVENT_LENSES['dom-ca-2'] = {
 window.CHRONO_EVENT_LENSES['dom-ca-3'] = {
   causalChain: {
     cause: 'British Columbia agreed to join Canada only if promised a transcontinental railway linking the Pacific coast with eastern provinces.',
-    turningPoint: 'On November 7, 1885 at Craigellachie in the Rockies, Donald Smith drove the iron Last Spike completing the Canadian Pacific Railway.',
+    turningPoint: 'On November 7, 1885 at Craigellachie in the mountains of British Columbia, Donald Smith drove the iron Last Spike completing the Canadian Pacific Railway.',
     ripple: 'Bound Atlantic to Pacific across rugged shield and mountain ranges, transforming prairie settlement and Canadian nationhood.',
     causeEventId: 'canada-confederation',
     rippleEventId: 'dom-ca-4'
@@ -2099,7 +2099,7 @@ window.CHRONO_EVENT_LENSES['dom-mx-1'] = {
   causalChain: {
     cause: 'Maya agriculture, sacred festivals, and calendar cycles depended on precise tracking of equinoxes and Venus appearances.',
     turningPoint: 'Around 900 CE at Chichén Itzá, Maya astronomers built the spiral-stair El Caracol observatory with stone windows aligned to Venus and sunset angles.',
-    ripple: 'Showcased Mesoamerican mathematical mastery—including zero and long-count astronomy—accurate to minutes per century.',
+    ripple: 'Showcased Mesoamerican mathematical mastery—including zero, a long calendar count and tables that stayed close to the real Venus for a century.',
     causeEventId: null,
     rippleEventId: 'dom-mx-2'
   },
@@ -2115,7 +2115,7 @@ window.CHRONO_EVENT_LENSES['dom-mx-1'] = {
 window.CHRONO_EVENT_LENSES['dom-mx-2'] = {
   causalChain: {
     cause: 'Migrating into the Valley of Mexico with limited dry shoreline, the Mexica needed fertile farmland and defensible terrain.',
-    turningPoint: 'Founded in 1325 on marshy Lake Texcoco islands, Tenochtitlan expanded through engineered chinampa floating gardens and grand stone causeways.',
+    turningPoint: 'Founded in 1325 on marshy Lake Texcoco islands, Tenochtitlan expanded through engineered chinampa garden beds, staked into the shallow lake, and grand stone causeways.',
     ripple: 'Fed over 200,000 inhabitants with up to seven harvests a year, creating one of the world’s largest 15th-century metropolises.',
     causeEventId: 'dom-mx-1',
     rippleEventId: 'dom-mx-3'
@@ -2132,7 +2132,7 @@ window.CHRONO_EVENT_LENSES['dom-mx-2'] = {
 window.CHRONO_EVENT_LENSES['dom-mx-3'] = {
   causalChain: {
     cause: 'European and Asian empires hungered for reliable silver coinage to finance global ocean trade.',
-    turningPoint: 'The massive 1546 silver strike at Zacatecas turned New Spain into the world’s silver powerhouse, minting silver "pieces of eight."',
+    turningPoint: 'The massive 1546 silver strike at Zacatecas made New Spain one of the world’s great silver producers, minting silver "pieces of eight."',
     ripple: 'Circulated Mexican silver coins from Europe to Manila and Ming China, becoming the first truly global currency.',
     causeEventId: 'columbus-1492',
     rippleEventId: 'dom-mx-4'
@@ -2184,7 +2184,7 @@ window.CHRONO_EVENT_LENSES['dom-mx-5'] = {
 window.CHRONO_EVENT_LENSES['dom-cuba-1'] = {
   causalChain: {
     cause: 'After Haiti’s 1791 revolution ended Saint-Domingue’s sugar dominance, global prices surged and planters poured capital into Cuba.',
-    turningPoint: 'By c. 1795, Trinidad’s nearby Valley of the Sugar Mills boomed with water- and ox-driven cane mills making Cuba the world’s top sugar supplier.',
+    turningPoint: 'By c. 1795, Trinidad’s nearby Valley of the Sugar Mills boomed with water- and ox-driven cane mills and Cuba was on its way to becoming the world’s top sugar producer, which it was by about 1830.',
     ripple: 'Built dazzling colonial fortunes at the tragic cost of massive enslaved African labor, transforming Cuban music, culture, and demography.',
     causeEventId: null,
     rippleEventId: 'dom-cuba-2'
@@ -2218,7 +2218,7 @@ window.CHRONO_EVENT_LENSES['dom-cuba-2'] = {
 window.CHRONO_EVENT_LENSES['dom-cuba-3'] = {
   causalChain: {
     cause: 'Devastating outbreaks of yellow fever paralyzed tropical ports and baffled doctors who blamed foul night air or dirty clothes.',
-    turningPoint: 'In August 1881 in Havana, physician Carlos J. Finlay presented evidence proving Aedes aegypti mosquitoes transmit yellow fever from person to person.',
+    turningPoint: 'In August 1881 in Havana, physician Carlos J. Finlay argued that Aedes aegypti mosquitoes carry yellow fever from person to person. His first tests did not settle the question.',
     ripple: 'Once confirmed in 1900, Finlay’s discovery eradicated yellow fever in Havana, enabled construction of the Panama Canal, and saved millions across the tropics.',
     causeEventId: null,
     rippleEventId: 'dom-cuba-4'
@@ -2252,7 +2252,7 @@ window.CHRONO_EVENT_LENSES['dom-cuba-4'] = {
 window.CHRONO_EVENT_LENSES['dom-cuba-5'] = {
   causalChain: {
     cause: 'In 1959, nearly a quarter of Cuba’s population—and far more in rural provinces—could not read or write.',
-    turningPoint: 'In 1961, over 250,000 volunteers (mostly teenagers) traveled to rural farms like Camagüey, teaching 707,000 Cubans to read and write in one year.',
+    turningPoint: 'In 1961, about 250,000 volunteers (some 100,000 of them teenagers) traveled to farms and villages in provinces like Camagüey, teaching 707,000 Cubans to read and write in one year.',
     ripple: 'Dropped Cuba’s illiteracy rate below 4% almost overnight and built a lasting culture of universal education and medical training.',
     causeEventId: 'dom-cuba-4',
     rippleEventId: 'cuban-missile-crisis'
@@ -2295,7 +2295,7 @@ window.CHRONO_EVENT_LENSES['dom-uk-2'] = {
   dailyLife: {
     persona: 'Orange-Seller & Groundling Spectator at the Globe, London (1599)',
     scene: 'Standing shoulder-to-shoulder on crushed hazelnut shells beneath open sky, crowds gasp at trapdoor ghosts and cheer clever swordplay inches from the wooden stage.',
-    tools: 'Wicker fruit basket, copper penny coins & printed playbill',
+    tools: 'Wicker fruit basket, silver penny coins & printed playbill',
     food: 'Sweet Seville oranges, roasted hazelnuts, meat pie & cider',
     hope: 'Catching Shakespeare’s newest tragedy before rain clouds roll across the Thames'
   }
@@ -2476,7 +2476,7 @@ window.CHRONO_EVENT_LENSES['dom-de-2'] = {
 window.CHRONO_EVENT_LENSES['dom-de-3'] = {
   causalChain: {
     cause: 'Dozens of tiny German principalities collected customs tolls at every river bridge and border, choking trade and industry.',
-    turningPoint: 'In 1834, eighteen German states joined the Zollverein customs union centered on Frankfurt and Prussia, abolishing internal tariffs.',
+    turningPoint: 'In 1834, eighteen German states joined the Zollverein customs union led by Prussia, abolishing internal tariffs.',
     ripple: 'Sparked rapid railway construction, industrial coal-steel growth, and paved the economic road toward German unification.',
     causeEventId: 'dom-de-2',
     rippleEventId: 'germany-unification'
@@ -2545,7 +2545,7 @@ window.CHRONO_EVENT_LENSES['dom-it-1'] = {
 window.CHRONO_EVENT_LENSES['dom-it-2'] = {
   causalChain: {
     cause: 'Growing medieval Italian cities needed trained jurists and administrators well-versed in rediscovered Roman civil law.',
-    turningPoint: 'Founded in 1088 in Bologna, international student guilds organized formal faculties and degrees—creating the world’s oldest continuous university.',
+    turningPoint: 'Teaching in Bologna began around 1088. In the next hundred years or so foreign students formed guilds, and out of them grew faculties and degrees.',
     ripple: 'Established academic autonomy, lecture halls, and the very word "universitas" copied across Europe and the world.',
     causeEventId: 'dom-it-1',
     rippleEventId: 'dom-it-3'
@@ -2700,8 +2700,8 @@ window.CHRONO_EVENT_LENSES['dom-es-5'] = {
 window.CHRONO_EVENT_LENSES['dom-gr-1'] = {
   causalChain: {
     cause: 'Warring Greek city-states needed shared sacred festivals to honor Zeus and forge cultural unity despite fierce rivalries.',
-    turningPoint: 'In 776 BCE at Olympia, city-states honored a sacred Olympic Truce so athletes could compete in footraces, discus, and wrestling.',
-    ripple: 'Ran uninterrupted for over a millennium and inspired the modern international Olympic Games founded in 1896.',
+    turningPoint: 'From 776 BCE, by the later Greek count, runners raced at Olympia every four years. Wrestling, discus and chariot races were added in the centuries after.',
+    ripple: 'Ran for over a thousand years and inspired the modern international Olympic Games founded in 1896.',
     causeEventId: null,
     rippleEventId: 'dom-gr-2'
   },
@@ -2751,7 +2751,7 @@ window.CHRONO_EVENT_LENSES['dom-gr-3'] = {
 window.CHRONO_EVENT_LENSES['dom-gr-4'] = {
   causalChain: {
     cause: 'After winning freedom in the Greek War of Independence, war-torn towns lacked unified schools, courts, or stable currency.',
-    turningPoint: 'In 1828, Governor Ioannis Kapodistrias arrived in Nafplio—modern Greece’s first capital—to launch public schools, orphanages, and the phoenix silver coin.',
+    turningPoint: 'In 1828, Governor Ioannis Kapodistrias arrived in Nafplio, soon the capital, to launch public schools, orphanages, and the phoenix silver coin.',
     ripple: 'Laid the administrative institutions of the modern Greek state before the capital moved to Athens in 1834.',
     causeEventId: 'dom-gr-3',
     rippleEventId: 'dom-gr-5'
@@ -2786,7 +2786,7 @@ window.CHRONO_EVENT_LENSES['dom-gr-5'] = {
 window.CHRONO_EVENT_LENSES['dom-nl-1'] = {
   causalChain: {
     cause: 'Heavy Spanish taxation and religious persecution drove northern Low Countries provinces into prolonged revolt.',
-    turningPoint: 'In January 1579, seven northern provinces signed the Union of Utrecht, pledging mutual defense and guaranteeing freedom of conscience.',
+    turningPoint: 'In January 1579 the first northern provinces signed the Union of Utrecht, and others joined within months, pledging mutual defense and guaranteeing freedom of conscience.',
     ripple: 'Formed the constitutional backbone of the Dutch Republic, nurturing religious tolerance, science, painting, and maritime commerce.',
     causeEventId: null,
     rippleEventId: 'dutch-stock-exchange'

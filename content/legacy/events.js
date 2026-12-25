@@ -26,7 +26,7 @@ window.CHRONO_EVENTS = [
       'Sparked an explosion of philosophy, theater, history-writing, and civic architecture.',
       'Inspired modern constitutional republics more than two thousand years later.'
     ],
-    evidence: 'Inscribed marble decrees, bronze juror ballots (kleroteria), and firsthand accounts by Herodotus, Thucydides, and Aristotle’s Constitution of the Athenians.',
+    evidence: 'Inscribed marble decrees, bronze ballots and stone machines for drawing jurors by lot (kleroteria), and firsthand accounts by Herodotus, Thucydides, and Aristotle’s Constitution of the Athenians.',
     keyFigures: [
       { name: 'Cleisthenes', role: 'Statesman & democratic reformer' },
       { name: 'Pericles', role: 'Later leader of Athens’ golden age' }
@@ -54,13 +54,13 @@ window.CHRONO_EVENTS = [
     location: 'Babylon, Iraq',
     country: 'Iraq',
     coords: [44.4208, 32.5364],
-    summary: 'Cyrus the Great conquers Babylon and governs a vast empire through tolerance and local customs.',
+    summary: 'Cyrus the Great conquers Babylon and lets the peoples of his vast empire keep their gods and customs.',
     story: [
       'When Cyrus II entered Babylon in 539 BCE, he surprised the ancient world by sparing its temples and allowing exiled peoples—including Jewish communities—to return home and rebuild their sanctuaries. Rather than crushing local identities, the Achaemenid Persian Empire ruled as a federation of provinces linked by the Royal Road.',
       'This approach helped Persia become the largest empire the world had yet seen, stretching from Egypt and Greece all the way to the Indus Valley, held together by efficient postal couriers, standard coinage, and smart administration.'
     ],
     whyItMattered: [
-      'Created the blueprint for administering multi-ethnic empires peacefully for two centuries.',
+      'Showed how one empire could rule many peoples and let them keep their customs.',
       'Built the Royal Road—one of history’s first long-distance communication networks.',
       'Produced the Cyrus Cylinder, often celebrated as an early charter of religious tolerance.'
     ],
@@ -503,7 +503,7 @@ window.CHRONO_EVENTS = [
   },
   {
     id: 'al-khwarizmi-algebra',
-    title: 'Al-Khwarizmi Invents Algebra',
+    title: 'Al-Khwarizmi Gives Algebra Its Name',
     year: 820,
     yearLabel: 'c. 820 CE',
     era: 'postclassical',
@@ -548,14 +548,14 @@ window.CHRONO_EVENTS = [
     location: 'Cairo, Egypt',
     country: 'Egypt',
     coords: [31.2357, 30.0444],
-    summary: 'Ibn al-Haytham tests light with dark chambers, proving how human vision works through repeatable experiments.',
+    summary: 'Ibn al-Haytham tests light with dark chambers, showing with experiments that we see because light enters the eye.',
     story: [
       'For centuries, famous Greek philosophers argued that our eyes shot out invisible beams to see the world. In Cairo, scholar Ibn al-Haytham refused to accept authority without proof. Using a darkened room with a tiny pinhole—the camera obscura—he demonstrated that light travels in straight lines into the eye.',
       'In his seven-volume Book of Optics, he insisted that every hypothesis must be tested with controlled, repeatable experiments—becoming one of the earliest architects of the modern scientific method.'
     ],
     whyItMattered: [
       'Overturned ancient misconceptions about light, lenses, rainbows, and human vision.',
-      'Directly inspired eyeglasses, telescopes, microscopes, and modern cameras.',
+      'His book taught scholars in Europe about light and lenses for centuries.',
       'Championing skeptical testing over blind tradition reshaped science worldwide.'
     ],
     evidence: 'Extant Arabic and Latin manuscripts of Kitab al-Manazir (Book of Optics), widely cited by Roger Bacon and Kepler.',
@@ -665,7 +665,7 @@ window.CHRONO_EVENTS = [
     summary: 'Wealthy banking patrons and rediscovered ancient texts spark an explosion of art, humanism, and engineering.',
     story: [
       'In bustling Florence, thriving wool merchants and bankers like the Medici poured fortunes into artists, architects, and scholars. Rediscovering classical Greek and Roman manuscripts—many preserved in the Byzantine and Islamic worlds—thinkers embraced humanism: curiosity about the natural world and human potential.',
-      'Filippo Brunelleschi invented linear perspective and crowned Florence’s cathedral with a daring self-supporting dome. Soon Leonardo da Vinci, Michelangelo, and Botticelli turned art into a rigorous study of anatomy, light, and geometry.'
+      'Filippo Brunelleschi showed how to draw in linear perspective and crowned Florence’s cathedral with a daring self-supporting dome. Soon Leonardo da Vinci, Michelangelo, and Botticelli turned art into a rigorous study of anatomy, light, and geometry.'
     ],
     whyItMattered: [
       'Redefined European art, architecture, and education around observation and curiosity.',
@@ -932,7 +932,7 @@ window.CHRONO_EVENTS = [
     ],
     whyItMattered: [
       'United earthly mechanics and celestial astronomy under one universal lawbook.',
-      'Directly powered the Industrial Revolution, engineering, and eventual spaceflight.',
+      'Gave engineers rules that still work, from bridges to space flights.',
       'Inspired Enlightenment faith that nature follows understandable, discoverable patterns.'
     ],
     evidence: 'Newton’s annotated 1687 first edition preserved at Trinity College, Cambridge, and centuries of predictive testing.',
@@ -1698,7 +1698,7 @@ window.CHRONO_EVENTS = [
       'Combined with Colossus (one of the world’s first programmable electronic computers) to break the Lorenz cipher, decrypted "Ultra" intelligence helped Allies track U-boats, plan D-Day, and by many historians’ estimates shorten World War II in Europe by up to two years.'
     ],
     whyItMattered: [
-      'Directly saved millions of lives and shifted the Battle of the Atlantic and D-Day.',
+      'Is thought to have shortened the war and helped in the Battle of the Atlantic and on D-Day.',
       'Launched modern electronic computing, cryptography, and computer science.',
       'Showed the decisive power of Polish, British, and Allied scientific collaboration.'
     ],
@@ -1835,7 +1835,7 @@ window.CHRONO_EVENTS = [
     location: 'Kuwait & Iraq',
     country: 'Iraq',
     coords: [47.9774, 29.3759],
-    summary: 'A 42-nation UN coalition expels Iraqi forces from Kuwait—marking the debut of precision-guided, satellite-era warfare.',
+    summary: 'A coalition of about 35 countries, led by the USA and approved by the United Nations, expels Iraqi forces from Kuwait—marking the debut of precision-guided, satellite-era warfare.',
     story: [
       'Trigger: In August 1990, Saddam Hussein’s Iraq invaded neighboring Kuwait over debt and oil disputes, threatening global energy security.',
       'What Happened & Result: Backed by UN resolutions, a broad coalition including the United States, UK, France, Egypt, and Gulf states launched Operation Desert Storm in January 1991. Using stealth aircraft, GPS navigation, and precision-guided munitions, coalition forces liberated Kuwait in a 100-hour ground campaign—broadcast live on 24-hour global television.'
@@ -1909,7 +1909,7 @@ window.CHRONO_EVENTS = [
     coords: [-74.4013, 40.6838],
     summary: 'Replacing hot, fragile vacuum tubes with a tiny solid-state switch sparks the entire digital revolution.',
     story: [
-      'In December 1947 at Bell Labs, John Bardeen, Walter Brattain, and William Shockley built the first point-contact transistor—a microscopic electronic switch made of semiconductor material.',
+      'In December 1947 at Bell Labs, John Bardeen and Walter Brattain, in William Shockley’s group, built the first point-contact transistor—an electronic switch the size of a fingertip, made of semiconductor material.',
       'Shrinking from room-sized computers to billions of transistors on a single silicon fingernail chip—especially powered later by TSMC in Taiwan—the transistor underpins smartphones, AI, satellites, and every modern device.'
     ],
     whyItMattered: [
@@ -1949,7 +1949,7 @@ window.CHRONO_EVENTS = [
       'Funding risky spice voyages to Asia used to require royal treasuries or ultra-wealthy merchants. In 1602, the Dutch East India Company (VOC) invited ordinary citizens—bakers, teachers, and merchants—to buy tradable shares in the company, creating the world’s first public stock market in Amsterdam.',
       'This financial breakthrough helped turn a small republic into a 17th-century economic powerhouse, though it also fueled fierce colonial monopolies in Asia.'
     ],
-    funFact: 'The oldest surviving share certificate ever found belonged to a Dutch maidservant who invested in the VOC in 1606!',
+    funFact: 'One of the first people to buy a share in the VOC in 1602 was a maidservant in Amsterdam, Neeltgen Cornelis!',
     kidSummary: 'Instead of one rich king paying for a giant ship, Amsterdam invented a way for lots of regular people to pitch in together and share the profits.',
     whyItMattered: [
       'Invented modern public stock markets, shares, and dividends.',
@@ -2049,7 +2049,7 @@ window.CHRONO_EVENTS = [
       'Each consonant letter is literally shaped to mirror the position of the tongue, teeth, or lips when pronouncing it—so intuitive that beginners can learn to read Hangul in a single afternoon.'
     ],
     funFact: 'South Korea celebrates a national holiday—Hangul Day—every October 9 just to honor its alphabet!',
-    kidSummary: 'A kind king wanted everyone—not just rich scholars—to read books, so he invented a super-easy alphabet where the letters are shaped like your mouth when you say them!',
+    kidSummary: 'A kind king wanted everyone—not just rich scholars—to read books, so he invented a super-easy alphabet where many letters show the shape your mouth makes when you say them!',
     whyItMattered: [
       'Dramatically democratized literacy, poetry, and learning across Korea.',
       'Praised by modern linguists worldwide as a masterpiece of human-centered design.'
@@ -2116,9 +2116,9 @@ window.CHRONO_EVENTS = [
       'Translated into Latin, the Canon became required reading at universities from Paris and Padua to Baghdad for more than six centuries.'
     ],
     funFact: 'Ibn Sina finished mastering all of medicine by the time he was just 18 years old!',
-    kidSummary: 'Nearly 1,000 years ago, a brilliant young doctor wrote the world’s favorite medical guidebook—explaining how germs spread and how to keep sick people separated so others stay safe.',
+    kidSummary: 'Nearly 1,000 years ago, a brilliant young doctor wrote a medical guidebook that doctors from Persia to Europe used for centuries—explaining how germs spread and how to keep sick people separated so others stay safe.',
     whyItMattered: [
-      'Introduced systematic clinical drug testing and quarantine concepts.',
+      'Gave doctors clear rules for testing a medicine.',
       'Bridged ancient and modern medicine for over 600 years.'
     ],
     evidence: 'Hundreds of surviving Arabic and Latin editions of Al-Qanun fi al-Tibb.',

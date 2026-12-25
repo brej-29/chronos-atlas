@@ -79,7 +79,7 @@ window.CHRONO_COMPARISONS = {
         eventId: 'augustus-empire',
         governance: 'Emperor backed by Senate, professional legions, and municipal self-rule across Mediterranean provinces.',
         scienceAndTech: 'Waterproof volcanic concrete, soaring arches & aqueducts, 50,000 miles of paved stone highways, Julian calendar.',
-        economyAndTrade: 'Silver denarius coin used from Scotland to Egypt; massive grain fleets from Alexandria feeding Rome’s million residents.',
+        economyAndTrade: 'Silver denarius coin used from Britain to Syria; massive grain fleets from Alexandria feeding Rome’s million residents.',
         dailyLife: 'Bustling public baths, apartment blocks (insulae), olive oil lamps, Latin & Greek street signs, forum law courts.'
       },
       right: {
@@ -88,7 +88,7 @@ window.CHRONO_COMPARISONS = {
         eventId: 'cai-lun-paper',
         governance: 'Emperor supported by salaried Confucian scholar-officials chosen for merit and trained at the Imperial University.',
         scienceAndTech: 'Cai Lun’s true paper (105 CE), blast-furnace cast iron, seismoscope to detect distant earthquakes, wheelbarrow.',
-        economyAndTrade: 'Silk Road oasis trade westward from Chang’an; state monopolies on salt & iron, bronze wuzhu coins, and public grain reserves.',
+        economyAndTrade: 'Silk Road oasis trade westward from Chang’an; busy salt and iron workshops, bronze wuzhu coins, and public grain reserves.',
         dailyLife: 'Walled neighborhood wards, millet & rice markets, hemp or silk robes, newly affordable paper notebooks replacing heavy bamboo.'
       },
       keyTakeaway: 'Rome held its empire together through Roman citizenship, legions, and coastal shipping; Han China endured through a shared non-phonetic script and a trained civil-service bureaucracy that future dynasties revived again and again.'
@@ -107,7 +107,7 @@ window.CHRONO_COMPARISONS = {
         governance: 'Caliphates governing cosmopolitan capitals where judges, governors, and Viziers oversaw multi-faith cities under Islamic and civil law.',
         scienceAndTech: 'Ibn al-Haytham’s camera obscura & experimental optics (1021), Ibn Sina’s Canon of Medicine (1025), algebra, astrolabes, and public hospitals.',
         economyAndTrade: 'Gold dinars, paper checks (sakk), and Indian Ocean dhow fleets linking Cairo, Baghdad, East Africa, India, and China.',
-        dailyLife: 'Shaded bazaars, public libraries, tiled courtyard houses, coffee and spice merchants, and vibrant Arabic translation academies.'
+        dailyLife: 'Shaded bazaars, public libraries, tiled courtyard houses, paper and spice merchants, and vibrant Arabic translation academies.'
       },
       right: {
         name: 'Northern Song Dynasty China',
@@ -134,7 +134,7 @@ window.CHRONO_COMPARISONS = {
         governance: 'Centralized Sultanate administering Anatolia, the Balkans, and soon the Levant through merit-trained palace officials and self-governing religious millets.',
         scienceAndTech: 'Giant bronze siege artillery, earthquake-resistant dome engineering inspired by Hagia Sophia, naval cartography (Piri Reis).',
         economyAndTrade: 'Commanding the Bosporus crossroads of Black Sea grain, Persian silk, and Asian spices flowing toward European buyers.',
-        dailyLife: 'Bustling Grand Bazaar, imperial mosque complexes with free soup kitchens and schools, coffeehouse storytelling, and multi-lingual port neighborhoods.'
+        dailyLife: 'Bustling Grand Bazaar, imperial mosque complexes with free soup kitchens and schools, storytellers and shadow plays, and multi-lingual port neighborhoods.'
       },
       right: {
         name: 'Renaissance Italy (Florence & Venice)',
@@ -153,7 +153,7 @@ window.CHRONO_COMPARISONS = {
       yearLabel: 'c. 1630 CE',
       year: 1630,
       questionForStudents: 'Can a country grow rich and peaceful by opening to every ocean—or by closing its borders to almost the entire world?',
-      sharedConnection: 'Even under Japan’s strict seclusion (sakoku), Dutch merchants were the single European nation allowed to trade at Nagasaki’s artificial island of Dejima—exchanging telescopes and medical books for Japanese silver and copper.',
+      sharedConnection: 'From 1641, under Japan’s strict seclusion (sakoku), the Dutch were the only Europeans allowed to trade, from Nagasaki’s artificial island of Dejima—exchanging telescopes and medical books for Japanese silver and copper.',
       left: {
         name: 'Dutch Republic (Amsterdam)',
         countryId: 'netherlands',
@@ -170,7 +170,7 @@ window.CHRONO_COMPARISONS = {
         governance: 'Military shogunate keeping strict peace across 250+ feudal samurai domains while tightly limiting foreign travel and trade.',
         scienceAndTech: 'Precision hydraulic irrigation, woodblock printing, and later "Dutch Learning" (rangaku) translating European anatomy and astronomy texts.',
         economyAndTrade: 'Self-sufficient rice-tax economy, standardized coastal shipping, and rapid growth of domestic merchant houses in Osaka and Edo.',
-        dailyLife: 'A peaceful million-person capital filled with kabuki theaters, haiku poetry clubs, high urban literacy, public baths, and thriving craft guilds.'
+        dailyLife: 'A peaceful, fast-growing capital (a million people by about 1720) filled with kabuki theaters, poetry clubs, high urban literacy, public baths, and thriving craft guilds.'
       },
       keyTakeaway: 'The Dutch Republic bet everything on open global finance and sea trade, while Tokugawa Japan chose 250 years of domestic peace and internal culture—two opposite paths that still met quietly on Nagasaki harbor.'
     },
@@ -180,7 +180,7 @@ window.CHRONO_COMPARISONS = {
       yearLabel: 'c. 1875 CE',
       year: 1875,
       questionForStudents: 'How did Britain spend a century inventing the Industrial Age while Japan caught up in barely a single generation?',
-      sharedConnection: 'Japan sent the Iwakura Mission directly to British shipyards, cotton mills, and rail offices in 1872, hiring British engineers to help build Japan’s first Tokyo–Yokohama railway.',
+      sharedConnection: 'Japan sent the Iwakura Mission directly to British shipyards, cotton mills, and rail offices in 1872. British engineers were already in Japan, building the first railway from Tokyo to Yokohama.',
       left: {
         name: 'Meiji Japan',
         countryId: 'japan',
@@ -213,7 +213,7 @@ window.CHRONO_COMPARISONS = {
         countryId: 'new-zealand',
         eventId: 'nz-treaty-waitangi',
         governance: 'Single unitary Parliament shaped by the 1840 Treaty of Waitangi, 4 reserved Māori seats (1867), and world-first universal women’s suffrage (1893).',
-        scienceAndTech: 'Refrigerated steamships (since 1882) enabling butter, cheese, and lamb exports to reach London fresh across 12,000 miles of ocean.',
+        scienceAndTech: 'Refrigerated ships (since 1882) enabling butter, cheese, and lamb exports to reach London fresh across 12,000 miles of ocean.',
         economyAndTrade: 'Pastoral farming exports, state-backed rail and hydro-electric planning, and pioneering old-age pensions and industrial arbitration courts.',
         dailyLife: 'Small coastal towns and rural farms, growing Māori–Pākehā civic engagement, and pride in being a progressive "social laboratory" of the South Seas.'
       },
@@ -221,7 +221,7 @@ window.CHRONO_COMPARISONS = {
         name: 'Commonwealth of Australia',
         countryId: 'australia',
         eventId: 'australia-federation',
-        governance: 'Six self-governing colonies uniting via public referendums into a federal Commonwealth (Jan 1, 1901) with a Senate, House, and High Court—while excluding First Nations people from citizenship.',
+        governance: 'Six self-governing colonies uniting via public referendums into a federal Commonwealth (Jan 1, 1901) with a Senate, House, and High Court—while leaving First Nations people out of the national count and, in most places, the vote.',
         scienceAndTech: 'Overland Telegraph linking Adelaide to London, stump-jump plows, and drought-resistant Federation wheat varieties.',
         economyAndTrade: 'Erasing internal colonial tariffs to create one continent-wide common market built on wool, gold, wheat, and coastal shipping.',
         dailyLife: 'Fast-growing port capitals (Melbourne serving as temporary federal seat, Sydney), suburban brick cottages, cricket pitches, and fierce union labor politics.'
@@ -275,7 +275,7 @@ window.CHRONO_COMPARISONS = {
         name: 'United Arab Emirates (UAE)',
         countryId: 'uae',
         eventId: 'uae-union-1971',
-        governance: 'Four-year-old federation of seven emirates (founded Dec 1971) uniting Abu Dhabi’s leadership and oil wealth with Dubai’s agile merchant tradition.',
+        governance: 'Four-year-old federation of seven emirates (six in December 1971, the seventh in February 1972) uniting Abu Dhabi’s leadership and oil wealth with Dubai’s agile merchant tradition.',
         scienceAndTech: 'Rapid construction of desalination plants turning seawater into drinking water, deepwater Port Rashid & Jebel Ali harbor dredging, and desert highways.',
         economyAndTrade: 'Reinvesting early oil revenues into duty-free port infrastructure, Gulf air corridors, and modern banking so trade would outlast oil.',
         dailyLife: 'Pearl-diving and mud-brick creek towns transforming almost overnight as concrete villas, free modern clinics, new schools, and international workers arrived.'

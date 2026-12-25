@@ -46,7 +46,7 @@ window.CHRONO_GLOSSARY = [
     category: 'Governance',
     simple: 'A looser alliance of separate colonies, tribes, or states that cooperate on shared goals while keeping strong independence.',
     whyStudentsCare: 'Confederations often appear as stepping stones toward tighter national unions when neighbors need shared defense or trade.',
-    example: 'The Canadian Confederation of 1867 or the Dutch Republic’s Seven United Provinces.'
+    example: 'The Dutch Republic’s Seven United Provinces. (Canada in 1867 used the word too, but built a much closer union, a federation.)'
   },
   {
     id: 'dominion',
@@ -226,7 +226,7 @@ window.CHRONO_GLOSSARY = [
     category: 'Governance',
     simple: 'The historic process by which colonized lands broke free from European or foreign empires to become independent nations.',
     whyStudentsCare: 'Between 1945 and 1975, decolonization created dozens of new nations across Asia, Africa, the Middle East, and the Caribbean.',
-    example: 'India (1947), Malaysia (1957), and Singapore (1965) emerging from British rule.'
+    example: 'India (1947), Ghana (1957) and Malaya (1957) becoming independent from Britain.'
   },
   {
     id: 'partition',
@@ -545,7 +545,7 @@ window.CHRONO_GLOSSARY = [
     category: 'Science & Tech',
     simple: 'The unified force linking electricity and magnetism, where moving magnets create electric currents and currents create magnetic fields.',
     whyStudentsCare: 'Without Michael Faraday’s discovery of electromagnetic induction, there would be no power grids, generators, motors, or radio.',
-    example: 'Faraday spinning a copper coil near a magnet in 1831 to generate steady electric current.'
+    example: 'Faraday spinning a copper disc between the ends of a magnet in 1831 to generate steady electric current.'
   },
   {
     id: 'relativity',
@@ -616,7 +616,7 @@ window.CHRONO_GLOSSARY = [
     matches: ['cryptanalysis', 'ciphers', 'cipher'],
     category: 'Science & Tech',
     simple: 'A secret code system that scrambles a message using a hidden key so only someone with the right key—or clever cryptanalysis—can read it.',
-    whyStudentsCare: 'Breaking enemy ciphers saved millions of lives in WWII, and modern math ciphers protect every online bank login today.',
+    whyStudentsCare: 'Breaking enemy ciphers is thought to have shortened WWII, and modern math ciphers protect every online bank login today.',
     example: 'Al-Kindi’s frequency analysis in 9th-century Baghdad and Bletchley Park breaking Enigma.'
   },
   {
@@ -626,7 +626,7 @@ window.CHRONO_GLOSSARY = [
     category: 'Science & Tech',
     simple: 'A German WWII rotating-wheel cipher machine with trillions of daily settings, broken by Polish mathematicians and Alan Turing’s team.',
     whyStudentsCare: 'Cracking Enigma at Bletchley Park helped win the Battle of the Atlantic and gave birth to early electronic computing.',
-    example: 'Marian Rejewski’s Polish Bomba and Alan Turing’s Bombe machines decoding German U-boat orders.'
+    example: 'Marian Rejewski’s Polish bomba and Alan Turing’s Bombe, machines that searched for each day’s Enigma settings.'
   },
   // Wait - let's check Hyperlink! That makes 23 in Science & Tech if we add Hyperlink; let's count carefully at the end!
   {

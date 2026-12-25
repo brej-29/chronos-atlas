@@ -237,7 +237,7 @@ window.CHRONO_NATIONS = [
     coords: [54.3773, 24.4539],
     capital: 'Abu Dhabi',
     formedLabel: '1971 (Union of Seven Emirates)',
-    summary: 'Historically rooted in pearling and maritime trade; seven emirates united in 1971 to build a global crossroads.',
+    summary: 'Historically rooted in pearling and maritime trade; six emirates united in 1971 and a seventh joined in 1972 to build a global crossroads.',
     overview: [
       'For millennia, the Gulf coast hosted thriving pearling towns, copper trade, and maritime links to Mesopotamia and India. Following 19th-century treaties with Britain, the region was known as the Trucial States.',
       'When Britain withdrew in 1971, Sheikh Zayed bin Sultan Al Nahyan and fellow rulers peacefully united Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Fujairah, and (in early 1972) Ras Al Khaimah into the United Arab Emirates.'
@@ -436,7 +436,7 @@ window.CHRONO_NATIONS = [
     summary: 'After centuries of Renaissance city-states and kingdoms, Italy unified in 1861 and became a republic in 1946.',
     overview: [
       'Heart of the ancient Roman Empire and later the Renaissance, the Italian peninsula remained divided into rival republics and kingdoms for over 1,300 years.',
-      'Led by Cavour and Garibaldi, the Risorgimento unified Italy in 1861, adding Rome as capital in 1870. After WWII, voters chose a parliamentary republic in 1946.'
+      'Led by Cavour and Garibaldi, the Risorgimento unified Italy in 1861. Rome was taken in 1870 and became the capital in 1871. After WWII, voters chose a parliamentary republic in 1946.'
     ],
     milestones: [
       { year: '509 BCE', title: 'Roman Republic', note: 'Forges foundational law and engineering.' },
@@ -517,7 +517,7 @@ window.CHRONO_NATIONS = [
     formedLabel: '966 CE · 1791 (Constitution) · 1918 / 1989',
     summary: 'Adopted Europe’s first modern constitution (1791), endured partitions and WWII, and sparked the end of Communism via Solidarity.',
     overview: [
-      'The Polish–Lithuanian Commonwealth was once Europe’s largest state, known for religious tolerance and home to Copernicus. Though erased by neighboring empires for 123 years, Polish identity survived and independence returned in 1918.',
+      'The Polish–Lithuanian Commonwealth was once one of Europe’s largest states, known for religious tolerance. Though erased by neighboring empires for 123 years, Polish identity survived and independence returned in 1918.',
       'In the 1980s, the peaceful Solidarity labor movement led by Lech Wałęsa helped end Communist rule across Eastern Europe in 1989.'
     ],
     milestones: [
@@ -540,7 +540,7 @@ window.CHRONO_NATIONS = [
     formedLabel: '1776 (Declaration) · 1787 (Constitution)',
     summary: 'Thirteen colonies broke from Britain to forge a constitutional federal republic that shaped global industry, democracy, and science.',
     overview: [
-      'Built on lands inhabited by diverse Indigenous nations for millennia, thirteen British colonies declared independence in 1776 and ratified a written Constitution in 1787.',
+      'Built on lands inhabited by diverse Indigenous nations for millennia, thirteen British colonies declared independence in 1776 and wrote a Constitution in 1787, in force from 1789.',
       'The Civil War (1861–1865) ended slavery and preserved the Union. In the 20th century, the U.S. played decisive roles in both World Wars, the Space Race, and the digital revolution.'
     ],
     milestones: [

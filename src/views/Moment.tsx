@@ -38,7 +38,7 @@ export function Moment({ close }: { close: () => void }) {
           </li>
         )
       })}</ul>
-      <p className="credit">Population estimates: HYDE and UN, via Our World in Data. Click anywhere on the globe to see who ruled that spot.</p>
+      <p className="credit">Population estimates: HYDE and UN, via Our World in Data. Click anywhere on the globe to see what the old maps show there.</p>
     </div>
   )
 }

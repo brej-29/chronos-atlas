@@ -328,11 +328,11 @@ window.CHRONO_DEEP_CHRONICLES['iran'] = {
       coords: [58.7958, 36.2133],
       domestic: true,
       summary: 'Working under Seljuk patronage, Nishapur polymath Omar Khayyam calculated the length of the solar year with extraordinary precision.',
-      kidSummary: 'Nearly 500 years before Europe fixed its leap-year calendar, Iranian scientist Omar Khayyam measured the Earth’s trip around the Sun so accurately his calendar only slips one day in 5,000 years!',
+      kidSummary: 'Nearly 500 years before Europe fixed its leap-year calendar, Iranian scientist Omar Khayyam helped to measure the year so well that his calendar kept in step with the seasons for centuries.',
       funFact: 'Khayyam also wrote a groundbreaking book on algebra that solved cubic equations geometrically using intersecting curves!',
       story: [
-        'Born in the Silk Road metropolis of Nishapur in Khorasan, Omar Khayyam was celebrated in his lifetime far more as a master mathematician and astronomer than as a poet. Invited by Sultan Malik-Shah I and vizier Nizam al-Mulk to lead a team of astronomers, he measured the tropical year at 365.24219858 days—virtually matching modern atomic measurements.',
-        'Completed in 1079 CE, the resulting Jalali calendar anchored New Year’s Day (Nowruz) directly to the exact astronomical vernal equinox. Its leap-year accuracy surpassed the Gregorian calendar introduced in Europe five centuries later and remains the basis of Iran’s civil calendar today.'
+        'Born in the Silk Road metropolis of Nishapur in Khorasan, Omar Khayyam was celebrated in his lifetime far more as a master mathematician and astronomer than as a poet. Invited by Sultan Malik-Shah I and vizier Nizam al-Mulk to lead a team of astronomers, he helped to measure the length of the year very precisely. His exact figure is not known. The very long numbers on some websites are modern.',
+        'Completed in 1079 CE, the resulting Jalali calendar anchored New Year’s Day (Nowruz) directly to the exact astronomical vernal equinox. It keeps closer to the seasons than the Gregorian calendar introduced in Europe five centuries later, and a version of it remains the basis of Iran’s civil calendar today.'
       ],
       whyItMattered: [
         'Delivered one of the most astronomically accurate calendars in human history.',
@@ -461,14 +461,14 @@ window.CHRONO_DEEP_CHRONICLES['iraq'] = {
     {
       period: '3500 – 539 BCE',
       title: 'Sumer, Babylon & Assyria',
-      narrative: 'Between the fertile floodplains of the Tigris and Euphrates, Sumerians built humanity’s first cities, invented cuneiform writing on clay tablets, and divided circles into 360 degrees and hours into 60 minutes. Subsequent Akkadian, Babylonian, and Assyrian empires codified written law under Hammurabi, erected ziggurats, and compiled royal libraries. By the 6th century BCE, Nebuchadnezzar II turned Babylon into antiquity’s most dazzling walled metropolis.',
+      narrative: 'Between the fertile floodplains of the Tigris and Euphrates, Sumerians built humanity’s first cities, invented cuneiform writing on clay tablets, and counted in sixties, which is why our hours still have 60 minutes and our circles 360 degrees. Subsequent Akkadian, Babylonian, and Assyrian empires codified written law under Hammurabi, erected ziggurats, and compiled royal libraries. By the 6th century BCE, Nebuchadnezzar II turned Babylon into antiquity’s most dazzling walled metropolis.',
       keyMoment: 'Around 650 BCE, Assyrian King Ashurbanipal assembled over 30,000 clay tablets at Nineveh, preserving the Epic of Gilgamesh.'
     },
     {
       period: '539 BCE – 637 CE',
       title: 'Persian & Hellenistic Crossroads',
       narrative: 'After Cyrus the Great absorbed Babylon into the Persian Empire, Mesopotamia served as an agricultural breadbasket and commercial hub connecting the Mediterranean to India. Alexander the Great died in Babylon in 323 BCE, leaving Greek-speaking Seleucid cities alongside enduring Aramaic and Babylonian astronomical schools. Later, Parthian and Sasanian rulers governed from twin capitals at Seleucia-Ctesiphon on the Tigris.',
-      keyMoment: 'Babylonian scribes in the Hellenistic era perfected mathematical astronomy capable of predicting lunar and planetary eclipses.'
+      keyMoment: 'Babylonian scribes in the Hellenistic era perfected mathematical astronomy capable of predicting eclipses and the paths of the planets.'
     },
     {
       period: '637 – 1258 CE',
@@ -736,10 +736,10 @@ window.CHRONO_DEEP_CHRONICLES['palestine'] = {
       coords: [34.4668, 31.5017],
       domestic: true,
       summary: 'By the 4th century BCE, Gaza’s coastal port served as the vital Mediterranean outlet for Arabian frankincense caravans arriving across the Negev.',
-      kidSummary: 'Over 2,300 years ago, camel trains carrying precious frankincense across scorching deserts ended their long march at Gaza’s port to load onto Greek and Roman ships!',
+      kidSummary: 'Over 2,300 years ago, camel trains carrying precious frankincense across scorching deserts ended their long march at Gaza’s port to be loaded onto Greek ships.',
       funFact: 'Ancient Gaza was so strongly fortified on its desert hilltop that Alexander the Great had to besiege the city for two full months in 332 BCE!',
       story: [
-        'Long before modern borders, Gaza stood at the strategic hinge where desert caravan trails from southern Arabia and Nabataean Petra met the open Mediterranean Sea. Nabataean and local merchants guided hundreds of camels laden with frankincense, myrrh, and Indian spices into Gaza’s warehouses, transferring cargo onto ships bound for Athens, Alexandria, and Rome.',
+        'Long before modern borders, Gaza stood at the strategic hinge where desert caravan trails from southern Arabia, and later from Petra of the Nabataeans, met the open Mediterranean Sea. Nabataean and local merchants guided hundreds of camels laden with frankincense, myrrh, and Indian spices into Gaza’s warehouses, transferring cargo onto ships bound for Athens, Alexandria, and Rome.',
         'When Alexander the Great marched toward Egypt in 332 BCE, Gaza’s stubborn defense showed the immense wealth and autonomy of this commercial crossroads. Over the following centuries, Gaza prospered both as a maritime entrepôt and later as a renowned classical school of rhetoric and philosophy.'
       ],
       whyItMattered: [
@@ -800,8 +800,8 @@ window.CHRONO_DEEP_CHRONICLES['palestine'] = {
       coords: [35.2354, 31.7780],
       domestic: true,
       summary: 'Completed in 691 CE under Caliph Abd al-Malik, the Dome of the Rock blended Byzantine craft with Islamic geometry and calligraphy.',
-      kidSummary: 'Finished in 691 CE, Jerusalem’s octagonal Dome of the Rock sparkles with golden dome tiles and colorful mosaics showing trees, jewels, and graceful Arabic writing!',
-      funFact: 'The Dome of the Rock is the oldest surviving monumental building in the Islamic world—standing for more than 1,330 years!',
+      kidSummary: 'Finished in 691 CE, Jerusalem’s octagonal Dome of the Rock sparkles with a golden dome and colourful mosaics showing trees, jewels, and graceful Arabic writing!',
+      funFact: 'The Dome of the Rock is the oldest great Islamic building still standing. It is more than 1,330 years old!',
       story: [
         'Rising above the ancient limestone plateau of the Haram al-Sharif (Temple Mount), the Dome of the Rock was commissioned by Umayyad Caliph Abd al-Malik and completed around 691–692 CE. Master artisans trained in Syrian and Byzantine workshops crafted an octagonal ambulatory crowned by a soaring wooden double dome.',
         'Inside, dazzling glass and mother-of-pearl mosaics depict winged crowns, scrolling vines, and the earliest monumental Quranic calligraphy band in architectural history. Over the centuries, Ayyubid, Mamluk, and Ottoman restorations refreshed its outer ceramic tiles while preserving its iconic silhouette.'
@@ -833,7 +833,7 @@ window.CHRONO_DEEP_CHRONICLES['palestine'] = {
       domestic: true,
       summary: 'Galilean ruler Zahir al-Umar rebuilt Acre into a fortified port whose cotton exports linked northern Palestinian villages directly to European markets.',
       kidSummary: 'In the 1700s, a local leader named Zahir al-Umar rebuilt the stone walls of Acre and turned northern Palestine’s cotton farms into a booming coastal trade hub!',
-      funFact: 'Zahir al-Umar’s defenses in Acre were built so strongly that decades later, in 1799, they famously stopped Napoleon Bonaparte’s army in its tracks!',
+      funFact: 'In 1799 Napoleon Bonaparte besieged Acre and had to give up. By then a later ruler had made Zahir al-Umar’s walls stronger.',
       story: [
         'In the mid-18th century, Ottoman provincial authority weakened while European textile mills hungered for raw cotton. Sensing an opportunity, local Galilean strongman Zahir al-Umar established an autonomous administration centered in Acre around 1750, curbing highway banditry and offering tax incentives to farmers.',
         'By clearing Acre’s silted harbor and dealing directly with French merchants in Marseille, Zahir transformed northern Palestine into a thriving cash-crop economy that funded fortified khans, mosques, churches, and tolerant urban life across Acre, Nazareth, and Haifa.'
@@ -959,7 +959,7 @@ window.CHRONO_DEEP_CHRONICLES['egypt'] = {
       kidSummary: 'In 240 BCE, scientist Eratosthenes compared noon shadows in two Egyptian cities and calculated how big around Planet Earth is—using only sticks, geometry, and camel pace measurements!',
       funFact: 'Eratosthenes also invented the word "geography" and designed a famous number-filtering trick called the Sieve of Eratosthenes to find prime numbers!',
       story: [
-        'Serving as chief scholar of the Great Library of Alexandria around 240 BCE, Eratosthenes read a report that at noon on the summer solstice in southern Syene (modern Aswan), sunlight fell straight down a deep well without casting any shadow. At that exact same moment in Alexandria far to the north, a vertical obelisk cast a shadow measuring about 7.2 degrees—one-fiftieth of a full circle.',
+        'Serving as chief scholar of the Great Library of Alexandria around 240 BCE, Eratosthenes read a report that at noon on the summer solstice in southern Syene (modern Aswan), sunlight fell straight down a deep well without casting any shadow. At that exact same moment in Alexandria far to the north, an upright rod cast a shadow measuring about 7.2 degrees—one-fiftieth of a full circle.',
         'Multiplying the surveyed road distance between Alexandria and Syene by 50, Eratosthenes arrived at a planetary circumference remarkably close to the true 40,075 kilometers. It was one of antiquity’s purest triumphs of observation paired with simple Euclidean geometry.'
       ],
       whyItMattered: [
@@ -1019,7 +1019,7 @@ window.CHRONO_DEEP_CHRONICLES['egypt'] = {
       country: 'Egypt',
       coords: [32.2735, 30.5965],
       domestic: true,
-      summary: 'Opened in 1869 across the Isthmus of Suez, the 193-kilometer canal linked the Mediterranean and Red Seas and revolutionized global shipping.',
+      summary: 'Opened in 1869 across the Isthmus of Suez, the 164-kilometer canal linked the Mediterranean and Red Seas and revolutionized global shipping.',
       kidSummary: 'In 1869, hundreds of thousands of workers finished digging a giant water highway across Egypt’s desert, letting ships sail straight from Europe to Asia without going around Africa!',
       funFact: 'The Suez Canal has no water locks at all because the Mediterranean and Red Seas sit at almost the exact same sea level!',
       story: [
@@ -1121,7 +1121,7 @@ window.CHRONO_DEEP_CHRONICLES['turkey'] = {
     {
       period: '2000 BCE – 1071 CE',
       title: 'Hittites, Ionia & Byzantine Anatolia',
-      narrative: 'Anatolia’s fertile plateaus and Aegean coasts hosted some of antiquity’s earliest iron-working kingdoms, including the Hittites who signed one of history’s first peace treaties with Egypt. Along the Aegean coast, Ionian Greeks in Miletus and Ephesus launched Western natural philosophy, minted the first standardized coins in Lydia, and built wonders like the Temple of Artemis. Later, Emperor Constantine made Byzantium (Constantinople) the eastern Roman capital, sustaining a millennium of Greek-speaking Christian civilization.',
+      narrative: 'Anatolia’s fertile plateaus and Aegean coasts hosted some of antiquity’s earliest iron-working kingdoms, including the Hittites who signed one of history’s first peace treaties with Egypt. Along the Aegean coast, Ionian Greeks in Miletus and Ephesus launched Western natural philosophy and built wonders like the Temple of Artemis, while the neighbouring Lydians minted the first standardized coins. Later, Emperor Constantine made Byzantium (Constantinople) the eastern Roman capital, sustaining a millennium of Greek-speaking Christian civilization.',
       keyMoment: 'Around 585 BCE in Miletus, Thales explained earthquakes and eclipses through natural causes rather than mythology.'
     },
     {
@@ -1145,7 +1145,7 @@ window.CHRONO_DEEP_CHRONICLES['turkey'] = {
     {
       period: '1923 CE – Present',
       title: 'The Republic of Turkey',
-      narrative: 'Proclaimed on October 29, 1923 with Ankara as its new capital, the Republic of Turkey abolished the sultanate and caliphate while launching dizzyingly rapid reforms: a Latin-based Turkish alphabet, secular civil courts, and women’s full voting rights by 1934. Turkey introduced multi-party elections in 1946, joined NATO in 1952, and transformed into an industrial manufacturing and tourism powerhouse. Today, Turkey navigates dynamic debates between secular republican traditions, religious conservatism, and Kurdish and regional diplomacy.',
+      narrative: 'Proclaimed on October 29, 1923 with Ankara as its new capital, a year after the sultanate had ended, the Republic of Turkey abolished the caliphate in 1924 while launching dizzyingly rapid reforms: a Latin-based Turkish alphabet, secular civil courts, and women’s full voting rights by 1934. Turkey introduced multi-party elections in 1946, joined NATO in 1952, and transformed into an industrial manufacturing and tourism powerhouse. Today, Turkey navigates dynamic debates between secular republican traditions, religious conservatism, and Kurdish and regional diplomacy.',
       keyMoment: 'On October 29, 1923, the Grand National Assembly in Ankara proclaimed the Republic of Turkey with Atatürk as President.'
     }
   ],
@@ -1342,12 +1342,12 @@ window.CHRONO_DEEP_CHRONICLES['united-states'] = {
       period: 'Before 1607 – 1775 CE',
       title: 'Indigenous Nations & Colonial Crossroads',
       narrative: 'For more than 15,000 years before European ships arrived, hundreds of distinct Indigenous nations—from Haudenosaunee confederacies and Cahokia mound builders to Pueblo desert towns and Pacific Northwest fishing cultures—shaped the North American landscape. Beginning with Spanish St. Augustine (1565) and English Jamestown (1607) and Plymouth (1620), colonial settlements expanded through Indigenous displacement and the forced labor of enslaved Africans. By the 1760s, thirteen British Atlantic colonies had developed thriving ports, town meetings, and growing friction with London over taxes and self-rule.',
-      keyMoment: 'For centuries around 1050–1250 CE, Cahokia near the Mississippi thrived as North America’s largest pre-Columbian urban center.'
+      keyMoment: 'For centuries around 1050–1250 CE, Cahokia near the Mississippi thrived as the largest city north of Mexico before Columbus.'
     },
     {
       period: '1775 – 1860 CE',
       title: 'Revolution, Constitution & Continental Expansion',
-      narrative: 'Declaring independence in 1776 and ratifying the U.S. Constitution in 1787–1788, Americans created an enduring federal republic built on checks and balances and the Bill of Rights—even while excluding women, Native Americans, and enslaved Black people. The 1803 Louisiana Purchase, canals, steamboats, and the 1848 Mexican–American War pushed borders to the Pacific while forcibly removing eastern tribes on the Trail of Tears. Industrial mills boomed in the North just as cotton plantations entrenched slavery across the South, tearing the nation toward crisis.',
+      narrative: 'Declaring independence in 1776 and ratifying the U.S. Constitution in 1787–1788, Americans created an enduring federal republic built on checks and balances and the Bill of Rights—even while excluding women, Native Americans, and enslaved Black people. The 1803 Louisiana Purchase, canals, steamboats, and the Mexican–American War of 1846 to 1848 pushed borders to the Pacific while forcibly removing eastern tribes on the Trail of Tears. Industrial mills boomed in the North just as cotton plantations entrenched slavery across the South, tearing the nation toward crisis.',
       keyMoment: 'In 1787 in Philadelphia, delegates drafted the U.S. Constitution, establishing the oldest codified federal charter still in force.'
     },
     {
@@ -1623,7 +1623,7 @@ window.CHRONO_DEEP_CHRONICLES['canada'] = {
         'Over the next 150 years, Quebec City served as the fortified capital of New France, nurturing distinctive Franco-Indigenous diplomacy, French civil law, and vibrant Québécois traditions that remain a cornerstone of Canadian bilingual identity today.'
       ],
       whyItMattered: [
-        'Established the oldest fortified European-founded city north of Mexico and the cradle of French-speaking North America.',
+        'Became the cradle of French-speaking North America. Its old town is the only one north of Mexico that still has its city walls.',
         'Forged early Algonquin-Huron-French fur-trade alliances shaping eastern North America.'
       ],
       evidence: 'Champlain’s 1613 illustrated Voyages journal and excavated Habitation foundations in Old Quebec.',
@@ -1679,7 +1679,7 @@ window.CHRONO_DEEP_CHRONICLES['canada'] = {
       country: 'Canada',
       coords: [-118.7244, 50.9735],
       domestic: true,
-      summary: 'Hammered into Rocky Mountain track at Craigellachie in 1885, the Last Spike bound Canada’s prairies and Pacific coast into one economic corridor.',
+      summary: 'Hammered into the track in the mountains at Craigellachie in 1885, the Last Spike bound Canada’s prairies and Pacific coast into one economic corridor.',
       kidSummary: 'In 1885, railway crews blasting through towering snow-capped mountains drove the final iron spike in British Columbia—linking Canada from ocean to ocean!',
       funFact: 'Unlike the U.S. Golden Spike, Canada’s Last Spike was a plain, sturdy iron railway spike—and the first attempt bent before Donald Smith hammered a second one home!',
       story: [
@@ -1837,7 +1837,7 @@ window.CHRONO_DEEP_CHRONICLES['mexico'] = {
       domestic: true,
       summary: 'Maya astronomer-priests built the round El Caracol tower in Yucatán with narrow windows aligned precisely to Venus and equinox sunsets.',
       kidSummary: 'Around 900 CE, Maya skywatchers built a snail-shaped stone tower in the jungle whose tiny peephole windows lined up perfectly with the planet Venus and seasonal sunsets!',
-      funFact: 'The Maya calculated the exact 584-day cycle of planet Venus to within just a couple of hours over an entire century—without a single telescope!',
+      funFact: 'The Maya calculated the exact 584-day cycle of planet Venus to within a few hours over an entire century, without a single telescope!',
       story: [
         'Rising above the limestone plains of Yucatán, the round stone tower of El Caracol ("The Snail," named for its spiral interior staircase) stands out sharply from surrounding rectangular Maya temples. Constructed around 900–1000 CE at Chichén Itzá, its upper observation chamber features narrow sightline shafts angled directly toward key horizon points.',
         'Archaeostronomers discovered that more than twenty alignments track sunset at the equinoxes and the farthest northern and southern extremes of Venus—a planet Maya priests monitored closely to schedule rituals, planting, and statecraft. Combined with base-20 zero mathematics, Maya science ranked among the finest of the postclassical world.'
@@ -1856,7 +1856,7 @@ window.CHRONO_DEEP_CHRONICLES['mexico'] = {
     },
     {
       id: 'dom-mx-2',
-      title: 'Founding of Tenochtitlan & Chinampa Floating Gardens',
+      title: 'Founding of Tenochtitlan & Its Lake Gardens',
       year: 1325,
       yearLabel: '1325 CE',
       era: 'renaissance',
@@ -1868,7 +1868,7 @@ window.CHRONO_DEEP_CHRONICLES['mexico'] = {
       coords: [-99.1332, 19.4326],
       domestic: true,
       summary: 'In 1325, the Mexica founded their island capital Tenochtitlan on Lake Texcoco, engineering lush chinampa gardens that fed over 200,000 people.',
-      kidSummary: 'In 1325, Aztecs spotted an eagle perched on a cactus on a lake island and built a dazzling floating city of canals, stone pyramids, and green gardens right on top of the water!',
+      kidSummary: 'Legend says the Mexica saw an eagle on a cactus on an island in a lake. There they built a city of canals, stone pyramids and green gardens with water all around!',
       funFact: 'That legendary eagle with a serpent on a cactus—seen where Tenochtitlan was founded—still sits right in the middle of Mexico’s national flag today!',
       story: [
         'According to Mexica tradition, wandering settlers arrived in the Valley of Mexico in 1325 and built their home on a swampy marsh island in Lake Texcoco. Through tireless engineering, they anchored woven reed mats with willow trees to raise rectangular "chinampas"—ultra-fertile lake gardens yielding up to seven harvests of maize, squash, amaranth, and flowers a year.',
@@ -1899,8 +1899,8 @@ window.CHRONO_DEEP_CHRONICLES['mexico'] = {
       country: 'Mexico',
       coords: [-102.5832, 22.7709],
       domestic: true,
-      summary: 'The 1546 silver strike at Zacatecas made Mexico the world’s top silver producer, minting coins that became global currency from Europe to China.',
-      kidSummary: 'In 1546, prospectors found mountains of pure silver in Zacatecas—and the silver coins made in Mexico became the most trusted money used all the way in China and Europe!',
+      summary: 'The 1546 silver strike at Zacatecas made Mexico rich in silver, second only to Potosí in today’s Bolivia. Its coins were used from Europe to China.',
+      kidSummary: 'In 1546, prospectors found rich silver ore in Zacatecas—and the silver coins made in Mexico became the most trusted money used all the way in China and Europe!',
       funFact: 'The "$" symbol we use for dollars today actually grew out of Spanish-Mexican "Ps" abbreviations stamped on silver peso coins!',
       story: [
         'In September 1546, Spanish prospectors guided by local Zacatecos Indigenous people uncovered immense silver veins beneath Cerro de la Bufa in northern Mexico. Within decades, using the patio mercury-amalgamation refining process perfected in Mexico, Zacatecas and Guanajuato poured unimaginable torrents of pure silver into the royal mint.',
@@ -2014,7 +2014,7 @@ window.CHRONO_DEEP_CHRONICLES['cuba'] = {
       period: '1868 – 1902 CE',
       title: 'Wars of Independence & José Martí',
       narrative: 'On October 10, 1868, eastern planter Carlos Manuel de Céspedes freed his enslaved workers at Bayamo and declared Cuba’s Ten Years’ War for independence. Though slavery was finally abolished in 1886, Spain clung to its last Caribbean jewel until poet-organizer José Martí united exiles and guerrilla generals Antonio Maceo and Máximo Gómez in the 1895 War of Independence. Following the 1898 U.S. intervention in the Spanish–American War, Cuba became a formal republic in 1902—albeit constrained by the U.S. Platt Amendment.',
-      keyMoment: 'In 1881 in Havana, Cuban physician Carlos Finlay proved that Aedes aegypti mosquitoes transmit deadly yellow fever.'
+      keyMoment: 'In 1881 in Havana, Cuban physician Carlos Finlay argued that Aedes aegypti mosquitoes carry deadly yellow fever. He was proved right in 1900.'
     },
     {
       period: '1902 – 1959 CE',
@@ -2031,7 +2031,7 @@ window.CHRONO_DEEP_CHRONICLES['cuba'] = {
   ],
   pillars: {
     formation: 'For nearly four centuries, Cuba remained a strategic colony of Spain while other Latin American nations won independence in the 1820s. Three decades of grueling Cuban liberation wars beginning in Bayamo (1868) and inspired by José Martí culminated in the 1898 Spanish–American War and the 1902 birth of the Republic of Cuba. In 1959, Fidel Castro’s revolutionary movement overturned the U.S.-aligned Batista regime, forging the modern socialist state.',
-    science: 'Cuba’s proudest scientific milestone occurred in 1881, when Havana physician Dr. Carlos J. Finlay proved that Aedes aegypti mosquitoes transmit yellow fever—unlocking tropical public health and allowing safe construction of the Panama Canal. In the late 20th century, Cuba invested heavily in biomedical research through BioCubaFarma, developing meningitis B vaccines, lung cancer immunotherapies, and homegrown COVID-19 vaccines despite strict trade embargoes.',
+    science: 'Cuba’s proudest scientific milestone occurred in 1881, when Havana physician Dr. Carlos J. Finlay argued that Aedes aegypti mosquitoes carry yellow fever. Tests in Havana proved him right in 1900—unlocking tropical public health and allowing safe construction of the Panama Canal. From the 1980s Cuba invested heavily in state research institutes, which developed a meningitis B vaccine, a lung cancer treatment and, in 2021, COVID-19 vaccines of its own despite a strict trade embargo.',
     economics: 'Colonial Cuba shifted from tobacco and cattle ranching—producing world-famous Vuelta Abajo cigars—into a powerhouse of sugar cane around Trinidad and Matanzas during the 19th century. After the 1959 Revolution shifted trade toward the Soviet bloc and faced a decades-long U.S. embargo, the 1991 USSR collapse triggered severe austerity. Today, Cuba relies on tourism, nickel, biotech exports, sugar, tobacco, and family remittances.',
     culture: 'Afro-Cuban heritage pulses through world music—from 19th-century Matanzas danzón and rumba to son, mambo, salsa, and the Buena Vista Social Club. Literature and poetry from José Martí, Nicolás Guillén, and Alejo Carpentier sit alongside Havana’s colorful colonial plazas, vintage American cars, and world-renowned classical ballet led by Alicia Alonso. Everyday Cuban life blends fierce musical joy with solidarity and resilience.'
   },
@@ -2055,7 +2055,7 @@ window.CHRONO_DEEP_CHRONICLES['cuba'] = {
       country: 'Cuba',
       coords: [-79.9842, 21.8022],
       domestic: true,
-      summary: 'After Haiti’s revolution halted rival exports, Trinidad’s nearby Valley of the Sugar Mills made Cuba the world’s leading sugar supplier—built on enslaved African labor.',
+      summary: 'After Haiti’s revolution halted rival exports, Trinidad’s nearby Valley of the Sugar Mills helped to make Cuba one of the great sugar producers, built on enslaved African labor.',
       kidSummary: 'Around 1795, colorful cobblestone Trinidad became rich from nearby sugar valleys—yet that wealth depended on the grueling forced labor of enslaved Africans.',
       funFact: 'Standing 45 meters (147 feet) tall, the Manaca Iznaga bell tower outside Trinidad let overseers spot across miles of cane fields and signal work hours!',
       story: [
@@ -2063,7 +2063,7 @@ window.CHRONO_DEEP_CHRONICLES['cuba'] = {
         'To harvest cane under brutal tropical heat, planters imported tens of thousands of enslaved West and Central Africans, fundamentally transforming Cuba’s demographics, spiritual traditions (Santería), and music. By the mid-1800s, soil exhaustion and rail growth shifted industry elsewhere, leaving Trinidad’s pastel colonial architecture frozen in time.'
       ],
       whyItMattered: [
-        'Turned Cuba into the world’s premier sugar island for over a century.',
+        'Helped to turn Cuba into the world’s leading sugar island in the 1800s.',
         'Deeply shaped Cuba’s Afro-Cuban demographics, cultural traditions, and anti-slavery struggle.'
       ],
       evidence: 'Preserved 18th–19th century sugar estate ruins, Manaca Iznaga watchtower, and Trinidad colonial customs ledgers.',
@@ -2119,8 +2119,8 @@ window.CHRONO_DEEP_CHRONICLES['cuba'] = {
       country: 'Cuba',
       coords: [-82.3666, 23.1136],
       domestic: true,
-      summary: 'In August 1881, Havana physician Carlos J. Finlay presented his revolutionary finding that Aedes aegypti mosquitoes transmit yellow fever.',
-      kidSummary: 'For centuries, doctors blamed yellow fever on bad night air—until Havana doctor Carlos Finlay proved in 1881 that a tiny striped mosquito was the real culprit!',
+      summary: 'In August 1881, Havana physician Carlos J. Finlay presented a bold idea: that Aedes aegypti mosquitoes carry yellow fever. He was right.',
+      kidSummary: 'For centuries, doctors blamed yellow fever on bad night air—until Havana doctor Carlos Finlay said in 1881 that a tiny striped mosquito was the real culprit!',
       funFact: 'For almost 20 years other scientists mocked Finlay’s idea as "crazy"—until U.S. Army doctor Walter Reed tested it in Havana in 1900 and proved Finlay was 100% right!',
       story: [
         'Known as "Yellow Jack," yellow fever terrorized port cities across the Caribbean and the Americas for centuries, killing thousands of residents, sailors, and canal workers with no known cause. Practicing medicine in Havana, Cuban physician Carlos Juan Finlay carefully noticed that outbreaks always spiked where the silver-striped Aedes aegypti mosquito bred in standing water.',
@@ -2183,7 +2183,7 @@ window.CHRONO_DEEP_CHRONICLES['cuba'] = {
       country: 'Cuba',
       coords: [-77.9169, 21.3808],
       domestic: true,
-      summary: 'In 1961, over 250,000 volunteers—mostly teenagers—fanned out across rural provinces like Camagüey, teaching 707,000 Cubans to read and write in one year.',
+      summary: 'In 1961, about 250,000 volunteers—some 100,000 of them teenagers—fanned out across rural provinces like Camagüey, teaching 707,000 Cubans to read and write in one year.',
       kidSummary: 'In 1961, more than 100,000 Cuban teenagers—many as young as 13—packed kerosene lanterns and chalkboards to live with farm families and teach everyone on the island to read!',
       funFact: 'More than half of the young Conrado Benítez Literacy Brigadiers who traveled into remote mountains and cane fields were teenage girls!',
       story: [

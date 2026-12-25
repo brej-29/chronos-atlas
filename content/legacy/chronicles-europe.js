@@ -111,7 +111,7 @@ window.CHRONO_DEEP_CHRONICLES['united-kingdom'] = {
         'Turned professional theater into a thriving popular art form for every social class.',
         'Gave world literature some of its most performed dramas and psychological portraits.'
       ],
-      evidence: '1599 building contracts, First Folio (1623) play texts, and 1989 Southwark archaeological foundations.',
+      evidence: 'The 1599 lease for the land, the 1600 contract for a similar theatre, First Folio (1623) play texts, and 1989 Southwark archaeological foundations.',
       articles: [{ label: 'Globe Theatre', source: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Globe_Theatre' }],
       books: [{ title: '1599: A Year in the Life of William Shakespeare', author: 'James Shapiro', year: '2005', note: 'Immersive story of the year the Globe opened.' }]
     },
@@ -233,7 +233,7 @@ window.CHRONO_DEEP_CHRONICLES['france'] = {
     {
       period: '1789 – 1914 CE',
       title: 'Revolution, Code Napoléon & Belle Époque Science',
-      narrative: 'Storming the Bastille in 1789 toppled feudalism and birthed the Declaration of the Rights of Man, followed by Napoleon’s standardized Civil Code and metric system across Europe. Despite nineteenth-century revolutions and defeat in 1871, the Third Republic secured secular public schools, press freedom, and glittering Belle Époque innovation. Louis Pasteur’s vaccines, Marie and Pierre Curie’s radioactivity research, and the Lumière brothers’ cinema transformed modern life.',
+      narrative: 'Storming the Bastille in 1789 toppled feudalism and birthed the Declaration of the Rights of Man and the metric system, followed by Napoleon’s Civil Code, which spread across much of Europe. Despite nineteenth-century revolutions and defeat in 1871, the Third Republic secured secular public schools, press freedom, and glittering Belle Époque innovation. Louis Pasteur’s vaccines, Marie and Pierre Curie’s radioactivity research, and the Lumière brothers’ cinema transformed modern life.',
       keyMoment: 'National Assembly adopts the Declaration of the Rights of Man (1789 CE).'
     },
     {
@@ -691,8 +691,8 @@ window.CHRONO_DEEP_CHRONICLES['italy'] = {
       country: 'Italy',
       coords: [11.3426, 44.4949],
       domestic: true,
-      summary: 'Scholars and international student guilds form the University of Bologna, creating the world’s oldest continuous university.',
-      kidSummary: 'Students traveled from across Europe to Bologna in 1088 and actually hired their own professors—inventing the modern university!',
+      summary: 'Scholars and international student guilds form the University of Bologna, the oldest university in Europe that still teaches.',
+      kidSummary: 'Students from across Europe came to Bologna, joined together and hired their own professors!',
       funFact: 'The very word "universitas" originally meant a student guild organized in Bologna to protect visiting students’ rights and housing!',
       story: [
         'Following the rediscovery of Emperor Justinian’s Roman law code in northern Italy, legal scholar Irnerius began teaching civil law to eager students arriving in Bologna from across Europe. To protect themselves in a foreign city, the students banded into mutual-aid guilds called universitates.',
@@ -777,7 +777,7 @@ window.CHRONO_DEEP_CHRONICLES['italy'] = {
       domestic: true,
       summary: 'Enrico Fermi and the Via Panisperna boys discover that slowing neutrons dramatically boosts nuclear reactions.',
       kidSummary: 'On a quiet street in Rome, Enrico Fermi discovered that slowing down tiny particles through candle wax made them far better at transforming atoms!',
-      funFact: 'During an impromptu afternoon experiment, Fermi placed a block of paraffin wax—from a household candle—in front of his neutron beam and watched radioactivity jump!',
+      funFact: 'One morning Fermi put a block of paraffin, the wax that candles are made of, in front of his neutron beam and watched the radioactivity jump! That afternoon the team tried it again with water, in the goldfish pond in the courtyard.',
       story: [
         'Working with makeshift glass tubes and a tiny courtyard goldfish pond on Rome’s Via Panisperna, young physicist Enrico Fermi and colleagues Edoardo Amaldi, Franco Rasetti, and Emilio Segrè bombarded dozens of chemical elements with neutrons.',
         'On October 22, 1934, Fermi tried filtering neutrons through paraffin wax and discovered that hydrogen-rich moderators slowed neutrons down, making them far more likely to be captured by atomic nuclei—winning him the 1938 Nobel Prize.'
@@ -838,7 +838,7 @@ window.CHRONO_DEEP_CHRONICLES['spain'] = {
     formation: 'Spain emerged from a centuries-long mosaic of Roman provinces, Islamic Al-Andalus emirates, and northern Christian kingdoms such as Castile, Aragon, and Navarre. The dynastic marriage of Ferdinand and Isabella forged a composite monarchy in 1469–1492 while preserving distinct regional charters in Catalonia, the Basque Country, and Navarre. After civil war and dictatorship, Spain’s 1978 Constitution created a decentralized parliamentary democracy of seventeen autonomous communities.',
     science: 'Medieval Al-Andalus made Spain Europe’s foremost scientific bridge, as astronomers in Córdoba and Toledo compiled the Toledan and Alfonsine star tables used by Copernicus centuries later. In the modern era, neuroscientist Santiago Ramón y Cajal hand-drew brain cells in breathtaking detail to prove the nervous system consists of discrete neurons, earning the 1906 Nobel Prize. Today, Spanish institutes contribute strongly to astronomy in the Canary Islands, renewable energy, and biomedicine.',
     economics: 'Sixteenth-century Seville’s Casa de Contratación managed unprecedented transoceanic trade linking Europe, the Americas, and Manila galleons across the Pacific. After industrializing selectively in Catalonia and the Basque Country during the nineteenth century, Spain modernized dramatically after 1978 and 1986 EU entry. Modern Spain leads globally in high-speed rail engineering, wind and solar generation, tourism, and multinational banking and textiles.',
-    culture: 'Spanish literature, architecture, and painting radiate across five continents through more than 500 million Spanish speakers. Cervantes’s Don Quixote pioneered the modern novel, while Diego Velázquez, Francisco Goya, Pablo Picasso, Salvador Dalí, and Antoni Gaudí transformed visual art and architecture. Flamenco, Moorish-Christian Mudéjar palaces like the Alhambra, and lively regional festivals reflect centuries of layered heritage.'
+    culture: 'Spanish literature, architecture, and painting radiate across five continents through more than 500 million Spanish speakers. Cervantes’s Don Quixote pioneered the modern novel, while Diego Velázquez, Francisco Goya, Pablo Picasso, Salvador Dalí, and Antoni Gaudí transformed visual art and architecture. Flamenco, the Alhambra palace of the Muslim Nasrid kings, the Mudéjar style that grew up under Christian rule, and lively regional festivals reflect centuries of layered heritage.'
   },
   figures: [
     { name: 'Averroes (Ibn Rushd)', role: 'Córdoba philosopher & jurist whose Aristotle commentaries shaped Europe' },
@@ -1057,8 +1057,8 @@ window.CHRONO_DEEP_CHRONICLES['greece'] = {
       country: 'Greece',
       coords: [21.6300, 37.6380],
       domestic: true,
-      summary: 'City-states declare a sacred truce every four years to compete in footraces, discus, and chariot events at Olympia.',
-      kidSummary: 'Every four years, warring Greek cities paused their battles so runners and athletes could meet peacefully in Olympia—starting the Olympics!',
+      summary: 'Greeks from many cities meet at Olympia every four years to honour Zeus. At first there is only one race.',
+      kidSummary: 'Every four years, athletes and travellers were promised a safe journey to Olympia, even through enemy land.',
       funFact: 'For the first thirteen Olympics, the only event was a single 192-meter sprint called the stadion—and cook Coroebus of Elis won the very first crown!',
       story: [
         'In 776 BCE, sanctuary officials in the lush Peloponnesian valley of Olympia began carving the names of athletic victors into stone records. Prior to each festival, heralds fanned out across the Greek world proclaiming the Ekecheiria—a sacred truce guaranteeing safe passage for athletes and spectators.',
@@ -1130,7 +1130,7 @@ window.CHRONO_DEEP_CHRONICLES['greece'] = {
     },
     {
       id: 'dom-gr-4',
-      title: 'Nafplio Becomes First Capital of Modern Greece',
+      title: 'Nafplio, an Early Capital of Modern Greece',
       year: 1828,
       yearLabel: '1828 CE',
       era: 'enlightenment',
@@ -1142,8 +1142,8 @@ window.CHRONO_DEEP_CHRONICLES['greece'] = {
       coords: [22.8016, 37.5673],
       domestic: true,
       summary: 'Ioannis Kapodistrias arrives in Nafplio to build courts, schools, and a modern currency for newly independent Greece.',
-      kidSummary: 'Before Athens became capital, the seaside fortress town of Nafplio was modern Greece’s first capital, minting its first coins and opening new schools!',
-      funFact: 'Kapodistrias introduced potato farming to skeptical Greek villagers by guarding a pile of potatoes—until curious locals sneaked in to "steal" and plant them!',
+      kidSummary: 'Before Athens, the seaside fortress town of Nafplio was the capital of modern Greece, until 1834. New schools opened, and new laws were made here.',
+      funFact: 'A story tells that Kapodistrias had potatoes guarded so that people would steal and plant them. The same tale is told about a French scientist and a Prussian king, so it may never have happened.',
       story: [
         'After seven years of devastating independence battles against Ottoman forces, Greece needed functioning schools, harbors, and law courts. In January 1828, seasoned diplomat Ioannis Kapodistrias landed at the fortified port of Nafplio as Greece’s first Governor.',
         'Working tirelessly from Nafplio—official capital until 1834—Kapodistrias established public primary schools, organized quarantine hospitals, launched the silver phoenix currency, and negotiated international borders securing Greece’s independence in 1830.'
@@ -1192,7 +1192,7 @@ window.CHRONO_DEEP_CHRONICLES['netherlands'] = {
   zoom: 4.2,
   quickFacts: {
     roots: 'Batavian and Frisian coastal tribes, Roman Rhine frontier, and medieval polder water boards.',
-    statehood: '1579 Union of Utrecht and 1581 Act of Abjuration declaring the Dutch Republic.',
+    statehood: 'The 1579 Union of Utrecht, the 1581 break with the Spanish king, and a republic from 1588.',
     turningPoint: 'The 1581 revolt against Spain, 1602 VOC stock market, and 1953 Delta Works engineering.',
     legacy: 'Polder water management, stock exchanges, Leeuwenhoek’s microbiology, Vermeer & Rembrandt, and ASML.'
   },
@@ -1207,7 +1207,7 @@ window.CHRONO_DEEP_CHRONICLES['netherlands'] = {
       period: '1568 – 1648 CE',
       title: 'Eighty Years’ War & Birth of the Dutch Republic',
       narrative: 'Resisting heavy taxes and religious persecution under Spanish Habsburg rule, seven northern provinces united in the 1579 Union of Utrecht and renounced King Philip II in 1581. Led by William of Orange, the fledgling Dutch Republic defended its autonomy for eighty years until the 1648 Peace of Westphalia. Relative religious tolerance drew skilled printers, Huguenots, and Sephardic merchants from across Europe.',
-      keyMoment: 'The 1581 Act of Abjuration proclaims the independent Dutch Republic.'
+      keyMoment: 'In the 1581 Act of Abjuration the northern provinces give up their king, Philip II. By 1588 they are a republic.'
     },
     {
       period: '1602 – 1700 CE',
@@ -1254,8 +1254,8 @@ window.CHRONO_DEEP_CHRONICLES['netherlands'] = {
       country: 'Netherlands',
       coords: [5.1214, 52.0907],
       domestic: true,
-      summary: 'Seven northern provinces sign the Union of Utrecht, promising shared defense and freedom of conscience.',
-      kidSummary: 'Seven small provinces met in Utrecht in 1579 and promised to stand together as a free federation where nobody could be forced to change their beliefs.',
+      summary: 'The northern provinces sign the Union of Utrecht, promising shared defense and freedom of conscience.',
+      kidSummary: 'Small provinces met in Utrecht in 1579 and promised to stand together as a free federation where nobody could be forced to change their beliefs.',
       funFact: 'Article 13 of the Union of Utrecht specifically declared that "every citizen shall remain free in his religion"—rare tolerance for 1579 Europe!',
       story: [
         'As Spanish armies pushed into the Low Countries during the Eighty Years’ War, delegates from Holland, Zeeland, Utrecht, Gelderland, and neighboring northern provinces met in Utrecht’s chapter house. On January 23, 1579, they signed a mutual defense alliance.',
@@ -1432,7 +1432,7 @@ window.CHRONO_DEEP_CHRONICLES['poland'] = {
     culture: 'Polish culture reflects centuries of creative resilience under pressure, anchored by Fryderyk Chopin’s mazurkas and polonaises that carried Polish folk rhythms onto concert stages worldwide. Poets and novelists—including Nobel laureates Henryk Sienkiewicz, Władysław Reymont, Czesław Miłosz, Wisława Szymborska, and Olga Tokarczuk—earned extraordinary global acclaim. Historic squares in Kraków, Gdańsk, and rebuilt Warsaw showcase careful architectural preservation.'
   },
   figures: [
-    { name: 'Nicolaus Copernicus', role: 'Astronomer who proved Earth orbits the Sun' },
+    { name: 'Nicolaus Copernicus', role: 'Astronomer who worked out that Earth orbits the Sun' },
     { name: 'Marie Skłodowska Curie', role: 'Warsaw-born pioneer of radioactivity & double Nobel laureate' },
     { name: 'Stefan Banach', role: 'Mathematician who founded modern functional analysis' },
     { name: 'Lech Wałęsa', role: 'Shipyard electrician & co-founder of Solidarity' }
@@ -1509,7 +1509,7 @@ window.CHRONO_DEEP_CHRONICLES['poland'] = {
       domestic: true,
       summary: 'Railways and steam-powered cotton mills transform Łódź into a multicultural manufacturing powerhouse.',
       kidSummary: 'In just a few decades, tiny woodland village Łódź grew into a giant brick-factory city powered by steam looms and workers from four cultures!',
-      funFact: 'Łódź grew so explosively—from fewer than 800 people in 1820 to over 300,000 by 1900—that writer Władysław Reymont immortalized it in his Nobel-winning novel The Promised Land!',
+      funFact: 'Łódź grew so explosively—from fewer than 800 people in 1820 to over 300,000 by 1900—that writer Władysław Reymont wrote a famous novel about it, The Promised Land. He later won the Nobel Prize.',
       story: [
         'Chosen in the 1820s as a planned cloth-weaving settlement along clear streams, Łódź erupted into industrial prominence once railways linked its factories to coal mines and sprawling Eurasian textile markets. By 1872, vast red-brick complexes like Izrael Poznański’s and Karol Scheibler’s mills employed tens of thousands.',
         'Polish, Jewish, German, and Russian entrepreneurs, engineers, and weavers worked side by side, turning Łódź into one of Europe’s fastest-growing manufacturing cities and sparking early labor organization.'

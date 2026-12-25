@@ -135,7 +135,7 @@ export default function App() {
       <div className="app" data-page={isPage || undefined} data-intro={(intro && !view) || undefined} data-panel={hasPanel || undefined}>
         <div className="stage" ref={host} inert={isPage}><div className="overlay" ref={overlay} /></div>
         {failed && <p className="nogl" role="alert">This browser could not start WebGL, so the globe is hidden. Journeys, countries and the same-time chart still work.</p>}
-        {tip && !isPage && <div className="tip" style={{ transform: `translate(${tip.x + 14}px,${tip.y + 16}px)` }}><b>{tip.n}</b>{tip.s && <span>ruled by {tip.s}</span>}</div>}
+        {tip && !isPage && <div className="tip" style={{ transform: `translate(${tip.x + 14}px,${tip.y + 16}px)` }}><b>{tip.n}</b>{tip.s && <span>part of {tip.s}</span>}</div>}
 
         <header className="top">
           <button type="button" className="brand" onClick={() => { go(''); setSpot(null) }}><Mark /><span>Chronos Atlas</span></button>

@@ -32,8 +32,8 @@ window.CHRONO_DEEP_CHRONICLES['new-zealand'] = {
     {
       period: '1840 – 1890 CE',
       title: 'Colonial Wars, Gold & Refrigerated Farms',
-      narrative: 'Disputes over land sales and sovereignty erupted into the New Zealand Wars of the 1840s–1870s, resulting in widespread Crown confiscation of Māori land. Meanwhile, South Island gold rushes in Otago and the West Coast doubled the settler population and financed railways and telegraph lines. In 1882, the refrigerated steamship SS Dunedin carried frozen lamb to London, unlocking an agricultural export boom.',
-      keyMoment: 'The 1882 voyage of the SS Dunedin proves New Zealand farms can feed markets on the opposite side of the Earth.'
+      narrative: 'Disputes over land sales and sovereignty erupted into the New Zealand Wars of the 1840s–1870s, resulting in widespread Crown confiscation of Māori land. Meanwhile, South Island gold rushes in Otago and the West Coast doubled the settler population and financed railways and telegraph lines. In 1882, the refrigerated sailing ship Dunedin carried frozen lamb to London, unlocking an agricultural export boom.',
+      keyMoment: 'The 1882 voyage of the Dunedin proves New Zealand farms can feed markets on the opposite side of the Earth.'
     },
     {
       period: '1890 – 1973 CE',
@@ -95,7 +95,7 @@ window.CHRONO_DEEP_CHRONICLES['new-zealand'] = {
     },
     {
       id: 'dom-nz-2',
-      title: 'SS Dunedin & the First Refrigerated Cargo',
+      title: 'The Dunedin & New Zealand’s First Frozen Cargo',
       year: 1882,
       yearLabel: '1882 CE',
       era: 'enlightenment',
@@ -110,7 +110,7 @@ window.CHRONO_DEEP_CHRONICLES['new-zealand'] = {
       kidSummary: 'Before 1882, New Zealand could mostly only sell wool overseas because meat would spoil—until a giant shipboard freezer changed everything!',
       funFact: 'During the 98-day voyage, sparks from the coal-fired freezer engine nearly set the sails on fire, and the captain once got trapped inside the icy hold!',
       story: [
-        'Until the 1880s, sheep farmers in New Zealand earned money mainly from wool while millions of surplus carcasses went to waste or were boiled down for tallow. Thomas Brydone and William Soltau Davidson gambled on fitting a coal-powered Bell-Coleman refrigeration engine inside the iron clipper SS Dunedin at Port Chalmers.',
+        'Until the 1880s, sheep farmers in New Zealand earned money mainly from wool while millions of surplus carcasses went to waste or were boiled down for tallow. Thomas Brydone and William Soltau Davidson gambled on a coal-powered Bell-Coleman refrigeration engine. It was built into the iron sailing ship Dunedin in Glasgow, and the meat was frozen on board at Port Chalmers.',
         'Departing on February 15, 1882 with nearly 5,000 frozen sheep and lamb carcasses, the ship reached London 98 days later with only one carcass spoiled. Within a decade, refrigerated dairy and meat exports turned small family farms into the backbone of New Zealand’s prosperity.'
       ],
       whyItMattered: [
@@ -358,8 +358,8 @@ window.CHRONO_DEEP_CHRONICLES['australia'] = {
       country: 'Australia',
       coords: [138.6007, -34.9285],
       domestic: true,
-      summary: 'Parliament in Adelaide passes a world-first law allowing women not only to vote, but also to stand for election to Parliament.',
-      kidSummary: 'In 1894, South Australia didn’t just let women vote—it became the first place on Earth to let women run to become lawmakers too!',
+      summary: 'Parliament in Adelaide passes a law that lets women not only vote but also stand for Parliament, the first in the British Empire.',
+      kidSummary: 'In 1894, South Australia didn’t just let women vote—it was the first place in the British Empire to let women become lawmakers too!',
       funFact: 'Opponents tried to sink the bill by adding an amendment allowing women to become MPs—thinking lawmakers would reject it, only for supporters to vote yes!',
       story: [
         'Organized by the Women’s Suffrage League and figures like Mary Lee and Catherine Helen Spence, South Australian campaigners collected over 11,600 signatures on a massive petition in 1894. They demanded equal citizenship at the ballot box for women across the colony.',
@@ -379,7 +379,7 @@ window.CHRONO_DEEP_CHRONICLES['australia'] = {
     },
     {
       id: 'dom-au-4',
-      title: 'Invention of the Multi-Channel Cochlear Implant',
+      title: 'A Multi-Channel Bionic Ear in Melbourne',
       year: 1978,
       yearLabel: '1978 CE',
       era: 'modern',
@@ -390,7 +390,7 @@ window.CHRONO_DEEP_CHRONICLES['australia'] = {
       country: 'Australia',
       coords: [144.9631, -37.8136],
       domestic: true,
-      summary: 'Melbourne surgeon Graeme Clark implants the first multi-channel "bionic ear," enabling profoundly deaf people to understand speech.',
+      summary: 'Melbourne surgeon Graeme Clark implants a multi-channel ”bionic ear” that helps profoundly deaf people to understand speech. It becomes the first widely used implant of its kind. A team in Vienna had fitted another one a few months before.',
       kidSummary: 'Inspired by a seashell and a blade of grass on a beach, an Australian doctor invented a tiny electronic device that lets deaf people hear voices!',
       funFact: 'Graeme Clark tested how to thread delicate wires into a spiral inner ear by poking a piece of stiff grass through a coiled turban seashell!',
       story: [
@@ -472,7 +472,7 @@ window.CHRONO_DEEP_CHRONICLES['japan'] = {
     {
       period: '1603 – 1868 CE',
       title: 'Edo Peace & Closed-Country Culture',
-      narrative: 'Moving the political capital to Edo (modern Tokyo), the Tokugawa Shogunate enforced over 250 years of domestic peace while strictly limiting foreign contact to Nagasaki’s Dejima island. Stable roads and booming cities nourished an energetic merchant culture of kabuki theater, haiku poetry, and ukiyo-e woodblock prints. High literacy rates and thriving regional markets quietly prepared Japan for rapid modernization.',
+      narrative: 'Moving the political capital to Edo (modern Tokyo), the Tokugawa Shogunate enforced over 250 years of domestic peace while strictly limiting foreign contact to four gateways, the best known being Nagasaki, where the Dutch lived on Dejima island. Stable roads and booming cities nourished an energetic merchant culture of kabuki theater, haiku poetry, and ukiyo-e woodblock prints. High literacy rates and thriving regional markets quietly prepared Japan for rapid modernization.',
       keyMoment: 'In 1603, Tokugawa Ieyasu establishes the Edo Shogunate, launching more than two centuries of peace and urban flourishing.'
     },
     {
@@ -514,8 +514,8 @@ window.CHRONO_DEEP_CHRONICLES['japan'] = {
       country: 'Japan',
       coords: [135.7681, 35.0116],
       domestic: true,
-      summary: 'Court lady Murasaki Shikibu completes The Tale of Genji in Kyoto, creating the world’s first psychological novel.',
-      kidSummary: 'Over a thousand years ago in Kyoto, a brilliant palace writer named Murasaki Shikibu wrote a 54-chapter story about court life that became the first novel ever written!',
+      summary: 'Court lady Murasaki Shikibu writes The Tale of Genji in Kyoto. It is often called the world’s first novel.',
+      kidSummary: 'Over a thousand years ago in Kyoto, a brilliant palace writer named Murasaki Shikibu wrote a 54-chapter story about court life. Many people call it the world’s first novel.',
       funFact: 'Because noblemen mostly wrote stiff official prose in Chinese, women writers using flowing Japanese kana script invented Japan’s greatest literary classics!',
       story: [
         'Serving at the imperial court of Empress Shōshi in Heian-kyō (Kyoto), Murasaki Shikibu wrote chapters of her epic manuscript in flowing Japanese phonetic script, circulating them by hand among delighted noblewomen. Spanning 54 chapters and hundreds of characters, The Tale of Genji explored love, aging, music, and fleeting beauty.',
@@ -586,7 +586,7 @@ window.CHRONO_DEEP_CHRONICLES['japan'] = {
         'When the first blast furnace lit up in 1901, engineers overcame early technical setbacks to supply steel for railways, shipyards, and urban skylines across the nation. Yawata’s UNESCO-listed First Head Office still marks the birthplace of modern Japanese heavy manufacturing.'
       ],
       whyItMattered: [
-        'Made Japan the first Asian nation to produce domestic modern steel at industrial scale.',
+        'Within a few years this one works made most of the steel produced in Japan.',
         'Laid the industrial foundation for 20th-century shipbuilding, rail, and automotive manufacturing.'
       ],
       evidence: 'The preserved 1899 red-brick Yawata Steel Works First Head Office and Meiji Ministry of Agriculture and Commerce archives.',
@@ -718,7 +718,7 @@ window.CHRONO_DEEP_CHRONICLES['korea'] = {
     { name: 'King Sejong the Great', role: 'Joseon monarch who championed Hangul, astronomy, and agricultural science' },
     { name: 'Admiral Yi Sun-sin', role: 'Naval commander famed for turtle ships and undefeated defense in the 1590s' },
     { name: 'Yu Gwan-sun', role: 'Teenage independence heroine of the 1919 March First Movement' },
-    { name: 'Han Kang', role: 'Seoul-born novelist who won the 2024 Nobel Prize in Literature' }
+    { name: 'Han Kang', role: 'Gwangju-born novelist who won the 2024 Nobel Prize in Literature' }
   ],
   domesticEvents: [
     {
@@ -734,11 +734,11 @@ window.CHRONO_DEEP_CHRONICLES['korea'] = {
       country: 'South Korea',
       coords: [129.2247, 35.8562],
       domestic: true,
-      summary: 'Architect Kim Daeseong begins Bulguksa Temple and the granite Seokguram Grotto above Gyeongju, crowning Silla’s golden age.',
+      summary: 'The minister Kim Daeseong begins Bulguksa Temple and the granite Seokguram Grotto above Gyeongju, crowning Silla’s golden age.',
       kidSummary: 'In 751 CE, builders in Korea carved an entire domed stone cave temple out of solid granite blocks on a mountain overlooking the sea!',
       funFact: 'Engineers built a hidden stone floor drainage and ventilation system inside Seokguram so humidity would never ruin the giant granite Buddha!',
       story: [
-        'After unifying the Korean Peninsula in 668 CE, the Silla Kingdom transformed its capital Gyeongju into a flourishing center of art, astronomy, and Silk Road trade. Prime Minister Kim Daeseong launched twin masterworks in 751 CE: the grand wooden-and-stone Bulguksa monastery and the Seokguram Grotto high on Mount Tohamsan.',
+        'After Silla had beaten its rivals and, by 676, driven out the Chinese army, it ruled most of the Korean Peninsula. The north became part of another kingdom, Balhae. Silla transformed its capital Gyeongju into a flourishing center of art, astronomy, and Silk Road trade. Prime Minister Kim Daeseong launched twin masterworks in 751 CE: the grand wooden-and-stone Bulguksa monastery and the Seokguram Grotto high on Mount Tohamsan.',
         'Rather than carving into natural cliff rock, builders assembled hundreds of precisely cut white granite slabs into a vaulted dome held together by keystones without mortar. Facing the rising East Sea sun, the serene central Buddha became a pinnacle of East Asian sculpture and structural geometry.'
       ],
       whyItMattered: [
@@ -907,7 +907,7 @@ window.CHRONO_DEEP_CHRONICLES['malaysia'] = {
       period: '1400 – 1511 CE',
       title: 'The Golden Malacca Sultanate',
       narrative: 'Around 1400, Prince Parameswara founded the Sultanate of Malacca on the narrowest channel of the Strait of Malacca. Adopting Islam and compiling the maritime Undang-Undang Laut Melaka (Maritime Laws), Malacca became the busiest spice entrepôt on Earth where Gujarati, Arab, Chinese, Javanese, and Malay merchants traded peacefully. Its court language, Bahasa Melayu, became the lingua franca across maritime Southeast Asia.',
-      keyMoment: 'In the 15th century, Malacca’s harbor hosts ships from Venice to Ming China, earning fame as the crossroads of world trade.'
+      keyMoment: 'In the 15th century, Malacca’s harbor hosts ships from Arabia, India, Java and Ming China, earning fame as the crossroads of world trade.'
     },
     {
       period: '1511 – 1945 CE',
@@ -1150,7 +1150,7 @@ window.CHRONO_DEEP_CHRONICLES['singapore'] = {
   ],
   pillars: {
     formation: 'Independent Singapore was born on August 9, 1965 through separation from Malaysia rather than a long-planned independence war. Its 1965 Constitution adapted parliamentary democracy on the Westminster model with a single-chamber legislature, later adding an elected President in 1991 to safeguard national financial reserves. Survival without a hinterland drove meticulous urban planning, strict rule of law, and meritocratic civil service.',
-    science: 'In 1897, Singapore Botanic Gardens director Henry Ridley perfected non-destructive "herringbone" bark tapping, turning a handful of Amazon rubber seedlings into Southeast Asia’s greatest cash crop. In the modern era, facing scarce rainfall and imported water dependency, Singaporean engineers pioneered NEWater (2003) using microfiltration, reverse osmosis, and UV disinfection to achieve near-total water resilience. Today, Biopolis and Fusionopolis anchor Asia’s biomedical, semiconductor, and AI research.',
+    science: 'In 1897, Singapore Botanic Gardens director Henry Ridley perfected non-destructive "herringbone" bark tapping, turning a handful of Amazon rubber seedlings into Southeast Asia’s greatest cash crop. In the modern era, with plenty of rain but too little land to store it, and dependent on imported water, Singaporean engineers pioneered NEWater (2003) using microfiltration, reverse osmosis, and UV disinfection to achieve near-total water resilience. Today, Biopolis and Fusionopolis anchor Asia’s biomedical, semiconductor, and AI research.',
     economics: 'Lacking oil, farmland, or minerals, Singapore turned geography and trust into economic engines—first as Raffles’ 1819 duty-free entrepôt and after 1965 as a manufacturing, shipping, and banking powerhouse. Creating Jurong Industrial Estate in the 1960s drew global electronics and petrochemical factories, while PSA Port and Changi Airport linked Asia to the world. Modern Singapore thrives on high-value semiconductors, wealth management, maritime logistics, and biomedical exports.',
     culture: 'Singaporean culture lives in the daily blend of Malay, Chinese, Indian, Peranakan, and Eurasian traditions—audible in "Singlish" street speech and visible in Chinatown, Kampong Glam, and Little India. Government-built hawker centers in the 1970s moved open-air food carts indoors, preserving dishes like Hainanese chicken rice, laksa, and roti prata as a UNESCO-honored equalizer where every citizen dines together. Tropical modernist architecture, lush skygardens, and bilingual arts complete the island’s distinct identity.'
   },
@@ -1589,7 +1589,7 @@ window.CHRONO_DEEP_CHRONICLES['china'] = {
     }
   ],
   pillars: {
-    formation: 'China’s political continuity rests on the 221 BCE Qin unification, which fused shared written Chinese characters with centralized imperial prefectures—meaning later dynasties repeatedly reassembled the same core realm. The 1911 Xinhai Revolution replaced emperors with republican citizenship, and the 1949 founding of the People’s Republic consolidated mainland sovereignty. Modern China operates as a unitary state spanning 23 provinces, 5 autonomous regions, 4 municipalities, and 2 Special Administrative Regions.',
+    formation: 'China’s political continuity rests on the 221 BCE Qin unification, which fused shared written Chinese characters with centralized imperial prefectures—meaning later dynasties repeatedly reassembled the same core realm. The 1911 Xinhai Revolution replaced emperors with republican citizenship, and the 1949 founding of the People’s Republic consolidated mainland sovereignty. Modern China operates as a unitary state spanning 22 provinces (it also claims Taiwan as a 23rd), 5 autonomous regions, 4 municipalities, and 2 Special Administrative Regions.',
     science: 'Ancient Chinese engineers engineered hydraulic wonders like Sichuan’s 256 BCE Dujiangyan irrigation weir—still watering farmland without a dam—alongside Cai Lun’s papermaking, Zhang Heng’s seismoscope, and Song-era gunpowder and compasses. In the modern era, Tu Youyou extracted artemisinin from sweet wormwood in the 1970s to save millions from malaria, earning China’s first science Nobel Prize. Today, China operates the Tiangong space station and leads globally in solar photovoltaics, EV batteries, and high-speed rail.',
     economics: 'For nearly eighteen centuries prior to 1800, Song, Ming, and Qing China generated roughly a quarter to a third of global economic output through silk, tea, iron, and porcelain. After industrial stagnation in the 19th and mid-20th centuries, the 1978 Reform and Opening policies unlocked export manufacturing, massive infrastructure, and urban middle-class consumption. Now the world’s second-largest economy, China leads global production in renewable energy hardware, electronics, and ships.',
     culture: 'Written continuously for over 3,300 years, Chinese characters unite speakers of diverse regional dialects around shared poetry, philosophy, and calligraphy. Cultural pillars span Confucian ethics, Daoist harmony with nature, Forbidden City timber architecture, Tang poetry, Peking opera, and distinct regional cuisines from Sichuan spice to Cantonese dim sum. Traditional ink painting and ceramics thrive alongside contemporary sci-fi literature like Liu Cixin’s and vibrant modern cinema.'
@@ -1618,8 +1618,8 @@ window.CHRONO_DEEP_CHRONICLES['china'] = {
       kidSummary: 'Instead of building a giant wall to block a wild river, engineer Li Bing built a clever "fish-mouth" stone island in 256 BCE that still waters farms 2,200 years later!',
       funFact: 'Because Dujiangyan doesn’t block the river with a high dam, wild fish can swim right past—and it survived the giant 2008 Sichuan earthquake intact!',
       story: [
-        'Every spring, snowmelt from the Tibetan Plateau sent the Min River crashing onto the Chengdu Plain, drowning towns in summer and leaving fields parched in winter. Around 256 BCE, engineer Li Bing and his son cut a channel directly through rocky Mount Yulei using alternating wood fires and icy river water to crack the stone.',
-        'Rather than damming the river, Li Bing built a streamlined stone levee shaped like a fish’s mouth that split floodwaters cleanly: 60% stayed in the outer river during floods, while 40% flowed gently into Chengdu’s canals during dry seasons. Still irrigating over 600,000 hectares today, Dujiangyan made Sichuan the "Land of Abundance."'
+        'Snowmelt and summer rain sent the Min River crashing onto the Chengdu Plain. It drowned towns in summer and left fields dry in winter. Around 256 BCE, engineer Li Bing, helped by his son in later legend, cut a channel directly through rocky Mount Yulei using alternating wood fires and icy river water to crack the stone.',
+        'Rather than damming the river, Li Bing built a streamlined stone levee shaped like a fish’s mouth that split floodwaters cleanly: when the river floods, about 60% stays in the outer river and 40% flows to the fields. In the dry season it is the other way round, so the fields get the bigger share. Still irrigating over 600,000 hectares today, Dujiangyan made Sichuan the "Land of Abundance."'
       ],
       whyItMattered: [
         'World’s oldest surviving non-dammed large-scale irrigation engineering system.',
@@ -1710,7 +1710,7 @@ window.CHRONO_DEEP_CHRONICLES['china'] = {
       country: 'China',
       coords: [114.3055, 30.5928],
       domestic: true,
-      summary: 'An accidental bomb blast in Wuchang triggers a soldiers’ uprising on October 10, 1911, ending over 2,000 years of imperial dynasties.',
+      summary: 'An accidental bomb blast in Hankou on 9 October 1911 triggers a soldiers’ uprising across the river in Wuchang the next evening. It ends over 2,000 years of imperial dynasties.',
       kidSummary: 'When revolutionaries’ hidden gunpowder accidentally exploded in Wuhan in 1911, soldiers rose up immediately—toppling China’s last emperor just months later!',
       funFact: 'Because October 10 is the tenth day of the tenth month, the Xinhai Revolution is still remembered as "Double Ten Day"!',
       story: [
@@ -1809,7 +1809,7 @@ window.CHRONO_DEEP_CHRONICLES['india'] = {
     }
   ],
   pillars: {
-    formation: 'At midnight on August 15, 1947, British India gained independence as two partitioned states—India and Pakistan—amid tragic communal upheaval. Over the next two years, Home Minister Sardar Vallabhbhai Patel peacefully integrated over 560 princely states into one unified nation. Drafted by B.R. Ambedkar’s committee and enacted on January 26, 1950, the Constitution established a secular, federal parliamentary republic guaranteeing universal adult suffrage from day one.',
+    formation: 'At midnight on August 15, 1947, British India gained independence as two partitioned states—India and Pakistan—amid tragic communal upheaval. Over the next two years, Home Minister Sardar Vallabhbhai Patel brought more than 550 princely states into one nation. Most signed after talks. Hyderabad was taken by the army in 1948, and a war was fought over Kashmir. Drafted by B.R. Ambedkar’s committee and enacted on January 26, 1950, the Constitution established a secular, federal parliamentary republic guaranteeing universal adult suffrage from day one.',
     science: 'Classical Indian mathematicians formalized zero, decimal place value, and early trigonometry (Aryabhata and Brahmagupta), transforming global calculation. In 1928, Kolkata physicist C.V. Raman discovered inelastic light scattering (the Raman Effect), becoming Asia’s first Nobel laureate in science. Today, India’s ISRO delivers frugal lunar south-pole landings (Chandrayaan-3) and Mars orbiters, while domestic pharmaceutical and IT labs serve billions worldwide.',
     economics: 'Historic India commanded up to a quarter of world GDP through fine cotton muslins, spices, diamonds, and wootz steel before colonial deindustrialization shifted it toward raw-crop exports. After independence prioritized heavy state industry and agricultural self-sufficiency, the landmark 1991 liberalization dismantled licensing bottlenecks and opened global trade. Modern India pairs IT services, generic medicines, and UPI instant digital payments with booming infrastructure and manufacturing.',
     culture: 'Celebrating 22 constitutionally recognized languages and hundreds of dialects, Indian culture weaves ancient epics, classical Carnatic and Hindustani music, and temple dance traditions into living daily life. Architectural wonders range from Ajanta rock-cut caves and Thanjavur’s Chola granite towers to Jaipur’s pink palaces and Mumbai’s Victorian-Art Deco skyline. Global cinema (Bollywood and regional industries), yoga, textiles, and vibrant festivals carry India’s spirit across every continent.'
@@ -1866,9 +1866,9 @@ window.CHRONO_DEEP_CHRONICLES['india'] = {
       country: 'India',
       coords: [79.1319, 10.7828],
       domestic: true,
-      summary: 'King Raja Raja Chola I completes Thanjavur’s 66-meter granite Brihadeeswarar Temple, crowning South India’s Chola artistic and maritime zenith.',
-      kidSummary: 'Without using any glue or mortar, South Indian builders stacked giant granite blocks 216 feet high in 1010 CE—including an 80-ton capstone lifted to the very top!',
-      funFact: 'Builders allegedly rolled the massive 80-ton summit stone up a 6-kilometer gently sloping earthen ramp using elephants and rollers!',
+      summary: 'King Raja Raja Chola I completes Thanjavur’s granite Brihadeeswarar Temple, crowning South India’s Chola artistic and maritime zenith.',
+      kidSummary: 'Without using any glue or mortar, South Indian builders stacked granite blocks about 60 metres high. The temple was finished in 1010 and is still in use every day.',
+      funFact: 'People tell that elephants pulled one giant stone of 80 tonnes to the top. Architects looked closely and found many carved pieces that fit together like a puzzle.',
       story: [
         'By 1000 CE, the Chola Dynasty of Tamil Nadu commanded thriving rice deltas, lost-wax bronze casting studios, and fleets sailing across the Bay of Bengal to Southeast Asia. In his royal capital Thanjavur, Emperor Raja Raja Chola I commissioned an unprecedented stone temple dedicated to Shiva.',
         'Completed in 1010 CE, the towering vimana rose over 60 meters solely through interlocking dressed granite blocks and gravity, covered inside with vivid frescoes and Tamil inscriptions listing musicians, dancers, and village endowments. Together with Chola Nataraja bronzes, it defines classical South Indian art.'
@@ -1900,7 +1900,7 @@ window.CHRONO_DEEP_CHRONICLES['india'] = {
       domestic: true,
       summary: 'Three steam locomotives pull 400 passengers 34 kilometers from Bombay to Thane, launching Asia’s first passenger railway network.',
       kidSummary: 'On April 16, 1853, three steam engines named Sahib, Sindh, and Sultan puffed out of Mumbai pulling India’s very first passenger train!',
-      funFact: 'The 1853 journey took 57 minutes—and crowds lined the tracks in amazement, wondering how an iron horse ran without bullocks!',
+      funFact: 'Crowds lined the tracks in amazement for all 34 kilometres, wondering how a wagon could run without bullocks!',
       story: [
         'At 3:35 p.m. on April 16, 1853, a 21-gun salute boomed over Bori Bunder in Bombay (Mumbai) as 14 carriages departed for Thane. Though British investors built the line to haul cotton from the interior to Mumbai’s port, the railway quickly transformed Indian society in ways colonial planners never intended.',
         'Within decades, iron tracks bound distant cities across the subcontinent, making Mumbai India’s undisputed financial and textile capital. Ironically, affordable third-class rail travel also allowed ordinary Indians and freedom leaders to meet, organize, and build a shared national movement.'
@@ -2055,7 +2055,7 @@ window.CHRONO_DEEP_CHRONICLES['russia'] = {
       coords: [37.6173, 55.7558],
       domestic: true,
       summary: 'Grand Prince Ivan IV is crowned Russia’s first "Tsar" inside the Moscow Kremlin, launching centralized statehood and eastern expansion.',
-      kidSummary: 'In 1547, sixteen-year-old Ivan IV became the first ruler crowned "Tsar of All Russia" in Moscow—and soon built the famous candy-colored domes of St. Basil’s Cathedral!',
+      kidSummary: 'In 1547, sixteen-year-old Ivan IV became the first ruler crowned "Tsar of All Russia" in Moscow—and soon built St. Basil’s Cathedral. Its famous bright colours were added more than a hundred years later.',
       funFact: 'The word "Tsar" comes straight from the Roman title "Caesar"—showing Moscow saw itself as the grand heir to ancient Rome and Constantinople!',
       story: [
         'On January 16, 1547, inside the Kremlin’s Dormition Cathedral in Moscow, Metropolitan Macarius placed the fur-trimmed Monomakh’s Cap on 16-year-old Ivan IV, proclaiming him Russia’s first crowned Tsar. Early reforms convened the first Zemsky Sobor national assembly, codified law, and built a standing musketeer corps.',
@@ -2191,7 +2191,7 @@ window.CHRONO_DEEP_CHRONICLES['russia'] = {
       ],
       whyItMattered: [
         'Broke the back of the Wehrmacht on the Eastern Front, making Allied victory in Europe possible.',
-        'Came at immense human sacrifice—over a million casualties on each side—shaping modern Russian memory.'
+        'Came at immense human sacrifice—well over a million people killed, wounded or captured on the two sides together, shaping modern Russian memory.'
       ],
       evidence: 'Red Army Stavka operational maps, German Sixth Army dispatches, and the Mamayev Kurgan memorial in Volgograd.',
       articles: [

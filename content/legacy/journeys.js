@@ -15,7 +15,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'roman-republic',
         zoom: 3.1,
-        bridge: 'In 509 BCE, Rome overthrew its last king and forged a balanced Senate and legal code designed to prevent any single tyrant.'
+        bridge: 'In 509 BCE, Rome overthrew its last king and shared his power between two consuls, chosen for a year, so that nobody could rule alone.'
       },
       {
         eventId: 'athens-democracy',
@@ -185,7 +185,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'eratosthenes-earth',
         zoom: 2.8,
-        bridge: 'Down the Nile, Eratosthenes used sunlight and shadows to measure the circumference of our planet with astonishing accuracy.'
+        bridge: 'In the same city, Eratosthenes used sunlight and shadows to measure the circumference of our planet with astonishing accuracy.'
       },
       {
         eventId: 'faraday-electricity',
@@ -195,12 +195,12 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'einstein-relativity',
         zoom: 3.2,
-        bridge: 'In Switzerland, Einstein rewrote our understanding of time, space, and gravity—crucial for modern satellites and physics.'
+        bridge: 'In Switzerland and later in Berlin, Einstein rewrote our understanding of time, space, and gravity—crucial for modern satellites and physics.'
       },
       {
         eventId: 'apollo-11',
         zoom: 2.4,
-        bridge: 'Combining Newton’s mechanics, Einstein’s timing, and early computers, humans finally walked on the Moon.'
+        bridge: 'With Newton’s laws, big rockets and early computers, humans finally walked on the Moon.'
       },
       {
         eventId: 'world-wide-web',
@@ -225,7 +225,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'enigma-bletchley',
         zoom: 3.3,
-        bridge: 'In WWII, mathematicians at Bletchley Park cracked Nazi Germany’s Enigma cipher—launching modern electronic computing.'
+        bridge: 'In WWII, codebreakers at Bletchley Park read Nazi Germany’s Enigma messages, building on work by Polish mathematicians.'
       },
       {
         eventId: 'battle-of-atlantic',
@@ -245,12 +245,12 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'cuban-missile-crisis',
         zoom: 2.6,
-        bridge: 'For 13 tense days in October 1962, diplomacy in Havana and Washington pulled the world back from nuclear war.'
+        bridge: 'For 13 tense days in October 1962, letters and talks between Moscow and Washington pulled the world back from nuclear war.'
       },
       {
         eventId: 'gulf-war',
         zoom: 2.9,
-        bridge: 'As the Cold War ended, a 42-nation coalition liberated Kuwait—ushering in GPS-guided, live-televised modern warfare.'
+        bridge: 'As the Cold War ended, a coalition of about 35 countries liberated Kuwait—in the first war that people around the world watched live on television.'
       }
     ]
   },
@@ -295,7 +295,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'uae-union-1971',
         zoom: 3.0,
-        bridge: 'And in 1971, seven Gulf emirates united peacefully to build the modern United Arab Emirates.'
+        bridge: 'And in 1971, six Gulf emirates united peacefully as the United Arab Emirates. A seventh joined in February 1972.'
       }
     ]
   },
@@ -390,7 +390,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'ibn-sina-canon',
         zoom: 2.9,
-        bridge: 'In 1025, Ibn Sina’s Canon of Medicine organized clinical trials, quarantine, and anatomy into a textbook studied for 600 years.'
+        bridge: 'In 1025, Ibn Sina’s Canon of Medicine brought anatomy, medicines and rules for testing them into one textbook studied for 600 years.'
       },
       {
         eventId: 'jenner-vaccine',
@@ -465,7 +465,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'enigma-bletchley',
         zoom: 3.3,
-        bridge: 'During WWII at Bletchley Park, Alan Turing and codebreakers turned mathematical logic into high-speed electronic machines.'
+        bridge: 'During WWII at Bletchley Park, Alan Turing and codebreakers turned mathematical logic into fast machines.'
       },
       {
         eventId: 'transistor-1947',
@@ -480,7 +480,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'world-wide-web',
         zoom: 3.1,
-        bridge: 'At CERN in 1989, Tim Berners-Lee shared the open World Wide Web—weaving those computers into a global public commons.'
+        bridge: 'At CERN in 1989, Tim Berners-Lee proposed the World Wide Web, free for all from 1993—weaving those computers into a global public commons.'
       }
     ]
   },
@@ -520,7 +520,7 @@ window.CHRONO_JOURNEYS = [
       {
         eventId: 'uae-union-1971',
         zoom: 3.0,
-        bridge: 'And in 1971, seven Gulf emirates joined together peacefully to build the modern United Arab Emirates.'
+        bridge: 'And in 1971, six Gulf emirates joined together peacefully as the United Arab Emirates. A seventh joined in February 1972.'
       }
     ]
   }
