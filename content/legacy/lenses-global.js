@@ -946,7 +946,7 @@ window.CHRONO_EVENT_LENSES['cold-war'] = {
     hope: 'Walking down the whole length of your own city tomorrow morning without a single guard tower in the way'
   },
   kidSummary: 'For 44 years after World War II, the U.S. and Soviet Union competed in spies, nuclear missiles, and a race to the Moon instead of fighting directly—until the Berlin Wall came down in 1989!',
-  funFact: 'During the Cold War, both countries raced so hard to beat each other in technology that they accidentally gave us satellites, non-stick pans, GPS maps, and the early internet!'
+  funFact: 'During the Cold War, both countries raced so hard to beat each other in technology that they gave us satellites, GPS maps and the early internet.'
 };
 
 window.CHRONO_EVENT_LENSES['gulf-war'] = {

@@ -87,3 +87,62 @@ export function loadCountries() {
     return { cc, tagline, milestones: ms.split('; ').map((m) => { const [, a, y, t] = m.match(/^(~?)(-?\d+): (.+)$/); return [+y, t, a ? 1 : 0] }) }
   })
 }
+
+/** Short extracts from original sources. `raw` keeps line-end hyphens and page marks of the scan, `text` is for reading. */
+export function loadVoices() {
+  return Object.fromEntries(rows('content/voices.txt').map((l) => {
+    const [id, who, raw, ask, key, note, link] = l.split('|')
+    if (!link) throw new Error('voice: ' + l.slice(0, 60))
+    const text = raw.replace(/\s*\[Page \d+\]/g, '').replace(/([a-z])- ([a-z])/g, '$1$2').replace(/--/g, ', ').replace(/ \.\.\. /g, ' … ')
+    return [id, { who, raw, text: text === text.toUpperCase() ? text[0] + text.slice(1).toLowerCase() : text, ask, key, note, link }]
+  }))
+}
+const rows = (f) => fs.readFileSync(f, 'utf8').split(/\r?\n/).filter((l) => l.trim() && l[0] !== '#')
+
+/** Age advice, calm notes and events without one place, from content/flags.txt. */
+export function loadFlags() {
+  const out = { age: {}, care: {}, wide: new Set() }; let mode = '', age = 0
+  for (const l of rows('content/flags.txt')) {
+    if (l[0] === '@') { [mode, age] = l.slice(1).split(' '); continue }
+    if (mode === 'care') { const [id, text] = l.split('|'); out.care[id] = text } else for (const id of l.trim().split(/\s+/)) mode === 'age' ? (out.age[id] = +age) : out.wide.add(id)
+  }
+  return out
+}
+/** Lessons and their questions. A question belongs to one event and is stored under its id, a second one for the same event under id~2. */
+export function loadLessons() {
+  const lessons = {}, bank = {}; let cur
+  for (const f of fs.readdirSync('content/lessons')) for (const l of rows('content/lessons/' + f)) {
+    if (l[0] === '@') { const id = l.slice(1).trim(); if (lessons[id]) throw new Error('two lessons: ' + id); cur = lessons[id] = { qs: [] }; continue }
+    if (l.startsWith('q ')) {
+      const [ev, skill, question, right, a, b, explanation] = l.slice(2).split(' | ').map((x) => x.trim())
+      if (!explanation || !['cause', 'change', 'evidence', 'compare', 'matter'].includes(skill)) throw new Error('question: ' + l.slice(0, 90))
+      let key = ev; for (let n = 2; bank[key]; n++) key = `${ev}~${n}`
+      // the place of the right answer is fixed by the text, so that a build always gives the same file
+      const at = [...question].reduce((s, c) => s + c.charCodeAt(0), 0) % 3, options = [a, b]; options.splice(at, 0, right)
+      bank[key] = { question, options, correctIndex: at, explanation, skill }; cur.qs.push(key); continue
+    }
+    const i = l.indexOf(': '), k = l.slice(0, i), v = l.slice(i + 2)
+    if (k === 'myth') cur.myth = v.split(' | '); else if (['idea', 'do', 'talk', 'care'].includes(k)) cur[k === 'do' ? 'make' : k] = v; else throw new Error('lesson line: ' + l.slice(0, 60))
+  }
+  return { lessons, bank }
+}
+export function loadUnits() {
+  const out = []; let frame, url
+  for (const l of rows('content/units.txt')) { if (l[0] === '@') [frame, url] = l.slice(1).split('|'); else { const [stage, title, keys] = l.split('|'); out.push({ frame, url, stage, title, keys: keys.split(' ') }) } }
+  return out
+}
+export const loadFaq = () => rows('content/faq.txt').map((l) => { const [q, also, a, evs] = l.split('|'); if (!a) throw new Error('faq: ' + q); return { q, also, a, evs: (evs ?? '').split(' ').filter(Boolean) } })
+/** Shorter tellings for ages 7 to 10: "@id", then paragraphs. */
+export function loadYoung() {
+  const out = {}; let cur
+  for (const l of rows('content/young.txt')) if (l[0] === '@') { const id = l.slice(1).trim(); if (out[id]) throw new Error('two young stories: ' + id); cur = out[id] = [] } else cur.push(l.trim())
+  return out
+}
+const KINDS = [
+  ['book', /openlibrary|yalebooks|press\.princeton|cup\.columbia|hup\.harvard|cornellpress|press\.syr/],
+  ['news', /thehindu|timesofindia|indianexpress|deccanherald|washingtonpost|nytimes|theguardian|bbc\.|apnews|reuters|telanganatoday|openthemagazine|hansindia|onmanorama|theprint|lrt\.lt|smithsonianmag|nationalgeographic|theconversation|archive\.archaeology/],
+  ['time', /gutenberg|avalon|perseus|treaties\.un|docs\.un|digitallibrary\.un|nsarchive|hansard|indiacode|legislative\.gov|supremecourt|sourcebooks\.fordham|fordham\.edu|oracc|presidency\.ucsb|darwinproject|memory\.loc|classics\.mit|penelope\.uchicago|cudl\.lib|parliament|archives\.gov|mkgandhi|digital\.library\.upenn/],
+  ['reference', /britannica|worldhistory\.org|iranicaonline|banglapedia|plato\.stanford|mathshistory|www-history|teara|canadianencyclopedia|historisches-lexikon|nobelprize|history\.state/],
+  ['museum', /museum|unesco|moma|artic\.edu|si\.edu|nps\.gov|nma\.gov|iwm\.org|rmg\.co|bl\.uk|loc\.gov|nationalarchives|nam\.ac|nhm\.ac|amnh|asi\.nic|computerhistory|exploratorium|sciencemuseum|indianculture|nasa\.gov|isro|home\.cern|ushmm|slavevoyages|jenner|fi\.edu|mpm\.edu|peabody|nalanda\.nic|ignca|usgs|noaa|who\.int|cdc\.gov|worldbank|imf\.org|\bun\.org|ohchr|olympics|cern\.ch/],
+]
+export const kindOf = (url) => { const h = new URL(url).hostname; return KINDS.find(([, re]) => re.test(h))?.[0] ?? 'research' }

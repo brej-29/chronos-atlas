@@ -1,0 +1,43 @@
+# Three lists that keep stories suitable and questions fair.
+# @age 14 and @age 11: the youngest age we suggest. Everything else is meant for 7 and up.
+# @care: id|what the story is about, shown as a calm note before it opens.
+# @wide: events that belong to no single country or year, such as a world war or a Moon landing.
+#        The quizzes never ask "in which country" or "which date" about these.
+
+@age 14
+holocaust genocide-1915 herero rwanda cambodia-1975 madres mirabal black-july kazakh-famine nk-famine eq-guinea lumumba malabar-1921 cultural-revolution bangladesh chile-1973 vanchinathan anti-hindi hyderabad-1948 dom-kr-5 biafra freud
+
+@age 11
+spartacus socrates cleopatra trung attila sigiriya crusades genghis merv mongol-pax timur kosovo-1389 skanderbeg granada montesinos aztec-fall inca-fall slave-trade potosi dom-mx-3 palmares jamestown kalinago nzinga imjin vienna-siege malta-siege kimpa-vita antigua-dockyard berbice suriname haiti fedon garifuna bussa morant-bay
+talikota pollilur velu-nachiyar seringapatam kattabomman marudhu chinnamalai pazhassi vellore-mutiny velu-thampi kittur amara-sullia narasimha-reddy zulu moshoeshoe french-revolution trail-of-tears opium famine sepoy us-civil-war paraguay-war madras-famine girmit berlin-conference mahdi dahomey adwa rizal majimaji chilembwe
+world-war-1 russian-revolution spanish-flu versailles-treaty jallianwala dom-iraq-5 rampa samoa-mau bhagat-singh tiruppur-kumaran hitler vidurashwatha kayyur isur quit-india guadalcanal battle-of-atlantic dom-ru-5 lakshmi-sahgal bengal-famine d-day-normandy snu world-war-2 hiroshima punnapra houphouet cold-war israel-1948 burma-1948 china-1949 korean-war potti-sreeramulu maumau bikini hungary-1956 dom-cuba-4 algeria-1962 cuban-missile-crisis
+bhola uganda-asians cabral vietnam mozambique-1975 soweto iran-1979 dom-tw-5 sankara ethiopia-famine bhopal chernobyl romania-1989 gulf-war nollywood timor-1999 nine-eleven tsunami-2004 haiti-quake arab-spring southsudan ukraine-war bronze-collapse nauru
+
+@care
+holocaust|the murder of six million Jewish people, and of many others, by Nazi Germany
+genocide-1915|the mass killing of the Armenian people
+herero|the mass killing of the Herero and Nama peoples
+rwanda|the mass killing of the Tutsi people in Rwanda
+cambodia-1975|mass killing, hunger and forced labour in Cambodia
+madres|people who were taken away and killed by their own government
+mirabal|the murder of three sisters who stood up to a dictator
+black-july|violence against Tamil people and a long civil war
+kazakh-famine|a famine that killed more than a million people
+nk-famine|a famine in which very many people died
+eq-guinea|life and death under a cruel dictator
+lumumba|the murder of a prime minister
+malabar-1921|violence between communities, and prisoners who died in a closed railway wagon
+cultural-revolution|public cruelty and violence in China
+bangladesh|a war with mass killings of civilians
+chile-1973|a military coup, torture and killings
+vanchinathan|a killing and a suicide
+anti-hindi|protests in which people were shot, and some took their own lives
+hyderabad-1948|violence between communities
+dom-kr-5|soldiers who shot at protesters
+biafra|a war in which very many children starved
+freud|the mind, dreams and sexuality
+
+@wide
+earth-forms moon-forms first-life great-oxidation cambrian great-dying dinosaurs-rise dinosaurs-end homo-erectus homo-sapiens out-of-africa neanderthals-end last-glacial-max younger-dryas dogs doggerland farming-begins horses wheel climate-42 bronze-collapse phoenicians bantu lapita polynesia
+antonine-plague justinian-plague periplus silk-road islamic-expansion vikings crusades mongol-pax ibn-battuta black-death zheng-he columbus-1492 magellan slave-trade potato coffee porcelain gregorian westphalia cook bolivar skaryna marquez rokeya marx
+titanic poles world-war-1 spanish-flu great-depression world-war-2 battle-of-atlantic cold-war everest sputnik gagarin apollo-11 green-revolution oil-crisis smallpox-end aral-sea ozone gulf-war euro tsunami-2004 crisis-2008 bitcoin arab-spring genome crispr higgs gravitational-waves climate-strikes black-hole covid dom-uae-5 chandrayaan webb eight-billion iphone youtube ukraine-war oxford notre-dame

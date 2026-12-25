@@ -33,7 +33,7 @@ export function snap(y: number): number {
   return Math.round(y / step) * step || 1
 }
 
-const trim = (n: number, d: number) => n.toFixed(d).replace(/\.?0+$/, '')
+const trim = (n: number, d: number) => String(+n.toFixed(d))
 export function splitYear(y: number): { n: string; unit: string } {
   const a = ago(y)
   if (a >= 1e9) return { n: trim(a / 1e9, 2), unit: 'billion years ago' }
@@ -41,9 +41,16 @@ export function splitYear(y: number): { n: string; unit: string } {
   if (y <= -12000) return { n: (Math.round(a / 500) * 500).toLocaleString('en'), unit: 'years ago' }
   return y < 0 ? { n: Math.round(-y).toLocaleString('en', { useGrouping: y <= -10000 }), unit: 'BCE' } : { n: String(Math.round(y)), unit: 'CE' }
 }
+/** Close enough in time to call it the same moment: within 30 years lately, within some percent long ago. */
+export const sameTime = (a: number, b: number) => Math.abs(a - b) <= Math.max(30, Math.min(ago(a), ago(b)) * 0.06)
 export function formatYear(y: number, approx?: 0 | 1): string {
   const { n, unit } = splitYear(y)
   return `${approx ? 'about ' : ''}${n}${unit === 'CE' && y >= 1000 ? '' : ' ' + unit}`
+}
+/** How far away that is in human terms, or nothing when people are not the right measure. */
+export function lifetimes(y: number): string {
+  const g = Math.round(ago(y) / 25)
+  return g < 2 || y < -300000 ? '' : g < 5 ? `when your ${['', '', 'grandparents', 'great-grandparents', 'great-great-grandparents'][g]} may have been alive` : `about ${(g > 1000 ? Math.round(g / 100) * 100 : g > 100 ? Math.round(g / 10) * 10 : g).toLocaleString('en')} generations ago`
 }
 /** Accepts "1969", "500 BC", "44 bce", "66 million years ago". */
 export function parseYear(s: string): number | null {

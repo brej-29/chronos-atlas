@@ -43,7 +43,8 @@ export class Globe {
   private pins = new Map<string, { pin: Pin; el: HTMLButtonElement; pos: THREE.Vector3; mode: string }>()
   private labels: { el: HTMLDivElement; pos: THREE.Vector3; area: number; w: number }[] = []
   private snap: Snap | null = null
-  private snapWanted = NaN
+  private snapWanted?: number = NaN
+  private snapTimer = 0; private snapAt = 0
   private theme = ''
   private lineA: LineSegments2; private lineB: LineSegments2
   private hi: LineSegments2; private path: LineSegments2
@@ -58,6 +59,7 @@ export class Globe {
   private terrOn = 1
   private mats: LineMaterial[] = []
   private world?: Promise<FeatureCollection>
+  private wanted: string | null = null
   private small = Math.min(innerWidth, innerHeight) < 700
   private iceTarget = 0; private lavaTarget = 0
   ready: Promise<void>
@@ -132,14 +134,19 @@ export class Globe {
     this.lavaTarget = y < -4.3e9 ? 1 : y < -3.9e9 ? (-3.9e9 - y) / 4e8 : 0
     const want = y < borderYears[0] ? NaN : nearestSnap(y)
     if (Object.is(want, this.snapWanted)) return
-    this.snapWanted = want
+    this.snapWanted = want; clearTimeout(this.snapTimer)
     if (Number.isNaN(want)) return this.drawSnap({ year: NaN, shapes: [], lines: NONE })
+    // while the years race past, a new map every half second is enough; drawing each one would make the globe stutter
+    this.snapTimer = window.setTimeout(() => this.loadSnap(want), Math.max(0, this.snapAt + 500 - performance.now()))
+  }
+  private loadSnap(want: number) {
+    this.snapAt = performance.now()
     load<Topology>(`borders/${want}.json`).then((topo) => {
       if (this.snapWanted !== want) return
       const obj = topo.objects.p as Parameters<typeof mesh>[1]
       const shapes = toShapes((feature(topo, topo.objects.p) as unknown as FeatureCollection<Geometry, Polity>).features)
       this.drawSnap({ year: want, shapes, lines: segs(mesh(topo, obj, (a, b) => a !== b).coordinates as LL[][], 1.0012) })
-    }).catch(() => {})
+    }).catch(() => { if (this.snapWanted !== want) return; this.snapWanted = undefined; this.drawSnap({ year: NaN, shapes: [], lines: NONE }) }) // no map is better than the wrong century, and the next move tries again
   }
   get borderYear() { return this.snap?.year }
   setBorders(on: boolean) { this.terrOn = on ? 1 : 0 }
@@ -197,14 +204,15 @@ export class Globe {
     }
   }
   async setCountry(num: string | null) {
-    if (!num) return this.setLine(this.hi, NONE)
+    this.wanted = num; this.setLine(this.hi, NONE)
+    if (!num) return
     this.world ??= load<Topology>('geo/countries.json').then((t) => feature(t, t.objects.countries) as unknown as FeatureCollection)
-    const f = (await this.world).features.find((x) => String(x.id).padStart(3, '0') === num)
-    if (!f) return this.setLine(this.hi, NONE)
+    const w = await this.world.catch(() => { this.world = undefined }), f = w?.features.find((x) => String(x.id).padStart(3, '0') === num)
+    if (!f || this.wanted !== num) return
     const g = f.geometry
     this.setLine(this.hi, segs((g.type === 'Polygon' ? g.coordinates : g.type === 'MultiPolygon' ? g.coordinates.flat() : []) as LL[][], 1.0022))
   }
-  destroy() { this.setRunning(false); this.ro.disconnect(); this.r.dispose(); this.r.domElement.remove(); this.overlay.replaceChildren() }
+  destroy() { clearTimeout(this.snapTimer); this.setRunning(false); this.ro.disconnect(); this.r.dispose(); this.r.domElement.remove(); this.overlay.replaceChildren() }
 
   // ---------- drawing
   private lineMat(w: number) { const m = new LineMaterial({ linewidth: w, transparent: true, depthWrite: false }); m.resolution.set(this.host.clientWidth, this.host.clientHeight); this.mats.push(m); return m }

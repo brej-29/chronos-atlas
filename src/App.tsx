@@ -1,10 +1,10 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, motion } from 'motion/react'
-import { BookOpenText, Compass, Globe2, Minus, Pause, Play, Plus, Search as SearchIcon, GraduationCap, Stamp, Trophy, Volume2, VolumeX, WholeWord, Rows3, Flag as FlagIcon } from 'lucide-react'
+import { CircleHelp, Compass, Globe2, Lightbulb, Minus, Pause, Play, Plus, Presentation, Search as SearchIcon, Stamp, Volume2, VolumeX, Rows3, Flag as FlagIcon } from 'lucide-react'
 import { DOMAINS, countryByCc, eventById, events, journeyById, routes, showById, type Domain, type Ev } from './lib/data'
 import { depth, eraAt, formatYear, parseYear, splitYear, yearAtDepth } from './lib/time'
 import { applyTheme, domainColors, THEMES } from './lib/theme'
-import { get, go, reduced, set, toggle, useStore } from './lib/store'
+import { fits, get, go, reduced, set, toggle, useStore, type Reading } from './lib/store'
 import type { Globe, Pin } from './globe/Globe'
 import { playEra } from './lib/sound'
 import { DomainIcon, iconSvg, preload } from './ui/bits'
@@ -14,13 +14,17 @@ import { Moment } from './views/Moment'
 import { Reader } from './views/Reader'
 import { JourneyPlayer } from './views/JourneyPlayer'
 import { Spot } from './views/Spot'
+import Lesson from './views/Lesson'
 
 const Wall = lazy(() => import('./views/Wall')), Journeys = lazy(() => import('./views/Journeys')), Countries = lazy(() => import('./views/Countries')), CountryPage = lazy(() => import('./views/CountryPage'))
 const Compare = lazy(() => import('./views/Compare')), Games = lazy(() => import('./views/Games')), Detective = lazy(() => import('./views/Detective')), Passport = lazy(() => import('./views/Passport')), Reference = lazy(() => import('./views/Reference')), ShowPlayer = lazy(() => import('./views/Show'))
+const Learn = lazy(() => import('./views/Learn')), Practice = lazy(() => import('./views/Learn').then((m) => ({ default: m.Practice }))), Ask = lazy(() => import('./views/Ask'))
 const Class = lazy(() => import('./views/Class')), SharedQuiz = lazy(() => import('./views/Class').then((m) => ({ default: m.SharedQuiz })))
 
-const NAV = [['', 'Globe', Globe2], ['wall', 'Same time', Rows3], ['journeys', 'Journeys', Compass], ['countries', 'Countries', FlagIcon], ['play', 'Play', Trophy]] as const
-const PAGES = new Set(['wall', 'journeys', 'countries', 'play', 'passport', 'compare', 'glossary', 'about', 'class', 'quiz'])
+const NAV = [['', 'Globe', Globe2], ['wall', 'Same time', Rows3], ['journeys', 'Journeys', Compass], ['countries', 'Countries', FlagIcon], ['learn', 'Learn', Lightbulb]] as const
+const PAGES = new Set(['wall', 'journeys', 'countries', 'play', 'passport', 'compare', 'glossary', 'about', 'class', 'quiz', 'learn', 'practice', 'lesson', 'ask'])
+const LEARN = new Set(['play', 'class', 'quiz', 'practice', 'lesson', 'ask', 'glossary'])
+const READING: [Reading, string, string][] = [[7, 'Ages 7 to 10', 'Short stories. Sad or violent ones ask first.'], [11, 'Ages 11 to 13', 'Full stories. The hardest ones ask first.'], [14, 'Ages 14 and up', 'Everything, for older pupils and adults.']]
 
 export const pinOf = (e: Ev, rank: number, extra?: Partial<Pin>): Pin => ({ id: e.id, lat: e.lat, lon: e.lon, label: e.t, year: formatYear(e.y, e.a), color: domainColors(THEMES[eraAt(get().year).id])[e.d], img: e.i ? `./thumb/${e.id}.webp` : undefined, icon: iconSvg(e.d), rank, ...extra })
 const nearby = (year: number, domains: Domain[]) => {
@@ -34,7 +38,7 @@ export default function App() {
   const host = useRef<HTMLDivElement>(null), overlay = useRef<HTMLDivElement>(null), globe = useRef<Globe | null>(null)
   const [ready, setReady] = useState(false), [tip, setTip] = useState<{ x: number; y: number; n: string; s: string } | null>(null), [spot, setSpot] = useState<{ lat: number; lon: number } | null>(null), [find, setFind] = useState(false), [failed, setFailed] = useState(false)
   const isPage = PAGES.has(view) && !(view === 'play' && arg === 'detective')
-  const ev = view === 'e' ? eventById.get(arg) : undefined, journey = view === 'j' ? journeyById.get(arg) : undefined, step = Math.min(Math.max(0, +(arg2 || 0) || 0), (journey?.stops.length ?? 1) - 1), country = view === 'c' ? countryByCc.get(arg) : undefined
+  const ev = view === 'e' ? eventById.get(arg) : undefined, journey = view === 'j' ? journeyById.get(arg) : undefined, step = Math.min(Math.max(0, Math.floor(+(arg2 || 0)) || 0), (journey?.stops.length ?? 1) - 1), country = view === 'c' ? countryByCc.get(arg) : undefined
   const detective = view === 'play' && arg === 'detective', show = view === 'watch' ? showById.get(arg) : undefined
   const sound = useStore((s) => s.sound)
 
@@ -135,13 +139,13 @@ export default function App() {
 
         <header className="top">
           <button type="button" className="brand" onClick={() => { go(''); setSpot(null) }}><Mark /><span>Chronos Atlas</span></button>
-          <nav aria-label="Main">{NAV.map(([id, name, Icon]) => { const on = (view ?? '') === id || (id === '' && view === 'e') || (id === 'journeys' && (view === 'j' || view === 'watch')) || (id === 'play' && (view === 'class' || view === 'quiz')) || (id === 'countries' && (view === 'c' || view === 'compare')); return <a key={id} href={`#/${id}`} aria-current={on ? 'page' : undefined}><Icon size={18} aria-hidden /><span>{name}</span></a> })}</nav>
+          <nav aria-label="Main">{NAV.map(([id, name, Icon]) => { const on = (view ?? '') === id || (id === '' && view === 'e') || (id === 'journeys' && (view === 'j' || view === 'watch')) || (id === 'learn' && LEARN.has(view)) || (id === 'countries' && (view === 'c' || view === 'compare')); return <a key={id} href={`#/${id}`} aria-current={on ? 'page' : undefined}><Icon size={18} aria-hidden /><span>{name}</span></a> })}</nav>
           <div className="tools">
             <button type="button" onClick={() => setFind(true)} aria-label="Search" title="Search (Ctrl K)"><SearchIcon size={18} /></button>
-            <SimpleToggle />
+            <a href="#/ask" aria-label="Ask a question" title="Ask a question"><CircleHelp size={18} /></a>
+            <AgeMenu />
             <SoundToggle />
-            <a className="wide" href="#/class" aria-label="Classroom" title="Classroom: lessons, worksheets, quizzes"><GraduationCap size={18} /></a>
-            <a href="#/glossary" aria-label="Glossary" title="Glossary"><BookOpenText size={18} /></a>
+            <a className="wide" href="#/class" aria-label="Classroom" title="Classroom: lesson plans, worksheets, quizzes"><Presentation size={18} /></a>
             <a href="#/passport" aria-label="Your passport" title="Your passport"><Stamp size={18} /></a>
           </div>
         </header>
@@ -164,7 +168,7 @@ export default function App() {
             {isPage && (
               <motion.div key={view} className="page" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, transition: { duration: 0.12 } }}>
                 <Suspense fallback={<Loading />}>
-                  {view === 'wall' ? <Wall /> : view === 'journeys' ? <Journeys /> : view === 'countries' ? <Countries /> : view === 'compare' ? <Compare a={arg} b={arg2} /> : view === 'play' ? <Games game={arg} /> : view === 'passport' ? <Passport /> : view === 'class' ? <Class /> : view === 'quiz' ? <SharedQuiz key={path.join('/')} k={arg ?? ''} age={arg2 ?? ''} seed={path[3] ?? ''} /> : <Reference tab={view} />}
+                  {view === 'wall' ? <Wall /> : view === 'journeys' ? <Journeys /> : view === 'countries' ? <Countries /> : view === 'compare' ? <Compare a={arg} b={arg2} /> : view === 'learn' || (view === 'play' && !arg) ? <Learn /> : view === 'practice' ? <Practice /> : view === 'lesson' ? <Lesson key={arg} id={arg ?? ''} /> : view === 'ask' ? <Ask kind={arg} arg={arg2} /> : view === 'play' ? <Games game={arg} /> : view === 'passport' ? <Passport /> : view === 'class' ? <Class start={arg} /> : view === 'quiz' ? <SharedQuiz key={path.join('/')} k={arg ?? ''} age={arg2 ?? ''} seed={path[3] ?? ''} /> : <Reference tab={view} />}
                 </Suspense>
               </motion.div>
             )}
@@ -180,9 +184,17 @@ export default function App() {
 const Loading = () => <p className="loading" role="status">Loading</p>
 const Mark = () => <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><clipPath id="mk"><circle cx="16" cy="16" r="15" /></clipPath><g clipPath="url(#mk)"><path fill="#2B4BE0" d="M0 0h32v9H0z" /><path fill="#F0C04A" d="M0 8q8 3 16 0t16 0v8H0z" /><path fill="#74285C" d="M0 14q8-3 16 0t16 0v8H0z" /><path fill="#2272C3" d="M0 20q8 3 16 0t16 0v7H0z" /><path fill="#A9582A" d="M0 25q8-2 16 0t16 0v8H0z" /></g><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
 
-function SimpleToggle() {
-  const on = useStore((s) => s.simple)
-  return <button type="button" aria-pressed={on} onClick={() => set({ simple: !on, toast: { text: on ? 'Full stories are on' : 'Simple words are on', k: Date.now() } })} aria-label="Simple words" title="Simple words for younger readers"><WholeWord size={18} /></button>
+/** Who is reading decides how long the stories are and which ones ask first. */
+function Ages() {
+  const age = useStore((s) => s.age)
+  return <div className="ages" role="group" aria-label="Who is reading?">{READING.map(([a, name]) => <button key={a} type="button" aria-pressed={age === a} onClick={() => set({ age: a })}>{name}</button>)}</div>
+}
+function AgeMenu() {
+  const age = useStore((s) => s.age), pop = useRef<HTMLDivElement>(null)
+  return <>
+    <button type="button" className="agebtn" popoverTarget="agemenu" aria-label={`Reading age: ${READING.find((r) => r[0] === age)![1]}. Change`} title="Reading age">{age}+</button>
+    <div id="agemenu" ref={pop} popover="auto" className="agemenu"><h3>Who is reading?</h3>{READING.map(([a, name, text]) => <button key={a} type="button" aria-pressed={age === a} onClick={() => { set({ age: a, toast: { text: `${name}: the stories fit now`, k: Date.now() } }); pop.current?.hidePopover() }}><b>{name}</b><span>{text}</span></button>)}</div>
+  </>
 }
 function SoundToggle() {
   const on = useStore((s) => s.sound)
@@ -236,7 +248,7 @@ function Intro({ ready, start }: { ready: boolean; start: (to: string, y?: numbe
     const tick = (t: number) => { if (!get().intro) return; const k = Math.min(1, (t - t0) / 5200), e = 1 - Math.pow(1 - k, 2.2); set({ year: yearAtDepth(a + (b - a) * e) }); if (k < 1) raf = requestAnimationFrame(tick) }
     raf = requestAnimationFrame(tick); return () => cancelAnimationFrame(raf)
   }, [ready])
-  const year = useStore((s) => s.year), surprise = () => { const e = events[Math.floor(Math.random() * events.length)]; start(`e/${e.id}`, e.y) }
+  const year = useStore((s) => s.year), surprise = () => { const ok = events.filter((e) => fits(e)), e = ok[Math.floor(Math.random() * ok.length)]; start(`e/${e.id}`, e.y) }
   return (
     <motion.section className="intro" exit={{ opacity: 0, y: -20, transition: { duration: 0.25 } }}>
       <h1>Dig through the history of everything</h1>
@@ -246,6 +258,7 @@ function Intro({ ready, start }: { ready: boolean; start: (to: string, y?: numbe
         <button type="button" className="btn" onClick={() => start('journeys')}>Follow a story</button>
         <button type="button" className="btn" onClick={surprise}>Surprise me</button>
       </div>
+      <Ages />
       <p className="introyear" aria-hidden="true">{formatYear(year)}<span>{eraAt(year).name}</span></p>
     </motion.section>
   )

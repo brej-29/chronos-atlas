@@ -23,7 +23,6 @@ barons|The Cabinet of Folksongs, UNESCO Memory of the World|https://media.unesco
 barons|Latvian folksongs, Latvian Cultural Canon|https://kulturaskanons.lv/en/archive/latvju-dainas/
 finland-vote|115 years of women in the parliament of Finland, Library of Congress|https://blogs.loc.gov/law/2022/05/115-years-of-women-being-members-of-parliament-in-finland/
 dom-iran-5|@Abadan, Iran
-potti-sreeramulu|Potti Sriramulu, Indian Culture Portal, Government of India|https://indianculture.gov.in/node/2796636
 potti-sreeramulu|Potti Sriramulu, who gave India Andhra Pradesh, The Print|https://theprint.in/theprint-profile/nehru-couldnt-ignore-potti-sriramulu-who-gave-india-andhra-pradesh-by-fasting-till-death/875442/
 dom-uae-3|@Emirate of Abu Dhabi
 dom-nl-4|@Rotterdam
@@ -38,3 +37,134 @@ amara-sullia|The Amara Sullia uprising, 20 years before 1857, Deccan Herald|http
 vidurashwatha|Vidurashwatha: the forgotten Jallianwala Bagh of Karnataka, Deccan Herald|https://www.deccanherald.com/india/karnataka/vidurashwatha-the-forgotten-jallianwala-bagh-of-karnataka-1135487.html
 kayyur|History is being rewritten by Kerala too: on the Kayyur uprising, Onmanorama, 2023|https://www.onmanorama.com/news/kerala/2023/09/04/e-chandrasekharan-on-kayyur-uprising-and-kerala-government.html
 nollywood|From Nollywood to New Nollywood, The Conversation, 2015|https://theconversation.com/from-nollywood-to-new-nollywood-the-story-of-nigerias-runaway-success-47959
+ngwenya|@Eswatini
+laas-geel|@Somaliland
+babylon-math|@Babylonia
+dom-tw-1|@Taiwanese indigenous peoples
+constantine|@Constantine the Great
+armenian-alphabet|@Mesrop Mashtots
+pulakeshin|@Chalukya dynasty
+tang-poets|@Li Bai
+tang-poets|@Du Fu
+andal|@Alvars
+andal|@Bhakti movement
+uthiramerur|@Chola Empire
+iceland-althing|@Þingvellir
+kievan-rus|@Vladimir the Great
+su-song|@Song dynasty
+dom-es-2|@Alfonso X of Castile
+haamonga|@Tongatapu
+rudrama-devi|@Kakatiya dynasty
+rudrama-devi|@Warangal
+cowries|@Maldives
+dom-kr-2|@Movable type
+ragusa-quarantine|@Dubrovnik
+ragusa-quarantine|@Quarantine
+medici|@Lorenzo de' Medici
+cidade-velha|@Cape Verde
+dom-uae-2|@Dhow
+dom-tur-4|@Ottoman Empire
+montenegro-press|@Montenegro
+krishnadevaraya|@Vijayanagara Empire
+skaryna|@Belarus
+dom-ru-1|@Saint Basil's Cathedral
+dom-ru-1|@Ivan the Terrible
+dom-iran-3|@Isfahan
+dom-iran-3|@Abbas the Great
+porcelain|@Jingdezhen
+porcelain|@Porcelain
+roi-mata|@Vanuatu
+dom-tw-2|@Dutch East India Company
+burundi-drums|@Burundi
+peter-great|@Saint Petersburg
+colachel|@Travancore
+puli-thevar|@Carnatic wars
+harrison|@John Harrison
+harrison|@Marine chronometer
+pollilur|@Tipu Sultan
+pollilur|@Hyder Ali
+velu-nachiyar|@Tamil Nadu
+montgolfier|@Montgolfier brothers
+wollstonecraft|@Mary Wollstonecraft
+marudhu|@Tamil Nadu
+velu-thampi|@Travancore
+bussa|@Barbados
+dom-ru-2|@Decembrist revolt
+dom-ru-2|@Irkutsk
+amara-sullia|@Mangalore
+narasimha-reddy|@Andhra Pradesh
+montecarlo|@Monaco
+lithuania-books|@Lithuania
+madras-famine|@Robert Bulwer-Lytton, 1st Earl of Lytton
+ayyankali|@Dalit
+nauru|@Nauru
+finland-vote|@Finland
+finland-vote|@Women's suffrage
+ford|@Henry Ford
+ford|@Ford Model T
+temple-entry|@Travancore
+enigma-bletchley|@Alan Turing
+enigma-bletchley|@Bletchley Park
+kayyur|@Kerala
+punnapra|@Alappuzha
+puducherry-1954|@Puducherry (union territory)
+puducherry-1954|@French India
+dom-my-4|@Tunku Abdul Rahman
+dom-uae-3|@Dubai
+guinea-non|@Ahmed Sékou Touré
+dom-nl-4|@Port of Rotterdam
+thumba|@Vikram Sarabhai
+dom-ca-5|@Canadian Charter of Rights and Freedoms
+dom-nz-5|@Māori language
+dom-sg-5|@Singapore
+liechtenstein|@Liechtenstein
+palau|@Palau
+vanchinathan|@Subramania Bharati
+dom-tw-1|@Austronesian peoples
+pottery-china|@Jōmon pottery
+krishnadevaraya|@Hampi
+peter-great|@Peter the Great
+montgolfier|@Hot air balloon
+nollywood|@Nigeria
+dom-nl-4|@Netherlands
+ziggurat-ur|@Ziggurat
+ziggurat-ur|@Ur
+amaravati|@Amaravati Stupa
+amaravati|@Amaravati art
+dom-mx-1|@Chichen Itza
+dom-uae-2|@Emirate of Ras Al Khaimah
+cook|@James Cook
+photograph|@Nicéphore Niépce
+photograph|@History of photography
+canada-confederation|@John A. Macdonald
+chirala|@Non-cooperation movement (1919–1922)
+china-1949|@Mao Zedong
+china-1949|@Chinese Civil War
+dateline|@Kiribati
+windmill|@Malawi
+voc-ship|@Swadeshi movement
+subbulakshmi|@Carnatic music
+chandrayaan|India becomes the first country to land near the Moon's south pole, Science|https://www.science.org/content/article/india-makes-history-landing-spacecraft-near-moon-s-south-pole
+
+wine|Early Neolithic wine of Georgia in the South Caucasus, PNAS, 2017|https://doi.org/10.1073/pnas.1714728114
+wine|The Beginnings of Winemaking in the Ancient Near East and Egypt, Penn Museum|https://www.penn.museum/sites/expedition/the-beginnings-of-winemaking-and-viniculture-in-the-ancient-near-east-and-egypt/
+photograph|The Niépce Heliograph, Harry Ransom Center, University of Texas|https://www.hrc.utexas.edu/niepce-heliograph/
+dario|About Rubén Darío, Academy of American Poets|https://poets.org/poet/ruben-dario
+subbulakshmi|M. S. Subbulakshmi, Ramon Magsaysay Award Foundation|https://rmaward.asia/rmawardees/subbulakshmi-m-s/
+windmill|How I harnessed the wind, talk by William Kamkwamba, TED|https://www.ted.com/talks/william_kamkwamba_how_i_harnessed_the_wind
+andal|Weaving Garlands of Love: Devotional Literature in the Hindu Traditions, Vasudha Narayanan, University of Florida|https://people.clas.ufl.edu/vasu/a-hundred-autumns-to-live/chapter-8-weaving-garlands-of-love-devotional-literature-in-the-hindu-traditions/
+amaravati|Amaravati: Buddhist Sculpture from the Great Stupa, book review, National Taiwan University library|https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-EPT/brown.htm
+adichanallur|Excavation report on Adichanallur, Archaeological Survey of India|https://asi.nic.in/pdf/Adichchanallur-Excavation-Report.pdf
+madras-famine|The Famine Campaign in Southern India, by William Digby, 1878, Lehigh University|https://scalar.lehigh.edu/kiplings/the-famine-campaign-in-southern-india-madras-and-bombay-sir-william-digby-1878
+pazhassi|The Passion of Pazhassi Raja, Open Magazine|https://openthemagazine.com/cover-story/the-passion-of-pazhassi-raja
+uthiramerur|@Chola dynasty
+dom-tw-1|@Austronesian languages
+anaesthesia|@William T. G. Morton
+rampa|Andhra Pradesh's Rampa Revolt, Live History India|https://www.livehistoryindia.com/story/people/andhra-pradesh-s-rampa-revolt-that-inspired-the-film-rrr
+voc-ship|At Sea Against the Empire, review of A. R. Venkatachalapathy's Swadeshi Steam, The India Forum|https://www.theindiaforum.in/book-reviews/sea-against-empire
+tiruppur-kumaran|Tirupur Kumaran, The Better India|https://thebetterindia.com/155304/tirupur-kumaran-indian-history-independence/
+dom-tw-1|Resting in stone: the Beinan site, Taipei Times, 2020|https://www.taipeitimes.com/News/feat/archives/2020/09/27/2003744145
+potti-sreeramulu|@Andhra Pradesh
+malabar-1921|@Mappila Muslims
+malabar-1921|@Malabar District
+kattabomman|@Tirunelveli

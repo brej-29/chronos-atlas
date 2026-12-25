@@ -515,7 +515,7 @@ window.CHRONO_DEEP_CHRONICLES['iraq'] = {
       country: 'Iraq',
       coords: [43.1525, 36.3594],
       domestic: true,
-      summary: 'Assyrian King Ashurbanipal gathered over 30,000 baked clay tablets at Nineveh, preserving the oldest systematic library in human history.',
+      summary: 'Assyrian King Ashurbanipal gathered over 30,000 baked clay tablets at Nineveh, in one of the oldest libraries that we know, sorted by subject.',
       kidSummary: 'Around 650 BCE, an Assyrian king sent scribes across Mesopotamia to copy every poem, medical recipe, and star chart onto clay tablets for his giant library in Nineveh!',
       funFact: 'When Nineveh burned in 612 BCE, the fire actually baked the clay library tablets rock-hard—saving the Epic of Gilgamesh for archaeologists 2,500 years later!',
       story: [
@@ -1712,7 +1712,7 @@ window.CHRONO_DEEP_CHRONICLES['canada'] = {
       coords: [-79.3832, 43.6532],
       domestic: true,
       summary: 'Working in a modest University of Toronto lab in 1921, Frederick Banting and Charles Best isolated insulin, turning Type 1 diabetes from fatal to treatable.',
-      kidSummary: 'In 1921, a young Canadian doctor and a medical student worked through a hot Toronto summer and discovered insulin—a medicine that instantly saved millions of kids with diabetes!',
+      kidSummary: 'In 1921, a young Canadian doctor and a medical student worked through a hot Toronto summer and discovered insulin—a medicine that has since saved millions of people with diabetes.',
       funFact: 'Banting, Best, and James Collip sold their insulin patent to the University of Toronto for just $1 each so everyone on Earth could afford the medicine!',
       story: [
         'Before 1922, a diagnosis of Type 1 diabetes was a death sentence, leaving young patients wasting away on starvation diets. Haunted by a medical journal article, Ontario surgeon Frederick Banting persuaded University of Toronto professor J. J. R. Macleod to lend him a spare laboratory and medical student assistant Charles Best during the summer of 1921.',

@@ -1,0 +1,471 @@
+# Links that were found automatically, read by hand and turned down. A new search will not bring them back.
+# id|url|reason|title
+earth-forms|http://www.columbia.edu/~vjd1/carbon.htm|off topic, outdated or a duplicate|Carbon Cycle and the Earth's Climate, columbia.edu
+earth-forms|https://doi.org/10.1016/0012-821X(80)90024-2|off topic, outdated or a duplicate|Lead isotope study of basic-ultrabasic layered complexes: Speculations about the
+earth-forms|https://openlibrary.org/isbn/9781133707875|off topic, outdated or a duplicate|Environmental Science – Biodiversity Is a Crucial Part of the Earth's Natural Ca
+great-dying|https://doi.org/10.1016/j.palaeo.2016.02.057|off topic, outdated or a duplicate|Reduction of vertebrate coprolite diversity associated with the end-Permian exti
+fire|http://fubini.swarthmore.edu/~ENVS2/S2007/rmckenn1/FirstEssay.htm|off topic, outdated or a duplicate|Fire and sic, fubini.swarthmore.edu
+kabwe|https://doi.org/10.1080/00357529.2019.1530038|off topic, outdated or a duplicate|Minerals of the Kabwe ("Broken Hill") Mine, Central Province, Zambia, Rocks & Mi
+sulawesi-pig|https://openlibrary.org/isbn/9780844299068|off topic, outdated or a duplicate|Volkman, Sulawesi: Island crossroads of Indonesia, Passport Books, 1990 (book)
+lascaux|https://doi.org/10.3852/mycologia.99.4.526|off topic, outdated or a duplicate|Invasion of the French Paleolithic painted cave of Lascaux by members of the Fus
+lascaux|https://doi.org/10.1016/j.funbio.2012.02.006|off topic, outdated or a duplicate|Two new species of the genus Ochroconis, O. lascauxensis and O. anomala isolated
+dogs|https://www.smithsonianmag.com/science-nature/how-wolves-really-became-dogs-180970014/|off topic, outdated or a duplicate|How Accurate Is the Theory of Dog Domestication in 'Alpha'?, Smithsonian Magazin
+cats|http://bioweb.uwlax.edu/zoolab/Table_of_Contents/Lab-9b/Cat_Skeleton_1/cat_skeleton_1.htm|off topic, outdated or a duplicate|Cat Skeleton, bioweb.uwlax.edu
+cats|https://doi.org/10.2752/175303712X13479798785779|off topic, outdated or a duplicate|Human perceptions of coat color as an indicator of Domestic Cat personality, Ant
+cats|https://openlibrary.org/isbn/9780030579141|off topic, outdated or a duplicate|Walker, Study of the Cat with Reference to Human Beings, Thomson Learning/Cengag
+rice|https://www.ncbi.nlm.nih.gov/books/NBK531762/|off topic, outdated or a duplicate|Guideline: Fortification of Rice with Vitamins and Minerals as a Public Health S
+rice|https://openlibrary.org/isbn/9781900826297|off topic, outdated or a duplicate|Paolini, From Rice to Risotto, Cartago, 1999 (book)
+corn|https://iimr.icar.gov.in/overview/|off topic, outdated or a duplicate|Overview – ICAR-Indian Institute of Maize Research, iimr.icar.gov.in
+corn|https://openlibrary.org/isbn/9781000176957|off topic, outdated or a duplicate|Solaimalai, Maize Crop: Improvement, Production, Protection and Post Harvest Tec
+wine|https://openlibrary.org/isbn/0520219295|off topic, outdated or a duplicate|Goldstein, The Georgian feast: the vibrant culture and savory food of the Republ
+copper|https://openlibrary.org/isbn/9781842174968|off topic, outdated or a duplicate|Is There a British Chalcolithic?: People, place, and polity in the later third m
+glass|https://www.jstor.org/stable/41366061|off topic, outdated or a duplicate|The Development and Use of Glass Fibres, JSTOR
+glass|http://nautarch.tamu.edu/class/anth605/File5.htm|off topic, outdated or a duplicate|Glass Conservation, nautarch.tamu.edu
+sarazm|https://openlibrary.org/isbn/9781784770549|off topic, outdated or a duplicate|Ibbotson, Tajikistan, Bradt Travel Guides, 2017 (book)
+valdivia|https://doi.org/10.1126/science.135.3501.371|off topic, outdated or a duplicate|Possible Transpacific Contact on the Coast of Ecuador, Science, 1962
+uruk|https://doi.org/10.1016/j.ophoto.2025.100093|off topic, outdated or a duplicate|Virtual replication of sediment cores for geoarchaeological research in Uruk-War
+writing|https://doi.org/10.1145/3491239|off topic, outdated or a duplicate|Digital Assyriology, Advances in Visual Cuneiform Analysis, Journal on Computing
+enheduanna|https://planetarynames.wr.usgs.gov/Feature/15323|off topic, outdated or a duplicate|Planetary Names: Crater, craters: Enheduanna on Mercury, US Geological Survey
+ziggurat-ur|https://www.reuters.com/world/middle-east/iraq-hopes-lure-christian-pilgrims-with-new-church-ancient-ur-2024-03-10/|off topic, outdated or a duplicate|Iraq hopes to lure Christian pilgrims with new church in ancient Ur, Reuters, 20
+dom-gr-2|https://www.britishmuseum.org/research/collection_online/search.aspx?searchText=Made%20on%20Crete,%20or%20by%20immigrant%20Cretan%20craftsmen%20on%20Aegina.|off topic, outdated or a duplicate|Collection search: You searched for Made on Crete, or by immigrant Cretan crafts
+carthage|https://openlibrary.org/isbn/9780837124421|off topic, outdated or a duplicate|Encyclopedie Mensuelle d'Outre-mer staff, Tunisia 54, Negro Universities Press, 
+dom-uae-1|https://whc.unesco.org/en/news/267/|off topic, outdated or a duplicate|Ancient irrigation system (Oman) and Palaces of Genoa (Italy) among ten new site
+buddha|https://doi.org/10.52541/isiri.v48i3.4144|off topic, outdated or a duplicate|Dialogue Between Islam and Buddhism through the Concepts Ummatan Wasaṭan (The Mi
+sun-tzu|https://doi.org/10.1016/j.trpro.2021.07.110|off topic, outdated or a duplicate|The Use of the Art of War Ideas in the Strategic Decision-making of the Company,
+confucius|https://doi.org/10.1007/s11459-011-0150-4|off topic, outdated or a duplicate|Confucianism and the Legalism: A model of the national strategy of governance in
+alexander|https://doi.org/10.3109/15563650.2013.870341|off topic, outdated or a duplicate|Was the death of Alexander the Great due to poisoning? Was it Veratrum album?, C
+alexander|https://doi.org/10.1097/00004836-199706000-00031|off topic, outdated or a duplicate|Did Alexander the Great die of acute pancreatitis?, J Clin Gastroenterol, 2007
+great-wall|https://openlibrary.org/isbn/9781841621586|off topic, outdated or a duplicate|Evans, Great Wall of China: Beijing & Northern China, Bradt Travel Guides, 2006 
+dom-cn-2|https://doi.org/10.1017/S0305741009000046|off topic, outdated or a duplicate|China's Flat Earth: History and 8 August 2008, The China Quarterly, 2009
+dom-cn-1|https://doi.org/10.3197/096734020X15900760737310|off topic, outdated or a duplicate|The Retreat of the Human: Processes of Rewilding after Warfare in Sichuan, China
+rosetta|https://www.jpl.nasa.gov/news/rosettas-comet-target-releases-plentiful-water/|off topic, outdated or a duplicate|Rosetta's Comet Target 'Releases' Plentiful Water, NASA
+rosetta|https://doi.org/10.1016/S0735-1097(97)00144-7|off topic, outdated or a duplicate|Evaluation of diastolic filling of left ventricle in health and disease: Doppler
+dom-egypt-2|https://www.jpl.nasa.gov/news/rosettas-comet-target-releases-plentiful-water/|off topic, outdated or a duplicate|Rosetta's Comet Target 'Releases' Plentiful Water, NASA
+dom-egypt-2|https://doi.org/10.1016/S0735-1097(97)00144-7|off topic, outdated or a duplicate|Evaluation of diastolic filling of left ventricle in health and disease: Doppler
+colosseum|https://doi.org/10.1080/11263500212331351199|off topic, outdated or a duplicate|Analysis of the Colosseum's floristic changes during the last four centuries, Pl
+trung|https://openlibrary.org/isbn/0794600700|off topic, outdated or a duplicate|Vietnam Country Map, Periplus Travel Maps, 2002 (book)
+seismoscope|https://doi.org/10.2307/605487|off topic, outdated or a duplicate|Gradually Entering the Realm of Delight: Food and Drink in Early Medieval China,
+seismoscope|https://doi.org/10.2307/3596278|off topic, outdated or a duplicate|Hunting Parks and Animal Enclosures in Ancient China, Journal of the Economic an
+jesus|https://www.jstor.org/stable/43721315|off topic, outdated or a duplicate|Jesus as Exorcist: An Analysis of Matthew 17:14-20; Mark 9:14-29; Luke 9:37-43a,
+san-marino|https://hansard.parliament.uk/commons/1961-07-07/debates/d28b1681-a826-4458-9366-c223421b81b0/SanMarino(WarDamageClaim)|off topic, outdated or a duplicate|San Marino (War Damage Claim), hansard.parliament.uk
+hagia-sophia|https://www.mei.edu/publications/why-did-moscow-call-ankaras-hagia-sophia-decision-turkeys-internal-affair|off topic, outdated or a duplicate|Why did Moscow call Ankara's Hagia Sophia decision "Turkey's internal affair"?, 
+dom-iraq-3|https://www.nodc.noaa.gov/archive/arc0216/0253808/2.2/data/0-data/Region-2-WMO-Normals-9120/Iraq/CSV/BASRA_40690.csv|off topic, outdated or a duplicate|World Meteorological Organization Climate Normals for 1991–2020: Basra, NOAA
+dom-iraq-3|https://noaa.gov|off topic, outdated or a duplicate|WMO Climatological Standard Normals (1991–2020): Basra International Airport Sta
+dom-iraq-3|https://doi.org/10.1016/j.ygeno.2020.04.004|off topic, outdated or a duplicate|Mitochondrial DNA (hypervariable region I) diversity in Basrah population - Iraq
+pulakeshin|https://openlibrary.org/isbn/9788120806412|off topic, outdated or a duplicate|B. Chaitanya Deva, Musical instruments in sculpture in Karnataka, Indian Institu
+malagasy|https://openlibrary.org/isbn/0719542391|off topic, outdated or a duplicate|Murphy, Muddling Through in Madagascar, John Murray, 1985 (book)
+gunpowder|http://novaonline.nvcc.edu/eli/evans/his112/Notes/Gunpowder.html|off topic, outdated or a duplicate|The Gunpowder Empires, novaonline.nvcc.edu
+andal|https://doi.org/10.1093/acprof:oso/9780198112792.001.0001|off topic, outdated or a duplicate|Saints' Lives and Women's Literary Culture, 1150–1300, Oxford University Press, 
+andal|https://openlibrary.org/isbn/9780198112792|off topic, outdated or a duplicate|Wogan-Browne, Saints' Lives and Women's Literary Culture, 1150–1300, Oxford Univ
+chichen-itza|https://doi.org/10.3390/buildings15162949|off topic, outdated or a duplicate|Insights into Gamma-Ray Spectrometry of Building Stones in the North Temple of t
+song-economy|https://www.guinnessworldrecords.com/world-records/first-paper-money/|off topic, outdated or a duplicate|First paper money, Guinness World Records
+bagan|https://openlibrary.org/isbn/9783886184156|off topic, outdated or a duplicate|Köllner, Myanmar (Burma), Hunter Publishing, 1998 (book)
+dom-it-2|https://openlibrary.org/isbn/9781355361602|off topic, outdated or a duplicate|Records of The Tercentenary Festival of Dublin University, Hodges, Figgis & Co.,
+angkor|https://doi.org/10.1007/s00284-011-0034-y|off topic, outdated or a duplicate|Microbial Biofilms on the Sandstone Monuments of the Angkor Wat Complex, Cambodi
+nan-madol|https://openlibrary.org/isbn/0671240307|off topic, outdated or a duplicate|Ballinger, Lost City of Stone: The Story of Nan Madol, the "Atlantis" of the Pac
+al-jazari|https://doi.org/10.11588/xxi.2022.4.91685|off topic, outdated or a duplicate|Automated Slaves, Ambivalent Images, and Noneffective Machines in al-Jazari's Co
+dom-tur-2|https://doi.org/10.1080/10286632.2023.2241872|off topic, outdated or a duplicate|Heritage diplomacy and soft power competition between Iran and Turkey: competing
+dom-it-3|https://openlibrary.org/isbn/9781440204241|off topic, outdated or a duplicate|Standard Catalog of World Gold Coins 1601–Present, Krause, 2009 (book)
+ragusa-quarantine|https://doi.org/10.51154/p.6.6.6|off topic, outdated or a duplicate|Frano Supilo and the Conquest of the Dubrovnik Municipality in 1899, Pleter, 202
+ragusa-quarantine|https://doi.org/10.11649/ch.3025|off topic, outdated or a duplicate|On the Border of Worlds and on the Periphery of the Canon: The Place of the Dubr
+dom-cn-3|https://doi.org/10.1007/bf00174975|off topic, outdated or a duplicate|Perspective of urban land use in Beijing, GeoJournal, 1990
+dom-kr-2|https://www.unesco.org/en/articles/jikji-prize-ceremony-be-held-next-week-cheongju-republic-korea|off topic, outdated or a duplicate|Jikji Prize ceremony to be held next week in Cheongju, Republic of Korea, UNESCO
+dom-kr-2|https://openlibrary.org/isbn/9781907099694|off topic, outdated or a duplicate|Michelin Green Guide South Korea, Michelin Guide, 2012 (book)
+hangul-korea|https://uhpress.hawaii.edu/title/jejueo-the-language-of-koreas-jeju-island/|off topic, outdated or a duplicate|Jejueo: The Language of Korea's Jeju Island, uhpress.hawaii.edu
+hangul-korea|https://doi.org/10.31041/JME.2020.5.1.23|off topic, outdated or a duplicate|Korean-language Textbooks (Hangul) Published in the USSR (1920-1930), Journal of
+skanderbeg|https://doi.org/10.1080/09596410.2014.961765|off topic, outdated or a duplicate|The Nation and the Nun: Mother Teresa, Albania's Muslim Majority and the Secular
+gutenberg-press|https://doi.org/10.1080/1462169X.2001.10511954|off topic, outdated or a duplicate|Early Hebrew Printing from Lublin to Safed: The Journeys of Eliezer ben Isaac As
+gutenberg-press|https://openlibrary.org/isbn/9780930350307|off topic, outdated or a duplicate|The Press & the American Revolution, Boston: Northeastern University Press (Orig
+machu-picchu|https://unesdoc.unesco.org/ark:/48223/pf0000114228.locale=en|off topic, outdated or a duplicate|Peru: Machu Picchu's cable car saga, UNESCO
+copernicus-heliocentric|https://doi.org/10.1103/PhysRevLett.101.011301|off topic, outdated or a duplicate|A General Test of the Copernican Principle, Physical Review Letters, 2008
+copernicus-heliocentric|https://openlibrary.org/isbn/9780195049367|off topic, outdated or a duplicate|Bencivenga, Kant's Copernican Revolution, 1987 (book)
+mercator|https://doi.org/10.1017/s1539299600018554|off topic, outdated or a duplicate|Projection Methods in Chinese, Korean and Japanese Star Maps, Highlights of Astr
+jamestown|https://home.nps.gov/jame/learn/historyculture/jamestown-during-the-civil-war.htm|off topic, outdated or a duplicate|Jamestown During the Civil War, US National Park Service
+kabuki|https://openlibrary.org/isbn/9780190619589|off topic, outdated or a duplicate|Murphy, Japan and the Shackles of the Past, Oxford University Press, 2014 (book)
+royal-society|https://openlibrary.org/isbn/9780521855204|off topic, outdated or a duplicate|Wagner, Rescuing Science from Politics: Regulation and the Distortion of Scienti
+great-fire|https://doi.org/10.1111/j.1468-0270.2005.00570.x|off topic, outdated or a duplicate|The economics of fire protection: from the Great Fire of London to Rural/Metro, 
+dom-ru-2|https://doi.org/10.2307/2568261|off topic, outdated or a duplicate|The Declaration of Independence: A View from Russia, The Journal of American His
+dom-pal-4|https://nn.najah.edu/news/Art/2021/07/17/377620/|off topic, outdated or a duplicate|The Artist Ziad Al-Zaher Passed Away in Nazareth, in Occupied Palestine, nn.naja
+ranjit-singh|https://doi.org/10.1007/978-1-349-11556-3_3|off topic, outdated or a duplicate|The Political Inheritance of Pakistan, Springer, Cambridge University Commonweal
+jenner-vaccine|https://planetarynames.wr.usgs.gov/Feature/2819|off topic, outdated or a duplicate|Planetary Names: Crater, craters: Jenner on Moon, US Geological Survey
+jenner-vaccine|https://doi.org/10.3366/anh.2011.0030|off topic, outdated or a duplicate|Cuckoo chicks evicting their nest mates: coincidental observations by Edward Jen
+freetown|https://doi.org/10.1016/j.apgeog.2012.06.007|off topic, outdated or a duplicate|Meeting the urban challenge? Urban agriculture and food security in post-conflic
+haiti|https://doi.org/10.1371/journal.pone.0184311|off topic, outdated or a duplicate|Haitian Revolution, PLOS ONE, 2000
+peter-great|https://www.jstor.org/stable/153084|off topic, outdated or a duplicate|The End of Soviet Power in St Petersburg: An Insider's View, JSTOR
+peter-great|https://openlibrary.org/isbn/9780312120801|off topic, outdated or a duplicate|Orttung, From Leningrad to Saint Petersburg, Palgrave Macmillan, 1995 (book)
+bolivar|https://www.unesco.org/en/prizes/simon-bolivar|off topic, outdated or a duplicate|International UNESCO/Simón Bolívar Prize, UNESCO
+mexico-independence|https://doi.org/10.1093/pastj/gtq005|off topic, outdated or a duplicate|Brave New Spain: An Irishman's Independence Plot in Seventeenth-Century Mexico, 
+braille|https://www.loc.gov/nls/braille-audio-reading-materials/latest-books-in-braille-and-audio/braille-book-review-bimonthly-magazine/braille-book-review-may-june-2021/|off topic, outdated or a duplicate|Braille Book Review May–June 2021, Library of Congress
+braille|https://doi.org/10.1038/380526a0|off topic, outdated or a duplicate|Activation of the primary visual cortex by Braille reading in blind subjects, Na
+faraday-electricity|https://royalsociety.org/grants-schemes-awards/awards/michael-faraday-prize/|off topic, outdated or a duplicate|Michael Faraday Prize and Lecture - Royal Society, royalsociety.org
+abolition-uk|https://openlibrary.org/isbn/0760778779|off topic, outdated or a duplicate|Blumrosen, Slave Nation: How Slavery United the Colonies and Sparked the America
+amara-sullia|https://www.deccanherald.com/spectrum/spectrum-top-stories/the-amara-sullia-uprising-20-years-before-1857-873485.html|off topic, outdated or a duplicate|The Amara Sullia uprising, 20 years before 1857, Deccan Herald, 2020
+nz-treaty-waitangi|https://doi.org/10.1163/ej.9789004192003.i-342.55|off topic, outdated or a duplicate|Church and State in Old and New Worlds, BRILL, 2011
+ada-lovelace|https://www.ecs.soton.ac.uk/Ada-scholarship|off topic, outdated or a duplicate|Ada Lovelace Excellence Scholarship Electronics and Computer Science University 
+anaesthesia|https://doi.org/10.1111/j.1399-6576.1961.tb00085.x|off topic, outdated or a duplicate|Neurolept-analgesia: an alternative to general anesthesia, Acta Anaesthesiologic
+baku-oil|https://doi.org/10.1016/j.euras.2015.03.004|off topic, outdated or a duplicate|Fiscal sustainability and the State Oil Fund in Azerbaijan, Journal of Eurasian 
+meiji-restoration|https://daily.jstor.org/history-japan-cremation/|off topic, outdated or a duplicate|The History of Cremation in Japan, JSTOR
+meiji-restoration|https://doi.org/10.2307/3113976|off topic, outdated or a duplicate|Silks By Sea: Trade, Technology, And Enterprise In China And Silks By Sea: Trade
+suez-canal|http://www.iwm.org.uk/collections/item/object/1060020618|off topic, outdated or a duplicate|Operationl Rheostat One – Royal Navy Minesweepers Arrive at Port Said to Help Cl
+suez-canal|http://www.iwm.org.uk/collections/item/object/1060020626|off topic, outdated or a duplicate|Operation Rheostat Two – The Suez Canal is Opened, Imperial War Museums
+suez-canal|https://openlibrary.org/isbn/9789774167317|off topic, outdated or a duplicate|Sheehan, Babylon of Egypt: The Archaeology of Old Cairo and the Origins of the C
+canada-confederation|https://doi.org/10.1177/1032373212463270|off topic, outdated or a duplicate|An institutional perspective on the development of Canada's first public account
+canada-confederation|https://doi.org/10.1177/0306396813497877|off topic, outdated or a duplicate|Neoliberal settler colonialism, Canada and the tar sands, Race & Class, 2013
+red-cross|https://www.icrc.org/en/where-we-work/ukraine|off topic, outdated or a duplicate|Ukraine – International Committee of the Red Cross, icrc.org
+pasteur|http://siris-artinventories.si.edu/ipac20/ipac.jsp?profile=all&source=~!siartinventories&uri=full=3100001~!310287~!0#focus|off topic, outdated or a duplicate|Louis Pasteur, (sculpture), Smithsonian Institution
+dom-fr-3|http://siris-artinventories.si.edu/ipac20/ipac.jsp?profile=all&source=~!siartinventories&uri=full=3100001~!310287~!0#focus|off topic, outdated or a duplicate|Louis Pasteur, (sculpture), Smithsonian Institution
+dom-mx-5|http://siris-artinventories.si.edu/ipac20/ipac.jsp?&profile=all&source=~!siartinventories&uri=full=3100001~!322781~!0#focus|off topic, outdated or a duplicate|Benito Juárez (sculpture), Smithsonian Institution
+impressionism|https://doi.org/10.1215/00166928-39-2-203|off topic, outdated or a duplicate|Modes of Literary Impressionism, Genre, 2006
+light-bulb|http://www.ccri.edu/physics/keefe/light.htm|off topic, outdated or a duplicate|The Nature of Light, ccri.edu
+light-bulb|https://tlo.mit.edu/technologies/high-efficiency-incandescent-lighting|off topic, outdated or a duplicate|High Efficiency Incandescent Lighting MIT Technology Licensing Office, tlo.mit.e
+congress-1885|https://old.eci.gov.in/files/file/4118-general-election-1984-vol-i-ii/?do=download&r=9755&confirm=1&t=1&csrfKey=6df04992cf2c2fe96a9487465b425663|off topic, outdated or a duplicate|Statistical Report on General Elections, 1984, to the Eighth Lok Sabha – Volume 
+congress-1885|https://doi.org/10.2307/2757008|off topic, outdated or a duplicate|The Collapse of the Indian National Congress, Pacific Affairs, 1978
+eiffel|http://adsabs.harvard.edu/abs/1964LAstr..78..465G|off topic, outdated or a duplicate|Quelle heure est-il ? Rappel des textes définissant l'heure légale en France, ad
+olympics|https://www.olympics.com/en/olympic-games/athens-1896/results/gymnastics-artistic/parallel-bars-men|off topic, outdated or a duplicate|Athens 1896: Gymnastics Artistic Parallel Bars Men Results, olympics.com
+australia-federation|https://doi.org/10.1111/aehr.12066|off topic, outdated or a duplicate|Excise Tax Harmonisation in Australia at Federation: Excise tax harmonisation, A
+australia-federation|https://openlibrary.org/isbn/9781741751925|off topic, outdated or a duplicate|Tink, Andrew, William Charles Wentworth : Australia's greatest native son, Allen
+khama|https://openlibrary.org/isbn/9781158515677|off topic, outdated or a duplicate|Botswana Royalty - Khama III, Munjuku Nguvauva II, Sekgoma II, Tshekedi Khama, K
+dom-sg-2|https://openlibrary.org/isbn/9789810591984|off topic, outdated or a duplicate|Bieder, The Jews of Singapore, Suntree Media, 2007 (book)
+dom-ru-4|https://doi.org/10.1080/00385417.1978.10640225|off topic, outdated or a duplicate|The Trans-Siberian landbridge, a new trade route between Japan and Europe: issue
+dom-ru-4|https://openlibrary.org/isbn/9781786574596|off topic, outdated or a duplicate|Richmond, Trans-Siberian Railway, Lonely Planet, 2018 (book)
+swadeshi|https://doi.org/10.1017/S0026749X08003788|off topic, outdated or a duplicate|Partition of Contingency? Public Discourse in Bengal, 1946–1947, Modern Asian St
+swadeshi|https://openlibrary.org/isbn/9780521515276|off topic, outdated or a duplicate|Chatterji, The Spoils of Partition: Bengal and India, 1947–1967, Cambridge Unive
+vanchinathan|https://rera.tn.gov.in/public-view2/layout/pfirm/62da5c10-d406-11ee-9af6-f9fe9b3a19d9|off topic, outdated or a duplicate|Tamil Nadu Real Estate Regulatory Authority, rera.tn.gov.in
+ford|https://doi.org/10.1016/j.ejor.2004.07.022|off topic, outdated or a duplicate|State-of-the-art exact and heuristic solution procedures for simple assembly lin
+ford|https://openlibrary.org/isbn/9780760333853|off topic, outdated or a duplicate|Domm, Michigan Yesterday & Today, Voyageur Press, 2009 (book)
+panama|https://openlibrary.org/isbn/9781914993833|off topic, outdated or a duplicate|Passage Planning Guide: Panama Canal, Witherby Publishing Group, 2024 (book)
+world-war-1|https://openlibrary.org/isbn/9781789204544|off topic, outdated or a duplicate|Writing the Great War: The Historiography of World War I from 1918 to the Presen
+dom-ca-4|https://pubchem.ncbi.nlm.nih.gov/compound/16129672|off topic, outdated or a duplicate|Insulin human, US National Library of Medicine
+gandhi-madurai|https://collections.vam.ac.uk/search/?q=Khadi|off topic, outdated or a duplicate|Collections Search: Khadi, collections.vam.ac.uk
+gandhi-madurai|https://kviconline.gov.in/khinstprofile/|off topic, outdated or a duplicate|Khadi Institutions Profiles, kviconline.gov.in
+dom-de-4|https://doi.org/10.1142/S0218301321500592|off topic, outdated or a duplicate|Matrix model: Emergence of a quantum number in the strong coupling regime, Inter
+salt-march|https://doi.org/10.2307/2642611|off topic, outdated or a duplicate|India's Jawaharlal Nehru, Asian Survey, 1967
+snow-white|https://doi.org/10.1353/mat.2002.0023|off topic, outdated or a duplicate|Utopia, Dystopia, and Cultural Controversy in "Ever After" and "The Grimm Brothe
+bengal-famine|https://winstonchurchill.hillsdale.edu/did-churchill-cause-the-bengal-famine/#_ftn20|off topic, outdated or a duplicate|Did Churchill Cause the Bengal Famine?, winstonchurchill.hillsdale.edu
+world-war-2|https://history.sandiego.edu/gen/WW2Timeline/espionage.htm|off topic, outdated or a duplicate|Code Breaking in World War I, history.sandiego.edu
+transistor-1947|https://doi.org/10.1109/PROC.1966.4661|off topic, outdated or a duplicate|Schottky barrier gate field effect transistor, Proceedings of the IEEE, 1966
+india-independence|https://doi.org/10.1080/09592296.2011.576536|off topic, outdated or a duplicate|"India's Rasputin"?: V. K. Krishna Menon and Anglo–American Misperceptions of In
+dom-in-5|https://doi.org/10.1086/715060|off topic, outdated or a duplicate|Decree Power in Parliamentary Systems: Theory and Evidence from India, The Journ
+dna-structure|http://ndbserver.rutgers.edu/service/ndb/atlas/summary?searchTarget=UD0017|off topic, outdated or a duplicate|Structure and packing of human telomeric DNA, ndbserver.rutgers.edu
+dna-structure|https://doi.org/10.1093/nar/gkj454|off topic, outdated or a duplicate|Base-stacking and base-pairing contributions into thermal stability of the DNA d
+polio|https://www.cdc.gov/vaccinesafety/updates/archive/polio_and_cancer_factsheet.htm|off topic, outdated or a duplicate|Simian Virus 40 (SV40), Polio Vaccine, and Cancer, cdc.gov
+achebe|https://news.uga.edu/things-fall-apart-to-premiere-sept-6-at-uga-082812/|off topic, outdated or a duplicate|‘Things Fall Apart’ to premiere Sept. 6 at UGA, news.uga.edu
+bandaranaike|https://www.nature.com/nature-index/institution-outputs/Sri%20Lanka/Sirimavo%20Bandaranaike%20Specialized%20Children%20Hospital%20%28SBSCH%29/693a6d6762a359208f0b136a|off topic, outdated or a duplicate|Sirimavo Bandaranaike Specialized Children Hospital (SBSCH), Nature
+singapore-independence|https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?end=2018&locations=SG-Z4-JP-KR&name_desc=true&start=1960|off topic, outdated or a duplicate|GDP per capita (current US$) - Singapore, East Asia & Pacific, Japan, Korea, dat
+singapore-independence|http://www.hsse.nie.edu.sg/staff/kahack/cc%202.3%20(Little%20India).htm|off topic, outdated or a duplicate|Records of Ancient Links between India and Singapore, hsse.nie.edu.sg
+singapore-independence|https://doi.org/10.3201/eid0906.030264|off topic, outdated or a duplicate|Severe Acute Respiratory Syndrome (SARS) in Singapore: Clinical Features of Inde
+dom-fr-5|https://2017-2021.state.gov/u-s-department-of-state-concludes-10-million-settlement-of-alleged-export-violations-by-airbus-se//|off topic, outdated or a duplicate|U.S. Department of State Concludes $10 Million Settlement of Alleged Export Viol
+uae-union-1971|https://doi.org/10.1371/journal.pone.0326259|off topic, outdated or a duplicate|Exploring the Early Neolithic in the Arabian Gulf: A newly discovered 8,400-year
+uae-union-1971|https://doi.org/10.1017/S0003598X00099221|off topic, outdated or a duplicate|A dugong bone mound: the Neolithic ritual site on Akab in Umm al-Quwain, United 
+hip-hop|https://doi.org/10.1017/S0261143012000542|off topic, outdated or a duplicate|The poetics of resistance and the politics of crossing borders: Korean hip-hop a
+hip-hop|https://doi.org/10.1525/jpms.2023.35.1.4|off topic, outdated or a duplicate|Hip Hop Mun Ikjeom: The Life and Music of Hyun Jin Young, Journal of Popular Mus
+zimbabwe-1980|https://doi.org/10.1007/BF03376887|off topic, outdated or a duplicate|Great Zimbabwe in Historical Archaeology: Reconceptualizing Decline, Abandonment
+zimbabwe-1980|https://openlibrary.org/isbn/9780812815993|off topic, outdated or a duplicate|Garlake, Great Zimbabwe: New Aspects of Archaeology, Thames & Hudson, 1973 (book
+soweto|https://openlibrary.org/isbn/9781877058356|off topic, outdated or a duplicate|Colin Martin Tatz, Worlds apart: the re-migration of South African Jews, Rosenbe
+personal-computer|https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/|off topic, outdated or a duplicate|1959: Practical Monolithic Integrated Circuit Concept Patented - The Silico
+personal-computer|https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/|off topic, outdated or a duplicate|1960: Metal Oxide Semiconductor (MOS) Transistor Demonstrated - The Silicon
+iran-1979|http://globalis.gvu.unu.edu/indicator_detail.cfm?country=IR&indicatorid=15|off topic, outdated or a duplicate|Iran: Human Development Index, globalis.gvu.unu.edu
+aldabra|https://openlibrary.org/isbn/9781740593014|off topic, outdated or a duplicate|Dodd, Mauritius, Réunion and Seychelles, Lonely Planet, 2004 (book)
+dom-cn-5|https://english.sztu.edu.cn/|off topic, outdated or a duplicate|Shenzhen Technology University, english.sztu.edu.cn
+bengaluru|https://bcp.karnataka.gov.in/43/organisation-chart/en|off topic, outdated or a duplicate|Organization chart, Bangalore city police, bcp.karnataka.gov.in
+bengaluru|https://wgbis.ces.iisc.ac.in/energy/water/paper/Green_Space_in_Bengaluru/results.html|off topic, outdated or a duplicate|Green space in Bengaluru, wgbis.ces.iisc.ac.in
+schengen|https://www.nytimes.com/2020/03/17/world/europe/EU-closes-borders-virus.html|off topic, outdated or a duplicate|Europe Barricades Borders to Slow Coronavirus, The New York Times, 2020
+world-wide-web|https://doi.org/10.1080/135272699345644|off topic, outdated or a duplicate|A grounded theory of World Wide Web search behaviour, Journal of Marketing Commu
+ussr-end|https://www.brookings.edu/research/russia-and-china-axis-of-revisionists/|off topic, outdated or a duplicate|Russia and China: Axis of revisionists?, brookings.edu
+ussr-end|https://www.brookings.edu/research/the-limits-of-authoritarian-compatibility-xis-china-and-putins-russia/|off topic, outdated or a duplicate|The limits of authoritarian compatibility: Xi's China and Putin's Russia, brooki
+kerala-literacy|https://www.mei.edu/publications/remittances-kerala-impact-economy|off topic, outdated or a duplicate|Remittances to Kerala: Impact on the Economy, mei.edu
+kerala-literacy|http://sjd.kerala.gov.in/scheme-info.php?scheme_id=MTgxc1Y4dXFSI3Z5|off topic, outdated or a duplicate|Social Justice, Kerala, sjd.kerala.gov.in
+kerala-literacy|https://doi.org/10.1159/000076902|off topic, outdated or a duplicate|Palliative Care in Kerala, India: A Model for Resource-Poor Settings, Oncology R
+india-1991|https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IN-CN|off topic, outdated or a duplicate|Life expectancy at birth, total (Years) – India, China - Data, data.worldba
+dateline|https://openlibrary.org/isbn/9780521457385|off topic, outdated or a duplicate|Neal, The Rise of Financial Capitalism: International Capital Markets in the Age
+google|https://brandguide.asu.edu/tools/software/google-search-console|off topic, outdated or a duplicate|Google Search Console Enterprise Brand, Communications and Marketing Guide, bran
+google|https://doi.org/10.1016/j.healthplace.2010.08.007|off topic, outdated or a duplicate|Using Google Earth to conduct a neighborhood audit: reliability of a virtual aud
+nine-eleven|https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5335a3.htm|off topic, outdated or a duplicate|Preliminary Results from the World Trade Center Evacuation Study – New York City
+nine-eleven|https://doi.org/10.1001/jama.289.17.2246|off topic, outdated or a duplicate|Effect of a National Disaster on Blood Supply and Safety: The September 11 Exper
+youtube|https://scholarship.law.pitt.edu/cgi/viewcontent.cgi?article=1465&context=fac_articles|off topic, outdated or a duplicate|A Winning Solution for Youtube and Utube?, scholarship.law.pitt.edu
+youtube|https://obamawhitehouse.archives.gov/blog/2014/03/06/youtube-stars-talk-health-care-and-make-history-white-house|off topic, outdated or a duplicate|YouTube Stars Talk Health Care (and Make History) at the White House, US Nationa
+youtube|https://doi.org/10.1177/1940161220964767|off topic, outdated or a duplicate|Right-Wing YouTube: A Supply and Demand Perspective, The International Journal o
+maldives-underwater|https://edm.parliament.uk/early-day-motion/29161/provision-of-fair-trial-guarantees-in-the-maldives|off topic, outdated or a duplicate|PROVISION OF FAIR TRIAL GUARANTEES IN THE MALDIVES, edm.parliament.uk
+malala|http://www.american.edu/ucm/news/20170906-Malala-Wonk.cfm|off topic, outdated or a duplicate|Wonk of the Year: Malala Yousafzai is the 2017 Honoree, american.edu
+arab-spring|http://www.worldbank.org/en/country/tunisia/overview|off topic, outdated or a duplicate|Tunisia Overview, worldbank.org
+black-hole|https://www.cfa.harvard.edu/news/cfa-selects-contractor-next-generation-event-horizon-telescope-antennas|off topic, outdated or a duplicate|CfA Selects Contractor for Next Generation Event Horizon Telescope Antennas Cent
+covid|https://doi.org/10.3390/healthcare12111106|off topic, outdated or a duplicate|Functional Tic-like Behaviors: From the COVID-19 Pandemic to the Post-Pandemic E
+covid|https://doi.org/10.1002/mds.28778|off topic, outdated or a duplicate|Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 P
+tuvalu-speech|https://www.imf.org/en/Publications/WEO/weo-database/2023/October/weo-report?c=869,&s=NGDPD,PPPGDP,NGDPDPC,PPPPC,&sy=2022&ey=2024&ssm=0&scsm=1&scc=0&ssd=1&ssc=0&sic=0&sort=country&ds=.&br=1|off topic, outdated or a duplicate|World Economic Outlook database (Tuvalu), imf.org
+tuvalu-speech|https://www.imf.org/en/Publications/CR/Issues/2023/07/19/Tuvalu-2023-Article-IV-Consultation-Press-Release-Staff-Report-and-Statement-by-the-536777|off topic, outdated or a duplicate|Tuvalu: 2023 Article IV Consultation-Press Release; Staff Report; and Statement 
+tuvalu-speech|https://openlibrary.org/isbn/9789820015852|off topic, outdated or a duplicate|Menaouer, Tuvalu Household Income & Expenditure Survey (HIES) 2022–23, Pacific C
+dom-my-3|https://doi.org/10.1016/j.tmp.2012.03.006|off topic, outdated or a duplicate|Tourism Crises and Island Destinations: Experiences in Penang, Malaysia, Tourism
+montecarlo|https://openlibrary.org/isbn/9780688088378|off topic, outdated or a duplicate|Edwards, The Grimaldis of Monaco: The Centuries of Scandal - The Years of Grace,
+cowries|https://doi.org/10.1017/9781009263344|off topic, outdated or a duplicate|Shell Money, Cambridge University Press, 2024
+cook|https://doi.org/10.2307/j.ctt201mpnk|off topic, outdated or a duplicate|James Cook, MQUP, 2018
+armenian-alphabet|https://doi.org/10.2307/592244|off topic, outdated or a duplicate|On the Armeno-Turkish Alphabet, Journal of the American Oriental Society, 1866
+hatshepsut|https://doi.org/10.1007/s10816-016-9288-9|title or subject not for children|(De)queering Hatshepsut: Binary Bind in Archaeology of Egypt and Kingship Beyond
+mesa-verde|https://doi.org/10.2307/2694812|title or subject not for children|Cannibalism, Warfare, and Drought in the Mesa Verde Region during the Twelfth Ce
+dom-tur-2|https://www.jstor.org/stable/26851798|title or subject not for children|RUMI: The Homoerotic Sufi Saint, JSTOR
+dom-cn-3|https://doi.org/10.1177/21582440211040772|title or subject not for children|Bodily Changes: Castration as Cultural and Social Practice in the Space of the F
+nz-treaty-waitangi|https://www.jstor.org/stable/40341791|title or subject not for children|Of Condoms, Biculturalism, and Political Correctness. The Maori Renaissance and 
+siam|http://quod.lib.umich.edu/t/tap/7977573.0002.202/--concubines-with-cameras-royal-siamese-consorts-picturing?rgn=main;view=fulltext|title or subject not for children|Concubines with Cameras: Royal Siamese Consorts Picturing Femininity and Ethnic 
+hiroshima|https://www.ncbi.nlm.nih.gov/books/NBK234258/|title or subject not for children|The Effect of Exposure to the Atomic Bombs on Pregnancy Termination in Hiroshima
+hiroshima|https://doi.org/10.1148/106.3.617|title or subject not for children|Mental Retardation Following In Utero Exposure to the Atomic Bombs of Hiroshima 
+holocaust|https://www.smithsonianmag.com/smart-news/a-historian-has-finally-uncovered-the-identity-of-the-nazi-gunman-in-a-haunting-holocaust-photograph-180987783/|title or subject not for children|A Historian Has Finally Uncovered the Identity of the Nazi Gunman in a Haunting 
+holocaust|https://doi.org/10.1126/sciadv.aau7292|title or subject not for children|Quantifying the Holocaust: Hyperintense kill rates during the Nazi genocide, Sci
+dom-fr-4|https://openlibrary.org/isbn/9780786882953|title or subject not for children|((The Editors of Variety)), Cannes: Fifty Years of Sun, Sex & Celluloid: Behind 
+maumau|https://doi.org/10.1017/S0738248017000670|title or subject not for children|The Prosecution of Rape in Wartime: Evidence from the Mau Mau Rebellion, Kenya 1
+bangladesh|https://doi.org/10.1080/713687893|title or subject not for children|Rape as Genocide: Bangladesh, the Former Yugoslavia, and Rwanda, New Political S
+cambodia-1975|https://doi.org/10.3138/gsi.13.2.03|title or subject not for children|Ideologies of Khmer Rouge Family Policy: Contextualizing Sexual and Gender-Based
+chatgpt|https://doi.org/10.1007/s10676-024-09775-5|title or subject not for children|ChatGPT is bullshit, Ethics and Information Technology, 2024
+indus|https://www.academia.edu/28245304|self-uploaded copy, not a publisher|The Indus-Mesopotamia relationship reconsidered, academia.edu
+minoans|https://www.academia.edu/1259037|self-uploaded copy, not a publisher|Apiculture in the Prehistoric Aegean: Minoan and Mycenaean Symbols Revisited, ac
+tutankhamun|https://www.academia.edu/115952024|self-uploaded copy, not a publisher|Instead of Meritaten, it is Smenkhkare's youngest sister Baketaten, who seems to
+bronze-collapse|https://www.academia.edu/43876764|self-uploaded copy, not a publisher|Subsistence in Post-Collapse Societies: Patterns of Agroproduction from the Late
+bronze-collapse|https://www.academia.edu/41613136|self-uploaded copy, not a publisher|Crisis, Destruction, and the End of the Late Bronze Age in Jordan: A Preliminary
+cyrus-cylinder|https://www.academia.edu/3753890|self-uploaded copy, not a publisher|Cyrus the Great, Exiles, and Foreign Gods: A Comparison of Assyrian and Persian 
+buddha|https://www.academia.edu/50839613|self-uploaded copy, not a publisher|GREEK HELIOS OR INDIAN SŪRYA? THE SPREAD OF THE SUN GOD IMAGERY FROM INDIA TO GA
+dom-pal-1|https://www.academia.edu/21534391|self-uploaded copy, not a publisher|The Chronology of Tell el-Ajjul, Gaza: stratigraphy, Thera, pumice and radiocarb
+maya-classic|https://www.academia.edu/8312172|self-uploaded copy, not a publisher|Lords of Tikal: Narratives and Identities, academia.edu
+pulakeshin|https://www.academia.edu/34011338|self-uploaded copy, not a publisher|The Bijapur-Mumbai copperplate grant of Călukya ruler Pulakeśin II, dated April 
+islam|https://www.academia.edu/35523840|self-uploaded copy, not a publisher|Approaches to the Research of Early Islam: The Hijrah in Western Historiography,
+srivijaya|https://www.academia.edu/34273392|self-uploaded copy, not a publisher|Muaro Jambi, The Capital of Srivijaya, According to the writings of I-Tsing, Cha
+dom-pal-3|https://www.academia.edu/33221398|self-uploaded copy, not a publisher|Ottoman Jerusalem. The Living City: 1517-1917, academia.edu
+vikings|https://www.academia.edu/808691|self-uploaded copy, not a publisher|Selective female infanticide as partial explanation for dearth of women in Vikin
+house-of-wisdom|https://www.academia.edu/45652201|self-uploaded copy, not a publisher|The house of wisdom (Bait Al-Hikmah): A sign of glorious period of Abbasids cali
+oxford|https://www.academia.edu/127774166|self-uploaded copy, not a publisher|Handbook of Medieval Culture, academia.edu
+genghis|https://www.academia.edu/8855875|self-uploaded copy, not a publisher|Encyclopedia of Mongolia and the Mongol Empire, academia.edu
+mongol-pax|https://www.academia.edu/8855875|self-uploaded copy, not a publisher|Encyclopedia of Mongolia and the Mongol Empire, academia.edu
+ottoman-founding|https://www.academia.edu/Documents/in/Sufism_in_the_Ottoman_Empire|self-uploaded copy, not a publisher|Sufism in the Ottoman Empire Research Papers, academia.edu
+ottoman-founding|https://tamu.academia.edu/SencerCorlu/Papers/471488/The_Ottoman_Palace_School_Enderun_and_the_Man_with_Multiple_Talents_Matrakci_Nasuh|self-uploaded copy, not a publisher|The Ottoman Palace School Enderun and the Man with Multiple Talents, Matrakçı Na
+inca|https://www.academia.edu/885136|self-uploaded copy, not a publisher|The Inca as a Nonmarket Economy - Supply on Command versus Supply and Demand, ac
+coffee|https://www.academia.edu/34847719|self-uploaded copy, not a publisher|Plant-parasitic nematodes associated with coffee in Vietnam, academia.edu
+michelangelo|https://www.academia.edu/128816224|self-uploaded copy, not a publisher|Michelangelo: The Genesis of the Sistine, academia.edu
+skaryna|https://www.academia.edu/35738930|self-uploaded copy, not a publisher|Again About Skaryna in Padua: New Possibilities of Reading the Old Documents. In
+qing|https://www.academia.edu/25907401|self-uploaded copy, not a publisher|Conquest dynasties of China or foreign empires? The problem of relations between
+dom-nl-3|https://www.academia.edu/144238312|self-uploaded copy, not a publisher|From a Fabric Shop to the Royal Society of London. Antonie van Leeuwenhoek, acad
+haiti|https://independent.academia.edu/HOELWA|self-uploaded copy, not a publisher|Hoel, La Révolution française, Saint-Domingue et l'esclavage, independent.academ
+freetown|https://www.academia.edu/40720522|self-uploaded copy, not a publisher|A Precis of Sources relating to genealogical research on the Sierra Leone Krio p
+marudhu|https://www.academia.edu/40072636|self-uploaded copy, not a publisher|Linking the ancient with the modern: Rāma-Lakṣmaṇa and the Marutu Brothers analo
+majimaji|https://www.academia.edu/38504404|self-uploaded copy, not a publisher|The Causes of the 1905 Maji Maji Rebellion in German East Africa (Tanzani): The 
+dom-iraq-5|https://www.academia.edu/4275183|self-uploaded copy, not a publisher|Political Awakenings in an Artificial State: Iraq, 1914-20, academia.edu
+manas|https://www.academia.edu/41232534|self-uploaded copy, not a publisher|A Kyrgyz Singer Of Tales: Formulas in Three Performances of the Birth of Manas b
+india-independence|https://www.academia.edu/7426304|self-uploaded copy, not a publisher|Zachariah, 'Gandhi, Non-Violence and Indian Independence', academia.edu
+israel-1948|https://www.academia.edu/2267922|self-uploaded copy, not a publisher|Strange bedfellows: The Bosnians and Yugoslav volunteers in the 1948 war in Isra
+maumau|https://www.academia.edu/14155653|self-uploaded copy, not a publisher|The prosecution of rape in wartime: Evidence from Kenya's Mau Mau rebellion, 195
+dom-egypt-4|https://www.academia.edu/26469490|self-uploaded copy, not a publisher|From Kafr al-Dawwar to Kharga's 'Desert Hell Camp': the repression of Communist 
+biafra|https://www.academia.edu/26022821|self-uploaded copy, not a publisher|THE NIGERIAN CIVIL WAR, academia.edu
+uae-union-1971|https://www.academia.edu/26765895|self-uploaded copy, not a publisher|The Search for Offshore Oil Abu Dhabi, academia.edu
+nk-famine|https://www.academia.edu/25554321|self-uploaded copy, not a publisher|Nutrition and Health in North Korea: What's New, What's Changed and Why It Matte
+first-life|https://nasa.gov/exploration/analogs/mapper.html|dead: 404|NASA Help NASA Find Life on Mars With MAPPER, NASA
+cambrian|http://www.ia.ucsb.edu/pa/display.aspx?pkey=2364|dead: no such host|New Timeline for Appearances of Skeletal Animals in Fossil Record Developed by U
+great-dying|http://nai.arc.nasa.gov/news_stories/news_detail.cfm?ID=286|dead: no such host|Did an Impact Trigger the Permian-Triassic Extinction?, NASA
+dinosaurs-end|https://doi.org/10.1130/0091-7613(1991)019|dead: 100|Chicxulub Crater; a possible Cretaceous/Tertiary boundary impact crater on the Y
+laetoli|http://peabody.yale.edu/exhibits/fossil-fragments/history/fossil-footprints|dead: 404|A Yale Tale: Fossil Footprints, peabody.yale.edu
+lucy|https://iho.asu.edu/about/lucys-story|dead: 404|Lucy's Story, iho.asu.edu
+lucy|http://www.jsg.utexas.edu/news/rels/020609.html|only without https|Researchers Complete First CT Scan of Ancient Human Ancestor Lucy, jsg.utexas.ed
+fire|https://openlibrary.org/isbn/9780826346483|no library record|Burton, Fire: The Spark That Ignited Human Evolution, UNM Press, 2011 (book)
+homo-sapiens|http://www.nhm.ac.uk/about-us/news/2012/may/how-to-id-a-modern-human109960.html|dead: 404|How to ID a modern human?, nhm.ac.uk
+toba|https://ui.adsabs.harvard.edu/abs/2019AGUFM.V51H0141S|dead: goes to the front page|The Young Toba Tuff (73.9 ka) Magma Body – True Size and the most Extensive and 
+australia-settled|https://doi.org/10.3316/informit.T2026091500000290573912690|dead: 100|More than 2 million Indigenous people lived in Australia in 1788: new research, 
+last-glacial-max|http://www.sheffield.ac.uk/geography/staff/clark_chris/britice.html|only without https|Map and GIS database of glacial landforms and features related to the last Briti
+americas-settled|https://www.unl.edu/rhames/monte_verde/monte_verde1.htm|dead: 404|Chilean Field Yields New Clues to Peopling of Americas (Monte_verde1), Raymond H
+americas-settled|https://openlibrary.org/isbn/9780786725434|no library record|Dillehay, The settlement of the Americas: a new prehistory, Basic Books, 2000 (b
+dogs|https://news.arizona.edu/story/ancient-domesticated-dog-skull-found-in-siberian-cave|dead: 404|Ancient Domesticated Dog Skull Found in Siberian Cave, news.arizona.edu
+cats|http://en.banglapedia.org/index.php?title=Cat|dead: 404|Banglapedia
+wine|https://www.worldbank.org/en/news/feature/2015/07/20/whats-in-a-qvevri-georgias-intangible-cultural-heritage|dead: 404|What's in a Kvevri? Georgia's Intangible Cultural Heritage, worldbank.org
+writing|https://www.bl.uk/history-of-writing/articles/where-did-writing-begin|dead: 404|The origins of writing, British Library
+caral|https://openlibrary.org/isbn/9972973840|no library record|Shady Solís, Caral Supe, Perú: the Caral–Supe civilization: 5,000 years of cultu
+great-pyramid|http://en.nagoya-u.ac.jp/research/activities/news/2017/11/Physicists-at-Nagoya-University-discover-a-huge-void-in-Giza's-Great-Pyramid.html|only without https|Physicists at Nagoya University discover a huge void in Giza's Great Pyramid by 
+ziggurat-ur|https://news.nationalgeographic.com/news/2003/03/0319_030319_iraqiantiquities.html|dead: goes to the front page|Iraq War Threatens Ancient Treasures, 2003
+alphabet|http://archives.news.yale.edu/v28.n16/story4.html|only without https|Finding sheds new light on the alphabet's origins, archives.news.yale.edu
+akhenaten|http://www.digitalegypt.ucl.ac.uk/ideology/king/familyakhenaton.html|only without https|The royal family at Amarna, digitalegypt.ucl.ac.uk
+tutankhamun|http://www.digitalegypt.ucl.ac.uk/chronology/tutankhamun.html|only without https|Digital Egypt for Universities: Tutankhamun, digitalegypt.ucl.ac.uk
+olmec|https://openlibrary.org/isbn/9780500779187|no library record|Coe, Mexico: From the Olmecs to the Aztecs, Thames & Hudson, 2019 (book)
+bronze-collapse|https://openlibrary.org/isbn/9783947251117|no library record|Millek, Exchange, Destruction, and a Transitioning Society: Interregional Exchan
+dom-gr-2|http://www.tulane.edu/~august/H310/handouts/Coinage.htm|only without https|History 310: Greek Coinage and Measures, tulane.edu
+roman-republic|http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/home.html|only without https|Roman History, penelope.uchicago.edu
+buddha|http://en.banglapedia.org/index.php?title=Buddha,_Gautam|dead: 404|Banglapedia
+buddha|https://openlibrary.org/isbn/9789811580673|no library record|Sarao, The History of Mahabodhi Temple at Bodh Gaya, Springer Nature, 2020 (book
+sun-tzu|https://openlibrary.org/isbn/9781108471039|no library record|Boorman, Thinking Through Sun Tzu's Art of War: Analyzing Sun Tzu's Art of War, 
+dom-pal-1|https://openlibrary.org/isbn/9780191608674|no library record|Sivan, Palestine in Late Antiquity, Oxford University Press, 2008 (book)
+great-library|http://unllib.unl.edu/LPP/phillips.htm|only without https|The Great Library of Alexandria?, unllib.unl.edu
+aristarchus|https://openlibrary.org/isbn/9781000869866|no library record|Carman, Aristarchus of Samos: On the Sizes and Distances of the Sun and Moon: Gr
+ashoka-edicts|http://www.csuchico.edu/~cheinz/syllabi/asst001/spring98/Ashoka.htm|only without https|The Life Of Ashoka Mauryan - His legacyb, csuchico.edu
+dom-cn-1|https://openlibrary.org/isbn/7562323909|no library record|Zhang, World Heritage in China, The Press of South China University of Technolog
+archimedes|http://www.math.nyu.edu/~crorres/Archimedes/Tomb/Cicero.html|only without https|Tomb of Archimedes: Sources, math.nyu.edu
+archimedes|https://openlibrary.org/isbn/9783319580593|no library record|Jaeger, Archimedes in the 21st Century: Proceedings of a World Conference at the
+silk-road|http://worldhistoryconnected.press.illinois.edu/6.1/anderson.html|only without https|China's Southwestern Silk Road in World History, worldhistoryconnected.press.ill
+antikythera|http://dlib.nyu.edu/awdl/isaw/isaw-papers/4/|only without https|The Cosmos in the Antikythera Mechanism, dlib.nyu.edu
+jesus|http://en.banglapedia.org/index.php?title=Jesus|dead: 404|Banglapedia
+dom-it-1|http://quakeinfo.ucsd.edu/~gabi/erth15-06/lecture08/pliny.html|dead: no such host|The A.D. 79 Eruption at Mt. Vesuvius, quakeinfo.ucsd.edu
+amaravati|http://asi.nic.in/asi_museums_amravati.asp|only without https|Archaeological Museum, Amaravati - Archaeological Survey of India, asi.nic.in
+antonine-plague|http://www.loyno.edu/~history/journal/1996-7/Smith.html|dead: no such host|Plague in the Ancient World, loyno.edu
+leptis|http://penelope.uchicago.edu/~grout/encyclopaedia_romana/miscellanea/numismatics/severus.html|only without https|Septimius Severus: Legionary Denarius, penelope.uchicago.edu
+maya-classic|https://en.unesco.org/biosphere/lac/maya|dead: 404|UNESCO Maya Biosphere Reserve, Guatemala, UNESCO
+nalanda|http://en.banglapedia.org/index.php?title=Nalanda_Mahavihara|dead: 404|Banglapedia
+nalanda|https://openlibrary.org/isbn/9780670099627|no library record|Kumar, Nalanda: How It Changed the World, Penguin Random House, 2025 (book)
+tirukkural|https://openlibrary.org/isbn/9788123430614|no library record|K. V. Balasubramanian, திருக்குறள் பேரொளி [Tirukkural Beacon, New Century Book H
+sigiriya|https://openlibrary.org/isbn/9789556311464|no library record|Bandaranayake, Sigiriya: City, Palace, Gardens, Monasteries, Painting, Central C
+aryabhata-zero|http://www-history.mcs.st-andrews.ac.uk/Biographies/Aryabhata_I.html|dead: no such host|Aryabhata the Elder, www-history.mcs.st-andrews.ac.uk
+tibet-songtsen|https://openlibrary.org/isbn/9780199773114|no library record|Bang, The Oxford World History of Empire: Volume One: The Imperial Experience, O
+dom-pal-3|https://openlibrary.org/isbn/9780944940082|no library record|Allen, Pisa and the Dome of the Rock, Solipsist Press, 2008 (book)
+mahabalipuram|http://asi.nic.in/asi_monu_whs_mahabalipuram.asp|only without https|World Heritage Sites – Mahabalipuram, Group of Monuments Mahabalipuram (1984), T
+al-khwarizmi-algebra|https://doi.org/10.15388/ioi.2017|dead: 100|From Al-Khwarizmi to Algorithm, Olympiads in Informatics, 2017
+house-of-wisdom|https://openlibrary.org/isbn/9781101476239|no library record|Jim Al-Khalili, The House of Wisdom: How Arabic Science Saved Ancient Knowledge 
+andal|https://openlibrary.org/isbn/9788184681123|no library record|Rao, Temples of Tamil Nadu, Vasan Publications, 2012 (book)
+fatima-university|https://openlibrary.org/isbn/9783902782311|no library record|Touri, Andalusian Morocco: A Discovery in Living Art, Ministry of Cultural Affai
+dom-mx-1|http://www.exploratorium.edu/ancientobs/chichen/HTML/caracol.html|dead: 404|Ancient Observatories: Chichen Itza - El Caracol, exploratorium.edu
+dom-in-2|http://asi.nic.in/asi_monu_whs_cholabt.asp|only without https|The Archaeological Survey of India (ASI), asi.nic.in
+dom-in-2|https://openlibrary.org/isbn/9781443867344|no library record|Vinayak Bharne, Rediscovering the Hindu Temple: The Sacred Architecture and Urba
+shahnameh|https://doi.org/10.61882/Athar.3744.2092|dead: 100|An Analysis of Ferdowsi's Shahnameh as a Historical–Literary Source for the Prot
+belur|https://openlibrary.org/isbn/9781443867344|no library record|Vinayak Bharne, Rediscovering the Hindu Temple: The Sacred Architecture and Urba
+angkor|http://huntingtonarchive.osu.edu/seasia/angkor.html|dead: no such host|Angkor Wat, 1113–1150, huntingtonarchive.osu.edu
+nan-madol|http://www.uoregon.edu/~wsayres/pohnpei/NanMadol.html|only without https|Nan Madol, Madolenihmw, Pohnpei, uoregon.edu
+polynesia|http://pvs.kcc.hawaii.edu/ike/hookele/modern_wayfinding.html|only without https|Wayfinding: Modern Methods and Techniques of Non-Instrument Navigation, Based on
+polynesia|https://openlibrary.org/isbn/9781869539610|no library record|Crowe, Pathway of the birds: the voyaging achievements of Māori and their Polyne
+delhi-sultanate|http://www.delhitourism.gov.in/delhitourism/aboutus/tughlakabad.jsp|dead: 404|Eight Cities of Delhi: Tughlakabad, delhitourism.gov.in
+magna-carta|http://www.bl.uk/events/magna-carta--law-liberty-legacy|dead: goes to the front page|Magna Carta: Law, Liberty, Legacy, British Library
+mali-constitution|https://openlibrary.org/isbn/9781438119069|no library record|Snodgrass, Ellen Snodgrass, Encyclopedia of the Literature of Empire, p. 78., In
+mongol-pax|http://worldhistoryconnected.press.illinois.edu/5.2/may.html|only without https|The Mongol Empire in World History, worldhistoryconnected.press.illinois.edu
+andorra|http://www.unesco.org/webworld/nominations/en/andorra/andorra.htm|dead: 404|Andorra – First and second Paréages (feudal charters), UNESCO
+mansa-musa|https://openlibrary.org/isbn/9782271143716|no library record|Fauvelle, Les masques et la mosquée - L'empire du Mâli XIIIe XIVe siècle, CNRS É
+ibn-battuta|http://en.banglapedia.org/index.php?title=Ibn_Battuta|dead: 404|Banglapedia
+ibn-battuta|http://www.indiana.edu/~dmdhist/ibnbattuta.htm|only without https|Ibn Battuta: Travels in Asia and Africa 1325–1354, indiana.edu
+hansa|http://depts.washington.edu/baltic/papers/hansa.html|only without https|The Hanseatic League in the Eastern Baltic, depts.washington.edu
+dom-uae-2|https://openlibrary.org/isbn/9785512794289|no library record|Russell, Ahmad Ibn Majid, Tbilisi State University, 2012 (book)
+da-gama|http://www.northpark.edu/history/WebChron/WestEurope/DaGama.CP.html|dead: 404|Vasco da Gama Arrives in India 1498, northpark.edu
+brunei|https://openlibrary.org/isbn/9789832643746|no library record|Bala, Thalassocracy: a history of the medieval Sultanate of Brunei Darussalam, S
+mughal|http://en.banglapedia.org/index.php?title=Akbar|dead: 404|Banglapedia
+abbakka|http://pib.nic.in/release/rel_print_page.asp?relid=6707|dead: no such host|Queen Abbakka's triumph over western colonisers, pib.nic.in
+gregorian|http://articles.adsabs.harvard.edu//full/1991JRASC..85..121B/0000125.000.html|only without https|The tropical calendar and solar year, articles.adsabs.harvard.edu
+imjin|http://www2.hawaii.edu/~sford/research/turtle/index.html|only without https|The Failure of the 16th Century Japanese Invasions of Korea, hawaii.edu
+dom-uk-2|http://extra.shu.ac.uk/emls/si-13/egan/index.htm|only without https|The 1599 Globe and its modern replica: Virtual Reality modelling of the archaeol
+jamestown|https://openlibrary.org/isbn/9781438101132|no library record|Mello, John Smith: English Explorer and Colonist, Infobase Publishing, 2009 (boo
+kepler|http://hyperphysics.phy-astr.gsu.edu/hbase/kepler.html|only without https|Kepler's Laws, hyperphysics.phy-astr.gsu.edu
+galileo-telescope|http://www-history.mcs.st-andrews.ac.uk/Biographies/Galileo.html|dead: no such host|Galileo Galilei, www-history.mcs.st-andrews.ac.uk
+galileo-telescope|http://www.stanford.edu/dept/HPST/colloquia0405.html|only without https|Galileo, Astrology, and the Scientific Revolution: Another Look, stanford.edu
+nzinga|https://openlibrary.org/isbn/9789232000262|no library record|Nzinga Mbandi, reine du Ndongo et du Matamba, UNESCO, 2014 (book)
+westphalia|https://digitalcommons.lasalle.edu/cgi/viewcontent.cgi?article=1146&context=the_histories|dead: no such host|The Peace of Westphalia and it Affects on International Relations, Diplomacy and
+royal-society|http://www-groups.dcs.st-and.ac.uk/~history/Societies/RS.html|dead: 404|London Royal Society, www-groups.dcs.st-and.ac.uk
+dom-nl-3|https://openlibrary.org/isbn/9789004304307|no library record|Robertson, Antoni van Leeuwenhoek: Master of the Minuscule, Brill, 2016 (book)
+shivaji|https://openlibrary.org/isbn/9788177552867|no library record|H. S. Sardesai, Shivaji, the Great Maratha, Cosmo Publications, 2002 (book)
+vienna-siege|https://openlibrary.org/isbn/9788896519844|no library record|Henry Elliot Malden, Salus Vienna Tua: The great siege of 1683, Soldiershop Publ
+newton-principia|https://openlibrary.org/isbn/9781616147464|no library record|Pask, Magnificent Principia: Exploring Isaac Newton's Masterpiece, Prometheus Bo
+stradivari|http://digicoll.library.wisc.edu/cgi-bin/WI/WI-idx?type=HTML&rgn=div1&byte=1858466292|only without https|William F. Fry: A Physicist's Quest for the "Secrets" of Stradivari, digicoll.li
+dom-uk-3|https://openlibrary.org/isbn/9783319964034|no library record|Ramos, Shifting Capital Mercantilism and the Economics of the Act of Union of 17
+dom-pal-4|https://openlibrary.org/isbn/9781463200022|no library record|Joudah, Revolt in Palestine in the Eighteenth Century: The Era of Shaykh Zahir a
+plassey|http://www.gresham.ac.uk/lectures-and-events/this-imperious-company-the-east-india-company-and-the-modern-multinational|only without https|This Imperious Company – The East India Company and the Modern Multinational – N
+cook|https://openlibrary.org/isbn/9780773554047|no library record|Frame, James Cook, MQUP, 2018 (book)
+us-independence|https://www.archives.gov/exhibits/charters/declaration_history.html|dead: 404|The Declaration of Independence: A History, US National Archives
+adam-smith|https://openlibrary.org/isbn/9780191504280|no library record|Smith, An Inquiry into the Nature and Causes of the Wealth of Nations: A Selecte
+dom-au-1|http://firstfleet.uow.edu.au/index.html|only without https|First Fleet Online, firstfleet.uow.edu.au
+haiti|http://lcweb2.loc.gov/frd/cs/httoc.html#ht0013|only without https|Chapter 6 – "Haiti: Historical Setting", in A Country Study: Haiti, Library of C
+haiti|https://openlibrary.org/isbn/9781624661792|no library record|Geggus, David, The Haitian Revolution: A Documentary History, Hackett Publishing
+freetown|https://openlibrary.org/isbn/9789987160389|no library record|Taylor, Sierra Leone: The Land, Its People and History, New Africa Press, 2014 (
+pazhassi|https://openlibrary.org/isbn/9788126437825|no library record|Menon, Kerala History and its Makers, D C Books, 2011 (book)
+napoleon|https://openlibrary.org/isbn/9781445646671|no library record|Mark Simner, An Illustrated Introduction to the Battle of Waterloo – Quatre Bras
+photograph|http://www.hrc.utexas.edu/exhibitions/permanent/windows/southeast/joseph_nice_niepce.html|only without https|First photograph, View from the Window at Le Gras, Joseph Nicéphore Niépce, ca. 
+photograph|http://www.hrc.utexas.edu/exhibitions/permanent/firstphotograph/exhibition/#top|only without https|The Harry Ransom Center: The First Photograph: Exhibition history, hrc.utexas.ed
+dom-gr-4|https://openlibrary.org/isbn/9789603784791|no library record|Helenē E. Koukkou, Iōannēs Kapodistrias, Rōxandra Stourtza: mia anekplērōtē agap
+opium|http://teachingresources.atlas.illinois.edu/chinatrade/introduction04.html|only without https|Early American Trade with China, teachingresources.atlas.illinois.edu
+famine|https://www.qub.ac.uk/sites/irishhistorylive/IrishHistoryResources/Articlesandlecturesbyourteachingstaff/TheGreatIrishFamineandtheHolocaust|dead: 404|The Great Irish Famine and the Holocaust, qub.ac.uk
+famine|http://xroads.virginia.edu/~HYPER/SADLIER/IRISH/Hughues.htm|only without https|Irish Views of the Famine, xroads.virginia.edu
+dom-in-3|https://wr.indianrailways.gov.in/view_section.jsp?lang=0&id=0,6|dead: 404|Mumbai Suburban railway, wr.indianrailways.gov.in
+snow-cholera|http://www.ph.ucla.edu/epi/snow/broadstreetpump.html|only without https|Broad Street Pump Outbreak, ph.ucla.edu
+snow-cholera|http://www.ph.ucla.edu/epi/snow/removal.html|only without https|John Snow and the removal of the Broad Street pump handle, ph.ucla.edu
+sepoy|http://www.english.emory.edu/Bahri/Mutiny.html|only without https|Sepoy Mutiny of 1857, english.emory.edu
+us-civil-war|https://openlibrary.org/isbn/9781316432419|no library record|Hutchison, A History of American Civil War Literature, Cambridge University Pres
+red-cross|http://www.icrc.org/Web/Eng/siteeng0.nsf/iwpList130/E1B071F72AF9BAB4C1256B66005C48D6|dead: 404|International Committee of the Red Cross, icrc.org
+canada-confederation|https://openlibrary.org/isbn/9781550357080|no library record|Stanford, Canada's Confederation, S&S Learning Materials, 2002 (book)
+germany-unification|http://www.fordham.edu/halsall/mod/germanunification.html#|only without https|Modern History Sourcebook: Documents of German Unification, 1848–1871, fordham.e
+madras-famine|http://en.banglapedia.org/index.php?title=Lytton,_Lord_Edward_Robert|dead: 404|Robert Bulwer-Lytton, 1st Earl of Lytton, Banglapedia
+dolls-house|http://www.unesco.org/new/en/henrik-ibsen-a-dolls-house/|dead: 404|Henrik Ibsen: A Doll's House, UNESCO
+dolls-house|http://memory.loc.gov/diglib/ihas/loc.mbrs.sfdb.4847/default.html|only without https|A Doll's House / Charles Bryant [motion picture, Library of Congress
+krakatoa|http://www.geology.sdsu.edu/how_volcanoes_work/Krakatau.html|only without https|How Volcanoes Work – Krakatau, Indonesia 1883, geology.sdsu.edu
+dario|http://discoverarchive.vanderbilt.edu/handle/1803/1723|dead: no such host|Rubén Darío and the romantic search for unity: the modernist recourse to esoteri
+dahomey|https://en.unesco.org/womeninafrica/women-soldiers-dahomey/pedagogical-unit|dead: 404|The women soldiers of Dahomey pedagogical unit, UNESCO
+dom-au-3|https://openlibrary.org/isbn/9781486001385|no library record|Fenna, Government Politics in Australia, Pearson Higher Education AU, 2013 (book
+rizal|http://www.univie.ac.at/ksa/apsis/aufi/rizal/litom1.htm|dead: 404|Traces of Rizal's visit to Litomerice (Leitmeritz), univie.ac.at
+curie|https://doi.org/10.1002/(SICI)1096-911X(199812)31:6|dead: 100|Marie Curie's contributions to radiology during World War I, Medical and Pediatr
+wright-brothers|http://www.nasm.si.edu/wrightbrothers/|dead: no such host|The Wright Brothers and the invention of the aerial age, Smithsonian Institution
+swadeshi|http://en.banglapedia.org/index.php?title=Partition_of_Bengal,_1905|dead: 404|Banglapedia
+voc-ship|https://openlibrary.org/isbn/9788123025575|no library record|Sampath, V.O. Chidambaram Pillai, Publications Division Ministry of Information 
+bohr|https://openlibrary.org/isbn/9780191630460|no library record|Kragh, Niels Bohr and the Quantum Atom: The Bohr Model of Atomic Structure 1913–
+russian-revolution|https://scholar.dickinson.edu/cgi/viewcontent.cgi?article=1037&context=faculty_publications|dead: no such host|The Russian Revolutions: The Impact and Limitations of Western Influence, schola
+russian-revolution|https://openlibrary.org/isbn/9780465094974|no library record|McMeekin, The Russian Revolution: A New History, Basic Books, 2017 (book)
+jallianwala|https://openlibrary.org/isbn/9789388855723|no library record|Dhabade, Something About Jallianwala Bagh And The Days of British Empire, Evince
+eddington|https://ui.adsabs.harvard.edu/abs/1956JRASC..50...99D|dead: goes to the front page|Forty Minutes with Einstein, ui.adsabs.harvard.edu
+malabar-1921|http://www.prd.kerala.gov.in/stateawards2.htm|dead: 404|official website of INFORMATION AND PUBLIC RELATION DEPARTMENT OF KERALA, prd.ke
+malabar-1921|https://openlibrary.org/isbn/9788182666115|no library record|K. Madhavan Nair, Malabar Kalapam, Mathrubhumi Books (book)
+gandhi-madurai|https://openlibrary.org/isbn/9788123760421|no library record|Parekh, History of Khadi, NBT National Book Trust, 2010 (book)
+chirala|http://pib.nic.in/feature/feyr98/fe0798/PIBF0707982.html|dead: no such host|FREEDOM MOVEMENT IN ANDHRA PRADESH, pib.nic.in
+chirala|https://openlibrary.org/isbn/9788178353586|no library record|Bhatt, Land and People of Indian States and Union Territories: Andhra Pradesh (V
+rampa|http://pib.nic.in/feature/feyr98/fe0798/PIBF0707982.html|dead: no such host|Freedom Movement in Andhra Pradesh, pib.nic.in
+great-depression|https://drought.unl.edu/DroughtBasics/DustBowl/TheGreatDepression.aspx|dead: 404|The Great Depression, drought.unl.edu
+wc-1930|https://openlibrary.org/isbn/9780956377401|no library record|Jawad, Four Weeks In Montevideo: The Story of World Cup 1930, Seventeen Media & 
+bhagat-singh|http://www.rrtd.nic.in/sardarbhagatsingh.htm|only without https|Sardar Bhagat Singh (1907–1931), rrtd.nic.in
+bhagat-singh|http://www.supremecourtofindia.nic.in/sciphoto/photo_m1.html|only without https|Supreme Court of India – Photographs of the exhibition on the "Trial of Bhagat S
+tiruppur-kumaran|http://www.tn.gov.in/tamiltngov/memorial/tprkum.htm|dead: 404|Kumaran Memorial, tn.gov.in
+tiruppur-kumaran|https://openlibrary.org/isbn/9780836419184|no library record|Eugene F. Irschick, Tamil revivalism in the 1930s, Cre-A, 1986 (book)
+frida|https://openlibrary.org/isbn/0585211388|no library record|Tibol, Raquel., Frida Kahlo : an open life, University of New Mexico Press, 1993
+holocaust|https://openlibrary.org/isbn/9780857728432|no library record|Landau, The Nazi Holocaust: Its History and Meaning, I.B. Tauris, 2016 (book)
+hiroshima|http://alsos.wlu.edu/adv_rst.aspx?keyword=use*atomic*bombs*japan&creator=&title=&media=all&genre=all&disc=all&level=all&sortby=relevance&results=10&period=15|dead: 404|Annotated bibliography for atomic bombings of Hiroshima and Nagasaki, alsos.wlu.
+houphouet|http://www.unesco.org/prixfhboigny/le_prix/laureats/1994/ang/tributes_fhb.htm|dead: 404|Tributes to the memory of President Félix Houphouët-Boigny, UNESCO
+houphouet|http://www.unesco.org/prixfhboigny/le_prix/presentation/ang/establishement.htm|dead: 404|Resolution of the Félix Houphouët-Boigny Peace Prize, UNESCO
+transistor-1947|https://www.sjsu.edu/faculty/watkins/transist.htm|dead: 404|History of the Transistor, sjsu.edu
+human-rights|https://openlibrary.org/isbn/9789811083709|no library record|Sun, Historic Achievement of a Common Standard: Pengchun Chang and the Universal
+hyderabad-1948|http://indianarmy.nic.in/Site/FormTemplete/frmTempSimple.aspx?MnId=nmnz/S66ueKkrJc8PBO1kw==&ParentID=z2xdy5FtH8G+oZz4hw/CKg==|only without https|Hyderabad Police Action, indianarmy.nic.in
+china-1949|http://www.isop.ucla.edu/eas/documents/mao490921.htm|dead: 404|The Chinese people have stood up, isop.ucla.edu
+dom-in-5|http://indiacode.nic.in/coiweb/introd.htm|dead: goes to the front page|Introduction to Constitution of India, indiacode.nic.in
+korean-war|https://www.un.org/documents/ga/res/5/ares5.htm|dead: 404|Resolution 498(V) Intervention of the Central People's Government of People's Re
+dom-egypt-4|https://blog.nationalarchives.gov.uk/100-years-ago-egypt-is-declared-to-be-an-independent-sovereign-state/|dead: 410|The National Archives – 100 years ago: 'Egypt is declared to be an independent s
+bikini|https://openlibrary.org/isbn/9781108508742|no library record|Parsons, Bombing the Marshall Islands: A Cold War Tragedy, Cambridge University 
+dom-us-5|http://www.computerhistory.org/atchm/who-named-silicon-valley/|only without https|Who named Silicon Valley?, computerhistory.org
+mirabal|https://openlibrary.org/isbn/9781683405009|no library record|Dedé Mirabal, Alive in Their Garden : The True Story of the Mirabal Sisters and 
+singapore-independence|https://openlibrary.org/isbn/9789814484749|no library record|Victor R Savage, Singapore Street Names: A Study of Toponymics, Marshall Cavendi
+anti-hindi|http://subversions.tiss.edu/vol2-issue1/sriram/|only without https|The Memories of a Spark: Reconstructing the 1965 riots in Madurai against the im
+cultural-revolution|https://sites.tufts.edu/atrocityendings/2016/12/14/china-the-cultural-revolution/|dead: 404|China: the Cultural Revolution, sites.tufts.edu
+subbulakshmi|http://pib.nic.in/feature/feyr98/PIBF2602982.html|dead: no such host|M.S.SUBBULAKSHMI – A DIVINE MAESTRO, pib.nic.in
+heart-transplant|https://openlibrary.org/isbn/9781440628870|no library record|McRae, Every Second Counts: The Race to Transplant the First Human Heart, Pengui
+biafra|https://doi.org/10.4314/ujah.v10i2.67018|dead: 100|The Nigerian Civil War as a Domestic Determinant of Nigeria's Foreign Policy 196
+green-revolution|http://en.banglapedia.org/index.php?title=Green_Revolution|dead: 404|Banglapedia
+apollo-11|http://www.nasa.gov/audience/forstudents/5-8/features/F_Apollo_35th_Anniversary.html|dead: 404|Apollo Moon Landing, 35th Anniversary, NASA
+apollo-11|http://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html|only without https|Apollo Landing Site Coordinates, NASA
+bhola|https://doi.org/10.1175/1520-0477(1971)052|dead: 100|The deadliest tropical cyclone in history?, Bulletin of the American Meteorologi
+uganda-asians|https://www.nationalarchives.gov.uk/education/resources/ugandan-asians/|dead: 410|Ugandan Asians, The National Archives (UK)
+cabral|https://openlibrary.org/isbn/9780191751080|no library record|Riches, Entry for Cabral, Amilcar Lopes in, A Dictionary of Political Biography,
+cambodia-1975|https://sites.tufts.edu/atrocityendings/2015/08/07/cambodia-u-s-bombing-civil-war-khmer-rouge|dead: 404|Cambodia: U.S. bombing, civil war, & Khmer Rouge, sites.tufts.edu
+zimbabwe-1980|http://www.uz.ac.zw/publications/books/pol.html|only without https|Voting for Democracy: A Study of Electoral Politics in Zimbabwe, uz.ac.zw
+grameen|http://en.banglapedia.org/index.php?title=Grameen_Bank|dead: 404|Banglapedia
+ozone|https://openlibrary.org/isbn/9789004290877|no library record|Yoshida, The International Legal Régime for the Protection of the Stratospheric 
+world-wide-web|https://home.cern/science/computing/birth-web/short-history-web|dead: 404|A short history of the Web, home.cern
+world-wide-web|http://tenyears-www.web.cern.ch/tenyears-www/Welcome.html|dead: no such host|Ten Years Public Domain for the Original Web Software, tenyears-www.web.cern.ch
+romania-1989|http://chnm.gmu.edu/1989/items/show/692|only without https|Minutes of the Meeting between Nicolae Ceausescu and Mikhail Gorbachev, December
+ussr-end|https://openlibrary.org/isbn/9781848271128|no library record|O'Clery, Moscow 25 December 1991: The Last Day of the Soviet Union, Transworld I
+nk-famine|https://hazdoc.colorado.edu/bitstream/handle/10590/5438/C024508.pdf?sequence=1|dead: no such host|Mapping a Hidden Disaster: Personal Histories of Hunger in North Korea, hazdoc.c
+dateline|https://ui.adsabs.harvard.edu/abs/1921PA.....29..340L|dead: goes to the front page|The International Date Line, ui.adsabs.harvard.edu
+google|http://ilpubs.stanford.edu:8090/422/|only without https|The PageRank Citation Ranking: Bringing Order to the Web, ilpubs.stanford.edu
+timor-1999|https://www.un.org/peace/etimor99/agreement/agreeFrame_Eng01.html|dead: 404|Agreement between the Republic of Indonesia and the Portuguese Republic on the Q
+windmill|http://techtv.mit.edu/videos/4282|dead: 404|Technology & Culture Forum - The Boy Who Harnessed the Wind, techtv.mit.edu
+tsunami-2004|http://wcatwc.arh.noaa.gov/IndianOSite/IndianO12-26-04.htm|dead: no such host|Indian Ocean Tsunami of 26 December 2004, NOAA
+arab-spring|https://doi.org/10.7864/j.ctt1657tv8.6|dead: 100|3 Roots of the Arab Spring on JSTOR, JSTOR
+southsudan|https://www.un.org/News/Press/docs/2010/sgsm13123.doc.htm|dead: 404|Secretary-General Appoints Panel to Monitor Self-Determination Referenda in Suda
+higgs|https://openlibrary.org/isbn/9781101609705|no library record|Carroll, The Particle at the End of the Universe: How the Hunt for the Higgs Bos
+crispr|https://nida.nih.gov/news-events/nida-notes/2020/02/antiretroviral-therapy-combined-crispr-gene-editing-can-eliminate-hiv-infection-in-mice|dead: no such host|Antiretroviral Therapy Combined With CRISPR Gene Editing Can Eliminate HIV Infec
+india-independence|http://www.tcnj.edu/|front page of a college|The Indian Independence Movement, tcnj.edu
+liberia|https://openlibrary.org/isbn/9781462021642|self-published|Jesse N. Mongrue M. Ed, Liberia-America's Footprint in Africa: Making the Cultur
+panini|https://openlibrary.org/isbn/9788120805217|the number belongs to another book|Pāṇini, Aṣṭādhyāyī of Pāṇini, Motilal Banarsidass, 1989 (book)
+linnaeus|https://openlibrary.org/isbn/9780711218413|the number belongs to another book|Frängsmyr, Linnaeus, the man and his work, Berkeley and Los Angeles: University 
+anaesthesia|https://openlibrary.org/isbn/9780333714928|the number belongs to another book|Snow, Operations without pain: the practice and science of anaesthesia in Victor
+ranjit-singh|https://openlibrary.org/isbn/9788121505154|the number belongs to another book|Gupta, The Sikh Lion of Lahore (Maharaja Ranjit Singh, 1799–1839), Munshiram Man
+dario|https://www.britannica.com/art/Modernismo-Brazilian-art|about the Brazilian movement, not Darío's|Modernismo, Encyclopaedia Britannica
+wine|https://www.bbc.com/news/world-europe-28042715|off topic|Georgia's long road to Europe, BBC News
+delhi-sultanate|https://indianculture.gov.in/ebooks/memoirs-archaeological-survey-india-no-52-memoir-kotla-firoz-delhi|the portal says page not found|Memoirs of the Archaeological Survey of India No. 52 a Memoir on Kotla Firoz, De
+delhi-sultanate|http://indianculture.gov.in/ebooks/memoirs-archaeological-survey-india-no-52-memoir-kotla-firoz-delhi|the portal says page not found|Memoirs of the Archaeological Survey of India No. 52 a Memoir on Kotla Firoz, De
+kattabomman|https://indianculture.gov.in/node/2790151|the portal says page not found|The Panchalankurichi Fort: An Ode to Veerapandiya Kattabomman, indianculture.gov
+kattabomman|http://indianculture.gov.in/node/2790151|the portal says page not found|The Panchalankurichi Fort: An Ode to Veerapandiya Kattabomman, indianculture.gov
+voc-ship|https://indianculture.gov.in/node/2790437|the portal says page not found|VALLINAYAGAM OLAGANATHAN CHIDAMBARAM PILLAI, indianculture.gov.in
+voc-ship|http://indianculture.gov.in/node/2790437|the portal says page not found|VALLINAYAGAM OLAGANATHAN CHIDAMBARAM PILLAI, indianculture.gov.in
+malabar-1921|https://www.indianculture.gov.in/archives/history-malabar-rebellion-1921-rh-hitchcock|the portal says page not found|The History of the Malabar Rebellion, 1921 by R.H. Hitchcock, indianculture.gov.
+malabar-1921|http://www.indianculture.gov.in/archives/history-malabar-rebellion-1921-rh-hitchcock|the portal says page not found|The History of the Malabar Rebellion, 1921 by R.H. Hitchcock, indianculture.gov.
+rampa|https://www.indianculture.gov.in/node/2796629|the portal says page not found|Alluri Sitarama Raju, Indian Culture Portal, Government of India
+rampa|http://www.indianculture.gov.in/node/2796629|the portal says page not found|Alluri Sitarama Raju, Indian Culture Portal, Government of India
+potti-sreeramulu|https://indianculture.gov.in/node/2796636|the portal says page not found|Potti Sriramulu, Indian Culture Portal, Government of India
+potti-sreeramulu|http://indianculture.gov.in/node/2796636|the portal says page not found|Potti Sriramulu, Indian Culture Portal, Government of India

@@ -116,6 +116,8 @@ small { font-size: 14px }
 .era { font-size: 19px; margin-top: 8px; padding: 6px 0; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px }
 [popover] { border: 0; margin: 0; color: var(--ink); background: var(--surface); box-shadow: 0 16px 50px #0006; opacity: 0; translate: 0 -6px; transition: opacity .18s, translate .3s var(--out), display .18s allow-discrete, overlay .18s allow-discrete }
 [popover]:popover-open { opacity: 1; translate: 0 }
+/* a closed menu must never catch clicks, whatever layout its place gives it */
+[popover]:not(:popover-open) { display: none !important }
 @starting-style { [popover]:popover-open { opacity: 0; translate: 0 -6px } }
 .pigment { position: fixed; inset: auto; left: calc(var(--gap) * 2 + var(--corew) + 6px); top: 250px; width: min(350px, calc(100vw - 40px)); padding: 0 20px 20px; border-radius: var(--r); overflow: hidden }
 .swatch { display: flex; height: 64px; margin: 0 -20px 16px }
@@ -280,7 +282,7 @@ details > p { padding-bottom: 14px }
 .clues li { counter-increment: c; padding: 13px 16px 13px 46px; position: relative; background: var(--raise); border-radius: 11px; animation: rise .4s var(--out) }
 .clues li::before { content: counter(c); position: absolute; left: 16px; font: 21px/1.2 var(--serif); color: var(--accent) }
 @keyframes rise { from { opacity: 0; translate: 0 10px } }
-.detective h3 { margin-bottom: 6px } .detective [role=status] p { margin-top: 8px }
+.detective h3 { margin-bottom: 6px } .detective form + .btn { margin-top: 14px } .detective [role=status] p { margin-top: 8px }
 
 /* ---------- intro */
 .intro { position: absolute; z-index: 4; left: clamp(22px, 6vw, 96px); top: 50%; translate: 0 -46%; width: min(600px, 46vw) }
@@ -377,6 +379,36 @@ input[type=search], .pick select { min-height: 46px; padding: 0 16px; border-rad
 .mc > li { margin-top: 13px !important; break-inside: avoid } .mc ul { list-style: none !important; display: grid; grid-template-columns: 1fr 1fr; gap: 3px 22px; padding-left: 0 !important; margin-top: 5px } .mc ul li { display: flex; gap: 9px; margin: 0 } .ring { flex: none; width: 15px; height: 15px; margin-top: 4px; border: 1.5px solid #17130f; border-radius: 50% }
 .rule { display: block; height: 32px; border-bottom: 1px solid #9b8d7c } .draw-box { height: 250px; border: 1.5px solid #17130f; border-radius: 8px; margin-top: 10px }
 
+/* ---------- learning: ages, questions, lessons */
+.agebtn { font-weight: 700; font-size: 15.5px }
+.agemenu { position: fixed; inset: calc(var(--top) - 4px) var(--gap) auto auto; width: min(320px, calc(100vw - 24px)); padding: 16px; border-radius: var(--r) }
+.agemenu h3 { margin-bottom: 8px } .agemenu button { display: block; width: 100%; padding: 10px 14px; border-radius: 10px; margin-top: 4px } .agemenu button:hover { background: var(--raise) } .agemenu b, .agemenu span { display: block; line-height: 1.35 } .agemenu span { font-size: 15px; color: var(--muted) }
+.agemenu [aria-pressed=true] { background: var(--accent); color: var(--onAccent) } .agemenu [aria-pressed=true] span { color: inherit }
+.ages { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px } .ages button { min-height: 44px; padding: 0 15px; border-radius: 22px; background: color-mix(in oklab, var(--surface) 60%, transparent) } .ages button:hover { background: var(--raise) } .ages [aria-pressed=true] { background: var(--surface); box-shadow: inset 0 0 0 2px var(--accent) }
+.place { display: flex; flex-wrap: wrap; gap: 2px 12px } .place a { white-space: nowrap } .easy { font-size: 18.5px; line-height: 1.6 } .ago { color: var(--muted) }
+.gate { padding-top: 58px } .care { margin-top: 22px; padding: 18px 20px; border-radius: 13px; background: var(--raise) } .care p { margin-top: 6px }
+.sure { color: var(--muted) } .skill { font-size: 15px; color: var(--muted) } .ghead + div > .skill { margin-top: 20px } .skill + .quiz { margin-top: 4px }
+.think, .voice, .wonder { padding: 18px 20px; border-radius: 13px; background: var(--raise) } .think .quiz { margin-top: 4px } .think .opts button { background: var(--surface) } .think .opts [data-state=right] { background: #1C7A4B } .think .opts [data-state=wrong] { background: #A92C2C } .wonder .btn { margin-top: 12px; background: var(--surface) }
+.voice blockquote { margin: 4px 0 8px; font: 21px/1.42 var(--serif) } .voice .by { color: var(--muted) } .voice details { margin-top: 12px }
+.srcs small { display: block; color: var(--muted); line-height: 1.3 }
+.learntop { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 28px } .tile { background: var(--surface); border-radius: var(--r); padding: 22px 24px } .tile p { margin-top: 6px }
+.askrow { display: flex; gap: 8px; margin-top: 14px } .askrow input, .askrow select, .askbox { flex: 1; min-width: 0; min-height: 48px; padding: 0 16px; border-radius: 11px; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink) } .askrow input::placeholder, .askbox::placeholder { color: var(--muted); opacity: 1 }
+.askbox { width: 100%; min-height: 60px; margin-top: 24px; font-size: 21px; background: var(--surface) }
+.askpage { max-width: 880px } .askpage section { margin-top: 36px } .askpage section > h2 { margin-bottom: 8px } .askpage summary { font-size: 19px }
+.answer { margin-top: 18px; padding: 20px 24px; border: 0; border-radius: var(--r); background: var(--surface) } .answer p { margin-top: 8px } .answer:is(details) { border: 0; padding: 6px 24px } .mutedp, .meant { color: var(--muted) } .meant, .noanswer { margin-top: 18px }
+.asks { margin: 10px 0 18px !important } .asks button { color: var(--ink); min-height: 44px }
+.mine li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line) } .mine small { display: block; color: var(--muted) } .mine .x { margin: 0 }
+.ideas { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px } .ideacard { display: flex; flex-direction: column; gap: 5px; padding: 16px 19px; border-radius: 13px; background: var(--surface); text-decoration: none; transition: background .15s } .ideacard:hover { background: var(--raise) } .ideacard strong { font: 19px/1.2 var(--serif) } .ideacard span { line-height: 1.42 } .ideacard small { color: var(--muted); margin-top: auto; padding-top: 4px }
+.lesson { max-width: 940px } .lesson h2 { margin-bottom: 12px } .idea { font: 23px/1.38 var(--serif) } .wrap > .idea { margin-top: 26px; font-size: 28px } .big2 { font-size: 19px; max-width: 38em }
+.myth { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 } .myth > div { padding: 16px 19px; border-radius: 13px; background: var(--raise) } .wrap .myth > div { background: var(--surface) } .myth h3 { font: 600 15px var(--sans); color: var(--muted); margin-bottom: 5px }
+.check { margin-top: 14px } .check .ghead { margin: 0 } .check .btn.main { margin-top: 16px } .check .done { padding: 18px 0 }
+.missed { text-align: left; margin-top: 32px } .missed ul { display: grid; gap: 16px; margin-top: 12px } .missed p { margin-top: 3px }
+.finish > h3 { margin: 28px 0 8px } .panel .myth { grid-template-columns: 1fr }
+.device { margin-top: 52px } .device p { margin-top: 6px } .tick { display: flex; gap: 12px; align-items: start; margin-top: 16px } .tick input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--accent) } .tick b { display: block }
+.classroom .noprint > .lead { margin-top: 12px } .cform .chips button[aria-pressed=true] { box-shadow: inset 0 0 0 2px var(--accent) }
+.cform .full { grid-column: 1 / -1 } .cform .credit { margin-top: 8px }
+.paper blockquote { margin: 8px 0; font: 18px/1.42 var(--serif) } .carenote { margin-top: 14px; padding: 11px 15px; border: 1.5px solid #9b8d7c; border-radius: 8px } .tight { margin-top: 0 }
+
 /* ---------- search, toast */
 .search { width: min(640px, calc(100vw - 28px)); max-height: min(640px, 80dvh); margin: 9dvh auto auto; padding: 0; border: 0; border-radius: 18px; background: var(--surface); color: var(--ink); overflow: hidden; box-shadow: 0 24px 90px #0008; opacity: 0; scale: .98; transition: opacity .16s, scale .3s var(--out), display .16s allow-discrete, overlay .16s allow-discrete }
 .search[open] { display: flex; flex-direction: column; opacity: 1; scale: 1 } @starting-style { .search[open] { opacity: 0; scale: .98 } }
@@ -390,7 +422,7 @@ input[type=search], .pick select { min-height: 46px; padding: 0 16px; border-rad
 @media (max-width: 820px) {
   .pin[data-active] .pin-tip { display: none }
   :root { --gap: 12px; --top: 58px; --corew: 30px }
-  .top { padding: 0 10px; gap: 8px; justify-content: space-between } .brand span { font-size: 18px } .tools > * { width: 40px }
+  .top { padding: 0 10px; gap: 8px; justify-content: space-between } .brand span { font-size: 18px } .tools { gap: 0 } .tools > * { width: 37px }
   .top nav { position: fixed; z-index: 12; left: 0; right: 0; bottom: 0; margin: 0; padding: 5px 6px calc(5px + env(safe-area-inset-bottom)); background: var(--surface); justify-content: space-around; border-top: 1px solid var(--line) }
   .top nav a, .top nav a[aria-current] { flex: 1; flex-direction: column; justify-content: center; gap: 1px; padding: 0; min-height: 50px; font-size: 12.5px; background: none } .top nav a span { display: inline } .top nav a:not([aria-current]) { color: var(--muted) }
   .core { left: 8px; top: calc(var(--top) + 4px); bottom: calc(74px + env(safe-area-inset-bottom)) } .app[data-panel] .core { bottom: calc(44dvh + 74px) } .tube { border-radius: 9px }
@@ -403,7 +435,7 @@ input[type=search], .pick select { min-height: 46px; padding: 0 16px; border-rad
   .two, .picks { grid-template-columns: 1fr } .cmp { grid-template-columns: 1fr 1fr } .cmp > span { display: none } .cmp h4 { grid-column: 1 / -1 } .duo li { width: calc(50% - 16px); padding: 9px 11px; font-size: 15.5px } .duo li[data-side='0']::after { right: -26.500px } .duo li[data-side='1']::after { left: -26.500px }
   .draw { grid-template-columns: 110px 1fr } .draw .pic { height: 100%; min-height: 140px } .draw > div:last-child { padding: 16px } .draw h2 { font-size: 21px } .layers li { grid-template-columns: 128px 1fr 66px; gap: 10px; font-size: 15px } .stamps { gap: 14px; justify-content: center }
   .wtop { padding: 4px 14px 10px } .wtop h1 { font-size: 23px } .wtop p { font-size: 15px } .wtop .chips button span:not(.dicon) { display: none } .whead, .wrow { grid-template-columns: 104px repeat(7, 210px) } .wyear { padding: 12px 6px 12px 8px; border-left-width: 6px } .wyear b { font-size: 17px }
-  .tools .wide { display: none } .cform, .cut, .mc ul { grid-template-columns: 1fr } .match { gap: 24px } .show .caption { font-size: 20px } .jnav .btn { padding: 0 13px }
+  .tools .wide { display: none } .learntop, .myth { grid-template-columns: 1fr } .ages { margin-top: 14px } .ages button { padding: 0 12px; font-size: 15px } .askbox { font-size: 18px } .wrap > .idea { font-size: 23px } .cform, .cut, .mc ul { grid-template-columns: 1fr } .match { gap: 24px } .show .caption { font-size: 20px } .jnav .btn { padding: 0 13px }
   .toasts { bottom: 84px; width: max-content; max-width: 90vw } input[type=search] { min-width: 0; width: 100% }
 }
 @media (max-height: 620px) and (min-width: 821px) { .year span, .year[data-long] span { font-size: 54px } .intro h1 { font-size: 48px } .tube text { font-size: 12px } }

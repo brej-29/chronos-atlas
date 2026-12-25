@@ -1,0 +1,44 @@
+# School units and the atlas topics that fit them. Titles were copied from the official pages, the matching is ours.
+# frame|stage|unit|topic keys (j. journey, a. age, s. a list of events)
+@NCERT, India|https://ncert.nic.in/textbook.php
+Class 6|Timeline and Sources of History|a.stone j.tools
+Class 6|The Beginnings of Indian Civilisation|j.cities s.indus.uruk.great-pyramid.shang.writing
+Class 6|India's Cultural Roots|j.faiths s.rigveda.buddha.panini.sangam.ashoka-edicts
+Class 7|New Beginnings: Cities and States|s.adichanallur.keeladi.buddha.panini.coins
+Class 7|The Rise of Empires|s.alexander.maurya.ashoka-edicts.great-library.dom-cn-2
+Class 7|The Age of Reorganisation|j.south-kingdoms s.amaravati.muziris.sangam.silk-road.periplus
+Class 7|The Gupta Era: An Age of Tireless Creativity|s.gupta.nalanda.ajanta.aryabhata-zero
+Class 7|From the Rulers to the Ruled: Types of Governments|j.power
+Class 7|The Constitution of India, An Introduction|j.equal-india j.rule-of-law
+Class 7|From Barter to Money|j.money
+Class 7|The Story of Indian Farming|j.food
+Class 7|Empires and Kingdoms: 6th to 10th Centuries|s.pulakeshin.mahabalipuram.kailasa-ellora.kollam-plates.andal.uthiramerur
+Class 7|Turning Tides: 11th and 12th Centuries|s.dom-in-2.cholas.belur.basava.delhi-sultanate
+Class 8|Reshaping India's Political Map|s.delhi-sultanate.vijayanagara.krishnadevaraya.mughal.talikota
+Class 8|The Rise of the Marathas|s.shivaji.talikota.mughal.plassey
+Class 8|The Colonial Era in India|j.south-resists s.da-gama.madras.plassey.sepoy.madras-famine
+Class 8|Universal Franchise and India's Electoral System|j.equal-india j.freedom
+Class 9|India's Long Road to Independence|j.india-freedom j.south-freedom
+Class 9|A Journey Through Indian Architecture|s.mahabalipuram.kailasa-ellora.dom-in-2.belur.charminar.meenakshi.taj-mahal
+@National curriculum, England|https://www.gov.uk/government/publications/national-curriculum-in-england-history-programmes-of-study/national-curriculum-in-england-history-programmes-of-study
+Key stage 2|Changes in Britain from the Stone Age to the Iron Age|a.stone s.doggerland.stonehenge.farming-begins.copper.wheel
+Key stage 2|The Roman Empire and its impact on Britain|j.rome-arc
+Key stage 2|The Viking and Anglo-Saxon struggle for the Kingdom of England|s.vikings.dom-uk-1.vinland.hastings
+Key stage 2|The achievements of the earliest civilizations|j.cities s.uruk.writing.indus.shang.great-pyramid.tutankhamun
+Key stage 2|Ancient Greece|s.dom-gr-1.homer.athens-democracy.marathon.parthenon.antikythera
+Key stage 2|A non-European society that provides contrasts with British history|j.golden-inquiry s.maya-classic.copan.chichen-itza.baghdad.ife.benin
+Key stage 3|The development of Church, state and society in Medieval Britain 1066-1509|s.hastings.crusades.magna-carta.black-death.gutenberg-press
+Key stage 3|The development of Church, state and society in Britain 1509-1745|s.luther.armada.shakespeare.great-fire.newton-principia.dom-uk-3
+Key stage 3|Ideas, political power, industry and empire: Britain, 1745-1901|s.steam-engine.slave-trade.abolition-uk.dom-uk-4.darwin.sepoy.berlin-conference
+Key stage 3|Challenges for Britain, Europe and the wider world 1901 to the present day|j.wars-turning-points j.decolonise s.world-war-1.great-depression.hitler.holocaust.dom-uk-5
+Key stage 3|A significant society or issue in world history|j.africa s.mughal.taj-mahal.shivaji.plassey.sepoy
+@AP World History: Modern, College Board|https://apstudents.collegeboard.org/courses/ap-world-history-modern
+Unit 1|The Global Tapestry|a.medieval j.africa
+Unit 2|Networks of Exchange|j.trade-routes s.silk-road.mongol-pax.ibn-battuta.mansa-musa.zheng-he.black-death
+Unit 3|Land-Based Empires|j.ottoman-ascent s.mughal.qing.dom-iran-3.fall-of-constantinople.timur
+Unit 4|Transoceanic Interconnections|j.americas j.silk-to-global
+Unit 5|Revolutions|s.us-independence.french-revolution.haiti.bolivar.mexico-independence.steam-engine
+Unit 6|Consequences of Industrialization|j.africa-resists s.opium.meiji-restoration.berlin-conference.adwa.suez-canal.girmit
+Unit 7|Global Conflict|j.wars-turning-points s.world-war-1.russian-revolution.great-depression.world-war-2.holocaust.hiroshima
+Unit 8|Cold War and Decolonization|j.decolonise j.india-freedom
+Unit 9|Globalization|a.digital s.world-wide-web.india-1991.euro.mpesa.covid.climate-strikes

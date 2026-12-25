@@ -17,3 +17,11 @@ for (let i = 0; i < rows.length; i += 25) {
 }
 fs.writeFileSync('content/films.json', JSON.stringify(out, null, 1))
 for (const [k, v] of Object.entries(out)) console.log(k, v.secs + 's', v.license, '|', v.by, '|', v.src.split('/').pop().slice(-40))
+// The stills are kept here, so that a page contacts Wikimedia only when somebody presses play.
+const { default: sharp } = await import('sharp')
+for (const [id, v] of Object.entries(out)) {
+  const file = `public/img/film-${id}.webp`; if (fs.existsSync(file)) continue
+  const r = await fetch(v.poster, { headers: { 'user-agent': 'chronos-atlas-build/2.0' } })
+  if (r.ok) await sharp(Buffer.from(await r.arrayBuffer())).resize(720).webp({ quality: 68 }).toFile(file); else console.log('NO STILL', id, r.status)
+  await new Promise((f) => setTimeout(f, 700))
+}

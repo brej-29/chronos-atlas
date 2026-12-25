@@ -18,7 +18,7 @@ export const ERAS = [
   { id: 'medieval', name: 'Middle Ages', start: 500, end: 1450, weight: 1.45, pattern: 'hatch',
     pigment: 'Ultramarine and gold leaf', pigmentNote: 'Ultramarine was ground from lapis lazuli carried from a single valley in Afghanistan. Its name means from beyond the sea.',
     blurb: 'Faiths, caravans and scholars connect the continents. So does the plague.' },
-  { id: 'exploration', name: 'Age of exploration', start: 1450, end: 1750, weight: 1.35, pattern: 'dashes',
+  { id: 'exploration', name: 'Ocean empires', start: 1450, end: 1750, weight: 1.35, pattern: 'dashes',
     pigment: 'Verdigris and cochineal', pigmentNote: 'Verdigris is the green crust on copper, used on sea charts. Cochineal red came from insects farmed in Mexico and became the most valuable export after silver.',
     blurb: 'Ships link the whole planet for the first time, bringing knowledge, wealth, disease and slavery.' },
   { id: 'industrial', name: 'Age of industry', start: 1750, end: 1914, weight: 1.55, pattern: 'coal',

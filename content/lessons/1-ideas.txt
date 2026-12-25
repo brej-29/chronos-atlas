@@ -1,0 +1,140 @@
+# One lesson for each theme. Format:
+# @theme id
+# idea: the one sentence a pupil should take away
+# myth: a common mistake | what is true
+# do: something to make, draw or act out
+# talk: an open question with no single right answer
+# q event-id | skill | question | right answer | wrong | wrong | why
+# skill is one of: cause, change, evidence, compare, matter
+
+@tools
+idea: Each tool made the next one possible, so inventions are more like a relay race than a flash of genius.
+myth: Great inventions come from one lonely genius. | Almost every invention builds on older ones. Watt did not invent the steam engine: he made an existing one waste far less fuel.
+do: Pick one thing in your bag. Draw a chain of five older inventions that it needed.
+talk: Which tool changed people more: one that saves muscle or one that saves thinking?
+q first-tools | evidence | How can scientists tell how old the Lomekwi stone tools are? | They lay between layers of volcanic ash that can be dated | Somebody had scratched the year of their making into the stone | They look rougher and more worn than any other stones we know | Stones cannot be dated by how they look. The ash above and below them can, and the tools must be of an age in between.
+q copper | cause | Why was melting metal out of rock such a big step? | It turned something found everywhere into a new material that could be shaped | Copper was so hard that it could cut through any stone or wood, even granite | It was the very first time that people had learned how to make and use fire | People had used fire for a very long time. The new idea was that heat can turn one thing, green rock, into another.
+q antikythera | matter | What does the Antikythera mechanism tell us about the ancient Greeks? | They had skills with gears that we would not have guessed from written books | They had built working computers and used them in schools all over the Greek world | They had bought machines like this one from China | Only one such machine has been found. One object can change what we think a whole age was able to do.
+q steam-engine | change | What could a steam engine do that a water wheel could not? | Work anywhere, not only beside a river | Run for many days without any fuel | Work without making any smoke or noise | Factories no longer had to stand by fast water, so they could move into towns. The price was smoke, and a warming climate.
+q ada-lovelace | compare | What did Ada Lovelace see that most people missed? | A machine that handles numbers could also handle music or pictures | A machine like this would soon replace every worker in the country | The machine had already been finished and only needed to be sold | Babbage's Analytical Engine was never built. Her idea about what it might do came a century before computers did it.
+
+@writing
+idea: Writing began as a way to keep accounts, and every later step let more people join in.
+myth: Writing was invented to tell stories. | The oldest tablets from Uruk are mostly lists of grain, animals and beer. Stories came centuries later.
+do: Invent six picture signs and write a shopping list with them. Can a friend read it? What is hard to say without letters?
+talk: What can you do because you can read that you could not do otherwise?
+q writing | cause | Why did people in Uruk start to write? | The city was too big for anyone to remember who owed what | A king wanted poems about his victories to be read in every city | They had seen the alphabet in Egypt and copied it | Big cities have taxes, wages and stores. Marks in clay remembered them. The alphabet came more than 1,000 years later.
+q alphabet | compare | Why is an alphabet easier to learn than signs for whole words? | About 25 signs are enough to write any word | Each letter shows a picture of the thing that it means | The letters look the same in every language | Cuneiform had hundreds of signs and took years to learn. An alphabet writes sounds, so a few letters go a long way.
+q cai-lun-paper | change | What changed when paper became cheap? | Many more people could afford to write and own books | People no longer needed to learn anything by heart from then on | Only the emperor's officials were allowed to write | Bamboo was heavy and silk was expensive. Paper was light and cheap, and printing later depended on it.
+q hangul-korea | cause | Why did King Sejong want a new alphabet? | Chinese characters were too hard for most Koreans to learn | He wanted Koreans to be able to read Japanese and Mongolian books | Korea had lost all of its books in a war | He said that people could not write down what they wanted to say. An alphabet made for Korean sounds could be learned quickly.
+q gutenberg-press | matter | Printing with movable metal type already existed in Korea. Why did Gutenberg's press still matter so much? | It made books in great numbers, so ideas spread faster than anyone could stop them | It was the first time that anybody in the world had printed a book with separate letters | It made every book more expensive and more precious | Being first is not the only way to matter. Woodblock printing and Korean metal type are both older.
+
+@stars
+idea: Our place in the universe became clear only when people checked ideas against careful observation.
+myth: People long ago thought that Earth was flat. | Educated Greeks knew it was round more than 2,000 years ago, and Eratosthenes even measured it.
+do: Put a stick upright in the sun. Mark its shadow every half hour. When is it shortest, and why?
+talk: Would you have believed Aristarchus? What proof would you have asked for?
+q eratosthenes-earth | evidence | What did Eratosthenes need to measure the size of Earth? | The angle of a shadow and the distance between two cities | A ship that could sail all the way round it and count the days | A telescope and a very exact clock | At noon the Sun stood straight above one city but cast a shadow in another. The angle showed what part of a full circle lay between them.
+q aristarchus | cause | Aristarchus said that Earth goes round the Sun. Why did few people believe him? | Nobody could feel Earth move or see the stars shift | It was against the law in Greece to study the sky at night | He kept his idea a secret until he died | It was a fair objection. The shift of the stars does exist, but it is so tiny that it was first measured in 1838.
+q galileo-telescope | matter | Why were the moons of Jupiter so important? | They showed that not everything circles Earth | They showed that Jupiter is a star like the Sun | They showed that Earth must have several moons as well | If four moons go round Jupiter, Earth cannot be the centre of every movement in the sky. Anybody with a telescope could check it.
+q newton-principia | compare | What did Newton show about a falling apple and the Moon? | The same force acts on both | The Moon has no weight, so no force acts on it | The apple falls because of air | Before Newton, people thought that the heavens followed other rules than Earth. One law for both was a huge change.
+q hubble | change | How did our idea of the universe change in the 1920s? | It turned out to hold many galaxies, not only ours | It turned out to be smaller than people thought | People found that the Sun is not a star | Hubble used pulsing stars to measure the distance to Andromeda. The method came from Henrietta Leavitt.
+
+@medicine
+idea: Medicine improved when doctors began to test ideas, count results and look for causes.
+myth: Doctors in the past were stupid. | They worked carefully with what they had. Without microscopes nobody could see germs, so bad air was a reasonable guess.
+do: Make your own spot map. Ask your class where they live or how they come to school, mark it, and look for a pattern as John Snow did.
+talk: Is it better to stop people from getting ill or to cure them when they are? Who should pay?
+q galen | cause | Why did mistakes by Galen last for about 1,400 years? | People trusted his books more than their own eyes | All other books on medicine had been lost in a great fire | He had proved every sentence by cutting up people | He had cut up animals, not people. It took until Vesalius for doctors to look inside human bodies and correct him.
+q black-death | change | What happened to workers in Europe after the Black Death? | There were too few of them, so many could ask for better pay | There was so little money left that nobody was paid at all any more | They all moved away to look for work in the Americas | It is a hard truth that a disaster for so many people gave some of those who survived a stronger position.
+q jenner-vaccine | cause | How does a vaccine work? | It teaches the body to fight a disease before the real one arrives | It cures people who are already ill by killing the germs in their blood | It makes a wall in the skin that no germ can pass | Cowpox is mild, but the body learns from it how to fight smallpox. Jenner tested his idea on a boy, which would not be allowed today.
+q snow-cholera | evidence | What did John Snow's map show? | Most of the dead lived close to one water pump | The illness followed the bad smell of the river Thames | Only people from poor families had fallen ill | Snow did not know which germ caused cholera. Patterns can point to a cause even when it cannot be seen yet.
+q smallpox-end | matter | Smallpox is the only human disease ever wiped out. Why could it be done? | There was a good vaccine, and the virus lives only in people | The illness became weaker every year until it went away on its own | Rich countries closed their borders until nobody was ill | People from many countries, even rivals in the Cold War, worked together to find the last cases.
+
+@numbers
+idea: The numbers you use every day were built by people in Babylon, India, Baghdad and North Africa.
+myth: Arabic numerals were invented by the Arabs. | They come from India. Scholars in Baghdad used them and wrote about them, and Europe learned them from the Arabic-speaking world.
+do: Write 1,944 in Roman numerals (MCMXLIV). Now try to multiply it by 12 without changing it back. What do you notice?
+talk: Is mathematics invented or discovered?
+q babylon-math | matter | Where do our 60 minutes in an hour come from? | From Babylon, where people counted in sixties | From Rome, where an hour had sixty short prayers | From the makers of the first mechanical clocks in Europe | Sixty can be shared evenly by 2, 3, 4, 5 and 6. The habit has lasted for about 4,000 years.
+q aryabhata-zero | compare | What is so clever about writing numbers by place, as in 205? | The same ten signs can write a number of any size | Every number gets its own sign that nobody can confuse with another | Small numbers always need more signs than large ones | In Roman numerals big numbers need more and more letters. With places and a zero, ten signs are enough.
+q al-khwarizmi-algebra | cause | His book was translated in Spain in the 1100s. Which word do we get from his name? | Algorithm, a list of clear steps | Alphabet, a list of letters in order | Almanac, a list of days and months | Translators wrote his name as Algoritmi. The word algebra comes from the title of his other famous book.
+q fibonacci | cause | Why did merchants in Europe care about the new numerals? | They made prices, weights and interest much easier to work out | The kings of Europe had ordered every merchant to write in the same way | They were easier to carve into wood and stone | Fibonacci had learned them as a merchant's son in North Africa. Trade spread the idea, not only schools.
+q ada-lovelace | change | What links Ada Lovelace to al-Khwarizmi? | Both wrote down steps that anybody, or any machine, could follow | Both built a machine that could count, but nobody at the time wanted to buy it | Both worked for the rulers of Baghdad | A computer program is an algorithm written for a machine.
+
+@flight
+idea: Flying took off when people stopped copying birds and began to test, measure and try again.
+myth: The Wright brothers were the first people to fly. | People flew in balloons from 1783, and others had flown gliders. The Wrights made the first controlled flight with an engine in a machine heavier than air.
+do: Fold three different paper planes. Throw each one five times, measure, and change only one thing at a time.
+talk: Is it right to spend money on space while there are poor people on Earth?
+q montgolfier | cause | What made the balloon of the Montgolfier brothers rise? | Hot air is lighter than the cold air around it | Smoke is a special kind of gas that always wants to fly upwards | The wind lifted the cloth like a sail | The brothers thought that smoke did the trick. You can get something to work before you know why it works.
+q wright-brothers | compare | What did the Wright brothers do differently from many others? | They worked out how to steer and balance, not only how to take off | They built the biggest and strongest engine that anybody had made so far | They copied the way a bird flaps its wings | They tested wings in a wind tunnel that they had built themselves. Control was the hard part.
+q sputnik | change | What did a small beeping ball change? | It started a race to space and brought new money for science | It took the first people into space and brought them home safely | It ended the Cold War between the two sides | Sputnik carried nobody. It showed that the rocket that lifted it could also reach another continent.
+q apollo-11 | evidence | How can we be sure that people landed on the Moon? | Moon rocks, and mirrors left there that still send laser light back | A flag so large that anybody can see it from Earth with good binoculars | Only the three astronauts know, so we have to believe them | Scientists in many countries have studied the rocks, and any observatory with a strong laser can use the mirrors.
+q chandrayaan | matter | Why land near the south pole of the Moon? | There may be frozen water in the shadows | It is the warmest place on the Moon, so batteries last longer | It is the part of the Moon that is nearest to India | Water could be used for drinking and for making fuel. Deep craters there never see the Sun.
+
+@money
+idea: Money works only because people trust that others will accept it.
+myth: Before coins, everybody swapped things. | Pure swapping is rare in the records. In Mesopotamia people ran up debts and counted them in silver and barley long before coins.
+do: Run a class market for ten minutes with paper notes that you made. Then double the number of notes. What happens to the prices?
+talk: What would have to happen for a banknote to become just a piece of paper?
+q coins | cause | Why did the stamp on a coin make trade easier? | Nobody had to weigh and test the metal again | It showed the name of the person who owned the coin | It made the metal heavier, so that it was worth more | The stamp is a promise. You trust the king who made it, not the stranger who hands it to you.
+q song-economy | cause | Why did merchants in Sichuan start to use paper notes? | Iron coins were too heavy to carry | There was no metal left in all of China | The emperor had collected all the gold | The state took over the idea in the 1020s. Later governments printed too many, and the notes lost their value.
+q potosi | matter | Who paid the price for the silver of Potosí? | Indigenous people and enslaved Africans who were forced to work in the mines | The kings of Spain, who had to borrow a great deal of money to pay for the mines | Merchants in China, who were paid with false coins | The coins travelled round the world. The people who dug the silver often did not live long.
+q tulips | evidence | What did historians find when they read the old court papers on tulip mania? | Far fewer people were ruined than the famous story says | The whole of the Netherlands had gone hungry for many years | It had been invented, and nobody ever sold a tulip | Prices really did rise and crash. But the wildest stories come from pamphlets that made fun of the buyers.
+q mpesa | change | Why did money by phone catch on so fast in Kenya? | Many people had a phone but no bank account | The government had banned all coins and banknotes | It was much older than banks and better known | The new idea answered a real need: sending money home safely.
+
+@trade-routes
+idea: Trade carried more than goods. Religions, words, plants and diseases travelled too.
+myth: The Silk Road was one long road from China to Rome. | It was a net of many routes by land and sea. Goods passed from hand to hand, and few people travelled the whole way.
+do: Look at the labels of five things at home. Mark where they were made on a map and draw the routes.
+talk: When is trade good for both sides, and when is it not?
+q periplus | cause | How did sailors cross the Indian Ocean so long ago? | They used the monsoon, a wind that changes direction with the season | They rowed close to the coast the whole way, because nobody dared to leave the land | They followed maps that they had bought in China | The wind blows towards India in summer and away from it in winter. Sailors planned the whole year around it.
+q mansa-musa | cause | Why did gold lose value in Cairo after Mansa Musa's visit? | There was suddenly so much of it | People found out that it was not real | The sultan banned it | A thing is worth more when it is rare. The visit also put Mali on the maps of Europe.
+q zheng-he | compare | How did Zheng He's voyages differ from those of Columbus? | His fleets were far larger, and China stopped them by choice | He was looking for new land to settle, and found America before Columbus | His ships were smaller, but they were much faster | Zheng He sailed on routes that merchants already knew. There is no good evidence that he reached the Americas.
+q columbus-1492 | change | What did the crossing of 1492 bring to the Americas that killed the most people? | Diseases that people there had never met | Hunger, because the ships took all the food away | Wild animals that had escaped from the ships | Smallpox and measles were new to the Americas, so nobody was protected. War, forced labour and hunger made it worse.
+q panama | matter | About 25,000 people died building the Panama Canal. Who were most of the workers under the Americans? | People from Caribbean islands such as Barbados | Soldiers from the United States who had just left the army | Engineers and workers from Spain and France | They were paid less and lived in worse houses than white Americans. Their letters, collected in 1963, tell their side.
+
+@food
+idea: Farmers created the food we eat, and many favourite dishes are only a few hundred years old.
+myth: Italians have always eaten tomato sauce, and Indians have always cooked with chilli. | Tomatoes, chillies, potatoes and maize come from the Americas. Nobody in Europe, Asia or Africa ate them before 1492.
+do: Write down everything you ate yesterday. Find out where each plant or animal was first farmed.
+talk: Was farming a good idea? Give one reason for and one against.
+q farming-begins | change | What was the hard side of farming? | Harder work, new diseases and less varied food | People had to move to a new place every few days | There was less food in total than hunters had found | Bones show that many early farmers were smaller and less healthy than hunters. But farming fed more people.
+q corn | cause | How did a grass with a few hard seeds become maize? | People kept planting seeds from the best plants, again and again | Traders brought better plants from Europe and mixed them with the grass | A change in the climate made all the seeds bigger | This took thousands of years and hundreds of generations of farmers in Mexico.
+q rice | evidence | How can a tiny piece of a rice grain show that people were farming? | Its base shows whether the grain fell off by itself or had to be broken off | Its colour shows whether it was cooked in a pot or eaten raw in the field by hunters | Farmed rice has a smell that stays in the ground | Wild rice drops its grains. Farmed rice holds on to them, so people have to thresh it.
+q famine | cause | The potato disease hit all of Europe. Why did so many people die in Ireland? | Many poor families had nothing else to live on, and too little help came | Irish farmers had planted the potatoes in the wrong season and lost them all to frost | The disease made the potatoes poisonous for people | Food was still being exported. A plant disease started it, but land, poverty and politics made it a famine.
+q green-revolution | matter | What is the other side of the Green Revolution? | The new plants need much more water and fertiliser | The harvests became smaller and smaller from year to year | People in India no longer wanted to eat wheat and rice | It helped to feed hundreds of millions of people. Falling groundwater in places such as Punjab is part of the bill.
+
+@pictures
+idea: People have always made pictures, but the reasons for making them keep changing.
+myth: Old art is simple because early people could not draw well. | The lions of Chauvet are about 36,000 years old and have shading and movement. Skill is not new.
+do: Take one photo and make one drawing of the same thing. What can each one do that the other cannot?
+talk: Should museums give back art that was taken by force?
+q sulawesi-pig | evidence | How do we know that the painted pig is at least 45,500 years old? | A crust that grew on top of the paint could be dated | It looks exactly like paintings from the same time in France | The painter left a handprint with a date beside it | The crust is younger than the paint, so the picture must be older than the crust. That is why we say at least.
+q benin | cause | How did many Benin bronzes end up in European museums? | British troops looted them in 1897 | The artists sold them on a tour | They were found in the sea | That is why Nigeria asks for them back. Germany and others have begun to return some.
+q photograph | change | How did painters react when cameras could show things exactly? | Many began to paint light, feeling and ideas instead | Most of them gave up painting and opened photo shops | Many began to copy photographs as exactly as they could | The Impressionists came a few decades after the first photographs. A painting could now be about how things feel.
+q hokusai | compare | What does Hokusai's Great Wave show about how art travels? | A Japanese print used blue from Europe and then inspired painters in Europe | Japanese artists learned to print from Europeans and then copied paintings that they had seen | Art always stays in the country where it was made | Influence goes both ways. The new Prussian blue came to Japan by trade, and the prints went back with trade.
+q cinema | matter | Why is a film of workers leaving a factory precious today? | It shows how ordinary people moved and dressed in 1895 | It was the first film that had sound, colour and a story | It has a famous actor of the time in the leading role | The makers wanted to amuse people. Sources often tell us things that nobody meant to record.
+
+@music
+idea: New music usually comes from people who mix traditions and make do with what they have.
+myth: Classical music comes from Europe and pop music from America. | Every culture has old and learned music, and pop music rests on African rhythms carried across the ocean by enslaved people.
+do: Make a rhythm with only your hands and your table. Teach it to somebody without using words.
+talk: Can a song change the world? Give an example.
+q bone-flute | evidence | What can a flute that is 40,000 years old not tell us? | Which tunes were played on it | Which animal it had been made from | How many finger holes it once had | Copies can be played, so we know its notes. The melodies are lost.
+q hildegard | matter | Why do we know Hildegard's music but not that of most women of her time? | Hers was written down and kept in a convent | Hers was the first music in the world that had been written down | Other women were not allowed to sing at all | What we know depends on what was written and kept. Silence in the sources does not mean that nothing happened.
+q dom-us-3 | cause | Why did jazz begin in New Orleans? | African, Caribbean and European music met there | It was the only city where trumpets could be bought | The mayor had started a school for jazz musicians | Black musicians mixed blues, ragtime and brass bands. The first jazz record, in 1917, was made by a white band.
+q hip-hop | change | What was new in what DJ Kool Herc did? | He used two copies of a record to stretch the part people danced to | He invented a record player that could play two songs in a row without stopping | He wrote down new notes for an orchestra | He made a new instrument out of something that was meant only for listening.
+q beethoven | evidence | How do we know what visitors said to Beethoven when he was deaf? | They wrote it down in notebooks that survive | His servant wrote a book about each piece | He recorded himself at the piano, and the records survive | We often have only the visitor's half of the talk, because Beethoven answered out loud.
+
+@stories
+idea: Stories last when people keep copying, singing and changing them.
+myth: A great story has one author and one correct version. | Many of the oldest stories were sung for centuries before anyone wrote them down, and each singer told them a little differently.
+do: Tell a short story to one person, who tells it to the next. After five people, compare the last version with the first.
+talk: Which story from today will people still know in 1,000 years?
+q enheduanna | matter | Why is Enheduanna famous? | She is the first author in the world whose name we know | She was the first person in the world who learned to write | She was the first woman who ruled over all of Egypt | Pupils copied her poems for centuries, which is why they survive. Some scholars ask whether she wrote all of them.
+q homer | evidence | What did singers in the Balkans teach us about Homer? | People who cannot read can perform very long poems by heart | The songs of Yugoslavia were the same as those of ancient Greece | Homer had written his poems down there himself | Scholars recorded singers in the 1930s. They did not learn word by word, but built the story anew each time.
+q dom-jp-1 | cause | Murasaki Shikibu wrote in Japanese, while learned men wrote in Chinese. What was the result? | Women created some of the greatest books of the time | She was the only person at the court who could read and write | Books by women were forbidden and had to be hidden | The language of women at court turned out to be the better tool for writing about feelings.
+q popol-vuh | cause | Why are there so few old Maya books? | Spanish priests burned them | The Maya had no writing | They were all eaten by insects | Four Maya books made before the conquest are known. The Popol Vuh survived because Maya writers put it down in Latin letters.
+q shakespeare | evidence | Shakespeare spelled his name in different ways. What does that show? | Spelling was not fixed yet | Somebody else wrote the plays | He could not write | It is a trap to judge the past by our own rules. Spelling became fixed later, with printing and dictionaries.

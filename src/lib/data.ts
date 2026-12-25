@@ -3,7 +3,7 @@ import { shardOf } from './shard.ts'
 
 export type Domain = 'power' | 'science' | 'arts' | 'trade' | 'people' | 'nature'
 export type Region = 'americas' | 'europe' | 'africa' | 'mideast' | 'southasia' | 'eastasia' | 'pacific'
-export type Ev = { id: string; y: number; a?: 1; d: Domain; cc: string; r: Region; lat: number; lon: number; p: string; t: string; s: string; i?: 1 }
+export type Ev = { id: string; y: number; a?: 1; d: Domain; cc: string; r: Region; lat: number; lon: number; p: string; t: string; s: string; i?: 1; /** youngest age we suggest */ m?: 11 | 14; /** no single country: a world war, the Moon, the internet */ w?: 1 }
 export type Era = { id: string; name: string; start: number; end: number; weight: number; pattern: string; pigment: string; pigmentNote: string; blurb: string }
 export type Journey = { id: string; domain: Domain; title: string; question: string; stops: string[]; bridges?: Record<string, string> }
 export type Milestone = [year: number, text: string, approx: 0 | 1]
@@ -13,14 +13,22 @@ export type Series = [number, number][]
 export type Credit = { title?: string; artist?: string; license?: string; licenseUrl?: string; page?: string }
 export type Film = { src: string; poster: string; secs: number; text: string; by: string; license: string; page: string }
 export type Show = { id: string; domain: Domain; title: string; question: string; routes: string[]; after: string; points: [year: number, lat: number, lon: number, label: string, event?: string][]; steps: [year: number, lat: number, lon: number, dist: number, text: string][] }
+export type Kind = 'time' | 'museum' | 'reference' | 'research' | 'book' | 'news'
+/** Words from the time itself. `ask` is for the reader, `key` is what a good answer says. */
+export type Voice = { who: string; text: string; ask: string; key: string; link: string; note: string }
 export type Detail = {
-  sources?: [title: string, url: string][]; film?: Film
+  sources?: [title: string, url: string, kind: Kind][]; film?: Film; young?: string[]; care?: string
   story?: string[]; why?: string[]; kid?: string; fun?: string; evidence?: string; figures?: { name: string; role: string }[]; wiki: string; img?: Credit
   books?: { title: string; author: string; year: string; note: string }[]
   chain?: { cause: string; turn: string; ripple: string; from?: string; to?: string }
   life?: { persona: string; scene: string; tools: string; food: string; hope: string }
 }
-export type Quiz = { question: string; options: string[]; correctIndex: number; explanation: string; badgeTitle: string }
+export type Quiz = { question: string; options: string[]; correctIndex: number; explanation: string }
+export type Bank = Record<string, Quiz & { skill: string }>
+export type Lesson = { care?: string; idea: string; myth: [wrong: string, right: string]; make: string; talk: string; qs: string[]; words: [term: string, meaning: string][] }
+export type Faq = { q: string; also: string; a: string; evs: string[] }
+export type Unit = { frame: string; stage: string; title: string; url: string; keys: string[] }
+export type Lessons = { lessons: Record<string, Lesson>; bank: Bank; units: Unit[]; faq: Faq[]; voices: Record<string, Voice> }
 export type CountryDetail = {
   pop?: Series; lifeExp?: Series; gdp?: Series; life?: { eraBadge: string; persona: string; scene: string }[]; rulers?: [number, string | null][]; img?: Credit; overview?: string[]; facts?: Record<string, string>
   eras?: { period: string; title: string; narrative: string; keyMoment: string }[]; pillars?: Record<string, string>; figures?: { name: string; role: string }[]
@@ -29,7 +37,6 @@ export type CountryDetail = {
 type Side = { name: string; countryId: string; eventId: string; governance: string; scienceAndTech: string; economyAndTrade: string; dailyLife: string }
 export type Play = {
   cases: { id: string; event: string; title: string; lat: number; lon: number; year: number; level: string; clues: string[]; debrief: string }[]
-  journeyQuiz: Record<string, Quiz>
   snapshots: { id: string; title: string; yearLabel: string; year: number; questionForStudents: string; sharedConnection: string; left: Side; right: Side; keyTakeaway: string }[]
   pairs: { a: string; b: string; hook: string }[]
   glossary: { id: string; term: string; matches: string[]; category: string; simple: string; whyStudentsCare: string; example: string }[]
@@ -59,4 +66,5 @@ export const showById = new Map(shows.map((s) => [s.id, s]))
 export const loadDetail = (id: string) => load<Record<string, Detail>>(`data/d/${shardOf(id)}.json`).then((d) => d[id] as Detail | undefined)
 export const loadCredits = () => load<[id: string, artist: string, license: string, page: string][]>('data/credits.json')
 export const loadCountryDetails = () => load<Record<string, CountryDetail>>('data/countries.json')
+export const loadLessons = () => load<Lessons>('data/lessons.json')
 export const loadPlay = () => load<Play>('data/play.json')

@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { countryName, eventById, load, loadPlay, type Credit, type Domain, type Ev, type Film, type Play, type Quiz, type Series } from '../lib/data'
 import { formatYear, people } from '../lib/time'
 import { go, set, toggle, useStore } from '../lib/store'
-import { canSpeak, say } from '../lib/voice'
+import { canSpeak, onVoices, say } from '../lib/voice'
 import { duck } from '../lib/sound'
 
 const PATHS: Record<Domain, string> = {
@@ -57,7 +57,7 @@ export function Gloss({ children: text }: { children: string }) {
     let at = 0
     for (const m of text.matchAll(g.re)) {
       const e = g.map.get(m[0].toLowerCase())!
-      if (seen.has(e.id) || seen.size > 2) continue
+      if (seen.has(e.id) || seen.size > 4) continue
       seen.add(e.id); out.push(text.slice(at, m.index), <Term key={m.index} word={m[0]} e={e} />); at = m.index + m[0].length
     }
     return [...out, text.slice(at)]
@@ -111,10 +111,10 @@ export function QuizCard({ q, onDone }: { q: Quiz; onDone?: (right: boolean) => 
 }
 
 export function Speak({ text }: { text: string }) {
-  const [on, setOn] = useState(false)
+  const [on, setOn] = useState(false), can = useSyncExternalStore(onVoices, canSpeak)
   useEffect(() => { setOn(false) }, [text])
   useEffect(() => { if (!on) return; duck(true); const stop = say(text, () => setOn(false)); return () => { stop(); duck(false) } }, [on]) // eslint-disable-line
-  if (!canSpeak) return null
+  if (!can) return null
   return <button type="button" className="btn quiet" aria-pressed={on} onClick={() => setOn(!on)}>{on ? 'Stop reading' : 'Read aloud'}</button>
 }
 export function SaveButton({ id }: { id: string }) {
@@ -152,7 +152,7 @@ export function FilmBox({ film: f }: { film: Film }) {
     <section className="film">
       <h3>Watch</h3>
       {on && !bad ? <video src={f.src} controls autoPlay playsInline onError={() => setBad(true)} aria-label={f.text} />
-        : <button type="button" className="still" onClick={() => setOn(true)} disabled={bad} aria-label={`Play film: ${f.text}`}><img src={f.poster} alt="" loading="lazy" onError={(e) => { e.currentTarget.style.visibility = 'hidden' }} /><i aria-hidden="true" /></button>}
+        : <button type="button" className="still" onClick={() => setOn(true)} disabled={bad} aria-label={`Play film: ${f.text}`}><img src={`./${f.poster}`} alt="" loading="lazy" onError={(e) => { e.currentTarget.style.visibility = 'hidden' }} /><i aria-hidden="true" /></button>}
       <p>{f.text}</p>
       {bad && <p role="alert">The film could not be played here. <a className="link" href={f.page} target="_blank" rel="noreferrer">Watch it on Wikimedia Commons</a></p>}
       <p className="credit">{long}, {f.by || 'unknown author'}, {f.license}, streamed from <a href={f.page} target="_blank" rel="noreferrer">Wikimedia Commons</a></p>

@@ -1195,7 +1195,7 @@ window.CHRONO_EVENTS = [
       'Made modern surgery, chemotherapy, and organ transplants safely possible.',
       'Reminded scientists to stay observant—chance favors a prepared mind.'
     ],
-    evidence: 'Fleming’s preserved original petri dish in the British Library and clinical survival records from the 1940s onward.',
+    evidence: 'Fleming’s preserved notes and photographs of the mould in the British Library and clinical survival records from the 1940s onward.',
     keyFigures: [
       { name: 'Alexander Fleming', role: 'Discovered penicillin’s antibacterial effect' },
       { name: 'Howard Florey & Ernst Chain', role: 'Purified it into a life-saving drug' }
@@ -1623,7 +1623,7 @@ window.CHRONO_EVENTS = [
     location: 'Abu Dhabi & Dubai, UAE',
     country: 'United Arab Emirates',
     coords: [54.3773, 24.4539],
-    summary: 'Seven Gulf emirates unite peacefully in 1971 to form the United Arab Emirates.',
+    summary: 'Six Gulf emirates unite peacefully in December 1971 to form the United Arab Emirates, and a seventh joins in February 1972.',
     story: [
       'With centuries of pearling and maritime trade along the Gulf coast, the rulers of the Trucial States came together as Britain withdrew from the region in 1971.',
       'Led by Sheikh Zayed bin Sultan Al Nahyan, seven emirates forged the United Arab Emirates—rapidly transforming desert ports into global aviation, commerce, and architectural centers.'

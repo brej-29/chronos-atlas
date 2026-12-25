@@ -14,6 +14,8 @@ for (const b of chunk(titles.filter((t) => !fs.existsSync(safe(t))), 20)) {
   for (const t of b) { let k = t; for (let i = 0; i < 4 && map[k]; i++) k = map[k]; const p = j.query.pages.find((p) => p.title === k)
     fs.writeFileSync(safe(t), JSON.stringify({ title: k, q: p?.pageprops?.wikibase_item, bad: !p || p.missing || p.pageprops?.disambiguation !== undefined, text: p?.revisions?.[0]?.slots.main.content || '' })) }
 }
+// links read by hand and turned down stay out; nothing takes their place without being read too
+const rejected = new Set(fs.readFileSync('content/source-reject.txt', 'utf8').split(/\r?\n/).filter((l) => l && l[0] !== '#').map((l) => l.split('|').slice(0, 2).join('|')))
 const page = Object.fromEntries(titles.map((t) => [t, JSON.parse(fs.readFileSync(safe(t)))]))
 
 const PROPS = { P1417: 'Encyclopaedia Britannica', P757: 'UNESCO World Heritage', P9000: 'World History Encyclopedia', P3123: 'Stanford Encyclopedia of Philosophy', P3021: 'Encyclopaedia Iranica', P4255: 'Banglapedia', P3634: 'The Metropolitan Museum of Art', P1563: 'MacTutor History of Mathematics' }
@@ -35,7 +37,7 @@ const STOP = new Set('the and of in a to for by on at from with its his her hist
 const words = (s) => new Set(s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((x) => x.length > 2 && !STOP.has(x)))
 const cites = (text) => [...text.matchAll(/\{\{\s*[Cc]ite (journal|book|web|news|magazine|encyclopedia|report)((?:[^{}]|\{\{[^{}]*\}\})*)\}\}/g)].map((m) => {
   const f = {}; for (const x of m[2].replace(/\[\[([^\]|]*)\|/g, '[[$1\u0001').split('|')) { const i = x.indexOf('='); if (i > 0) f[x.slice(0, i).trim().toLowerCase()] = x.slice(i + 1).replace(/\u0001/g, '|').trim() }
-  return { type: m[1], title: plain(f.title), doi: (f.doi || '').replace(/<.*$/, '').trim(), url: (f.url || '').split(/\s/)[0], isbn: (f.isbn || '').replace(/[^\dXx]/g, ''), author: plain(f.last || f.last1 || f.author || f.author1 || f.editor || ''), dead: /^(dead|yes)$/.test(f['url-status'] || f.deadurl || ''), year: (f.year || f.date || '').match(/\d{4}/)?.[0], by: plain(f.journal || f.work || f.website || f.publisher), lang: f.language }
+  return { type: m[1], title: plain(f.title), doi: (f.doi || '').replace(/<(!--|ref|\/).*$/, '').trim(), url: (f.url || '').split(/\s/)[0], isbn: (f.isbn || '').replace(/[^\dXx]/g, ''), author: plain(f.last || f.last1 || f.author || f.author1 || f.editor || ''), dead: /^(dead|yes)$/.test(f['url-status'] || f.deadurl || ''), year: (f.year || f.date || '').match(/\d{4}/)?.[0], by: plain(f.journal || f.work || f.website || f.publisher), lang: f.language }
 })
 const out = {}, films = {}
 for (const e of events) {
@@ -49,8 +51,9 @@ for (const e of events) {
   for (const c of ok.filter((c) => /^10\.\d{4,}\/\S+$/.test(c.doi) && c.type !== 'news').slice(0, 2)) list.push([[c.title, c.by, c.year].filter(Boolean).join(', '), 'https://doi.org/' + encodeURI(c.doi)])
   const book = ok.filter((c) => c.type === 'book' && /^(97[89]\d{10}|\d{9}[\dXx])$/.test(c.isbn)).slice(0, list.length < 2 ? 2 : 1)
   for (const c of book) list.push([[c.author, c.title, c.by, c.year].filter(Boolean).join(', ') + ' (book)', 'https://openlibrary.org/isbn/' + c.isbn])
-  if (list.length < 2) for (const c of ok.filter((c) => { try { return NEWS.test(new URL(c.url).hostname) } catch { return false } }).slice(0, 2)) list.push([[c.title, c.by, c.year].filter(Boolean).join(', '), c.url])
-  if (list.length) out[e.id] = list
+  if (list.filter(([, u]) => !rejected.has(e.id + '|' + u)).length < 2) for (const c of ok.filter((c) => { try { return NEWS.test(new URL(c.url).hostname) } catch { return false } }).slice(0, 2)) list.push([[c.title, c.by, c.year].filter(Boolean).join(', '), c.url])
+  const got = new Set(), kept = list.filter(([, u]) => !rejected.has(e.id + '|' + u) && !got.has(u) && got.add(u)).map(([t, u]) => [t.replace(/ ?&#124; ?/g, ', '), u.replace(/^http:/, 'https:')])
+  if (kept.length) out[e.id] = kept
   const v = [...new Set([...p.text.matchAll(/(?:File:|Image:|=\s*)([^|\]\n=:{}]+\.(?:webm|ogv))/gi)].map((m) => m[1].trim().replace(/_/g, ' ')))]
   if (v.length) films[e.id] = v
 }

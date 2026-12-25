@@ -1,0 +1,354 @@
+# Lessons for the other themes. The format is explained in 1-ideas.txt
+
+@buildings
+idea: Giant buildings tell us less about kings than about the thousands of people who knew how to plan, carve and feed a building site.
+myth: The pyramids were built by slaves, or even by visitors from space. | The builders had their own town with bakeries, doctors and proper graves, and one of them, Merer, left us his work diary.
+do: Build the tallest tower you can from 20 sheets of paper, without glue. What shape stops it from falling?
+talk: Which building of today might people still visit in 1,000 years?
+q great-pyramid | evidence | How do we know that the builders of the Great Pyramid were respected workers? | Their graves and their bakeries were found close by | Their names were painted on the outside of the pyramid | A Greek visitor interviewed some of the builders | The dead were buried near the king with bread and beer. Nobody would have given that honour to people who did not count.
+q gobekli-tepe | change | Why did Göbekli Tepe surprise archaeologists? | Its builders still lived by hunting and gathering | Its builders already used tools made of iron | Its pillars were carried there from Egypt | People used to think that you need farms and towns before you can build monuments. Here the monument came first.
+q notre-dame | cause | What allowed Gothic builders to put such large windows into their walls? | Arches outside the wall held up the heavy roof | A new kind of glass was as strong as stone | The roofs were made of cloth and weighed little | Flying buttresses carry the push of the roof to the ground, so the wall itself can be thin.
+q great-zimbabwe | evidence | Some Europeans claimed that Africans could not have built Great Zimbabwe. What proved them wrong? | The finds matched the pots and houses of the Shona | A stone was found that was signed by the builders | An old map showed who had ordered the walls | Archaeologists showed this as early as 1906. The colonial government did not like the answer and tried to hide it.
+
+@cities
+idea: A city works only when many strangers solve the same problems together: water, food, waste, safety and trust.
+myth: People long ago lived only in villages and dirty huts. | More than 4,000 years ago, houses in the Indus cities had bathrooms and drains, better than most of Europe had in 1800.
+do: Design a city for 1,000 people on one sheet of paper. Where do the water, the toilets, the market and the school go?
+talk: What is the hardest thing about living close to many other people, and what is the best?
+q catalhoyuk | compare | How did people get into their houses in Çatalhöyük? | They walked over the roofs and climbed down a ladder | They used wide gates that opened onto the main street | They came through tunnels under the town wall | There were no streets. The houses stood wall to wall, which kept them warm and safe.
+q indus | evidence | Why do we know so little about who ruled the Indus cities? | Nobody can read their writing yet | Their cities have never been found | They forbade people to talk about it | There are thousands of short texts on seals. Without a longer text or a translation, the script is still a riddle.
+q uruk | cause | Why did life in a big city lead to writing? | Officials had to remember who had paid and who was owed | Priests wanted to send secret letters to other cities | Children needed something to do while parents worked | In a village you know everybody. In a city of tens of thousands you need lists.
+q great-fire | change | What changed in London after the fire of 1666? | New houses had to be built of brick or stone | The king forbade all fires inside the city | Most people moved away and never came back | Wooden houses that stood close together had fed the flames. The first fire insurance followed as well.
+q baghdad | matter | Why did Baghdad become a centre of learning? | Goods, books and people from three continents met there | It was the only city that had survived the Mongols | Its walls kept out everybody who was not a scholar | It lay on the Tigris between the great trade routes, and its rulers paid for translations. The Mongols came later, in 1258.
+
+@freedom
+idea: Rights were almost never simply given. People asked, marched, wrote, went on strike and suffered for them.
+myth: Kind politicians ended slavery. | Enslaved people resisted from the first day. Haiti freed itself, and revolts in the Caribbean and huge petitions pushed Parliament to act.
+do: Write three rules that should protect everybody in your class. Vote on them. What do you do for those who voted no?
+talk: Is it ever right to break a law?
+q magna-carta | matter | Magna Carta was made for barons, not for farmers. Why is it still famous? | It said that even the king must obey the law | It gave every person in England the right to vote | It ended the rule of kings in England for ever | Most of its clauses were about the worries of rich men. The idea behind it grew much bigger than they had planned.
+q haiti | matter | What makes the revolution in Haiti unique? | People who had been enslaved founded a lasting state | It ended without anybody being hurt or losing their home | It was the first revolution in the whole of the Americas | Other revolts were crushed. Haiti won, and slave owners everywhere were afraid that others would follow.
+q abolition-uk | evidence | When Britain ended slavery, who received money? | The slave owners | The freed people | The ship crews | The lists of payments still exist, and today anybody can look up who got what. The people who had been enslaved got nothing.
+q seneca-falls | compare | The women at Seneca Falls wrote that “all men and women are created equal”. Which text did they change? | The Declaration of Independence of 1776 | The laws of King Hammurabi of Babylon | The Magna Carta of the English barons | The original says only “all men”. By adding two words they showed who had been left out.
+q dom-us-4 | cause | Why did the bus boycott in Montgomery work? | The bus company lost money, and a court case went on beside it | The drivers went on strike together with the passengers and took the keys home with them | The city gave everybody who joined in a free car | For 381 days people walked or shared cars. Most passengers had been Black, so the empty buses hurt.
+q south-africa-democracy | change | What was new about the election in South Africa in 1994? | People of every skin colour could vote | It was the first election ever held in Africa | Only people under 30 were allowed to vote | Under apartheid the majority had no vote. People queued for hours, some for the first time in a long life.
+
+@power
+idea: Every ruler has to answer one question: why should anybody obey you?
+myth: Democracy in Athens meant that everybody could vote. | Women, enslaved people and foreigners could not. Perhaps one person in five or fewer had a vote.
+do: Decide something in your group three times: by one leader, by a vote, and by talking until all agree. Compare how long it took and how happy people were.
+talk: What should a leader never be allowed to do?
+q hammurabi | matter | Why was it useful to carve laws into stone and put them up? | Judges could not simply change them from day to day | Everybody in Babylon could read and learned them at school | It meant that nobody would ever break them | Most people could not read. But a rule that can be seen is harder to bend.
+q athens-democracy | compare | How is a modern democracy different from the one in Athens? | We mostly choose people to decide for us | We let far fewer people take part than Athens did | We decide everything on one hill in the city | In Athens citizens voted on the laws themselves. Today we elect parliaments, and women and men can vote.
+q dom-cn-2 | cause | Why did the First Emperor give all of China one kind of writing? | Orders could be read in every part of the country | He wanted all people to speak in the same way | The older signs had been brought by foreigners | People went on speaking very different languages, but they could read the same text. That still holds China together.
+q iceland-althing | compare | What was unusual about Iceland in the year 930? | It had laws and a parliament but no king | It had a king but no laws at all | It had a parliament where only women could speak | One man, the lawspeaker, recited the laws from memory. But powerful families had more say than others.
+q us-independence | evidence | The Declaration says that all men are created equal. What does the life of its author tell us? | Jefferson owned hundreds of enslaved people | Jefferson had been a poor farmer who could not vote himself | Jefferson wanted to be crowned as the first king | A text can hold a great idea that its own writer did not live up to. Others later used his words to demand freedom.
+
+@women
+idea: Women shaped history everywhere, but the people who wrote it down often left them out or changed their story.
+myth: In the past women only looked after the home. | They also ruled empires, led armies, ran farms and workshops and made discoveries. Many were left out of the records.
+do: Ask the oldest woman you know what she was not allowed to do as a girl. Write down one story.
+talk: Whose name is missing in your own history book?
+q hatshepsut | evidence | How did scholars notice that a female pharaoh had been wiped out of history? | Her name and pictures had been cut out of walls | A letter from her enemy told the whole story | Her mummy carried a sign with her name on it | Sometimes a gap is a clue. Somebody had gone to a lot of trouble to remove her.
+q wu-zetian | evidence | Most reports about Wu Zetian were written by men who did not like her. What should we do with them? | Compare them with other sources from her time | Believe them, because they are very old | Throw them away, because they are all lies | An unfair source can still hold facts. Inscriptions, statues and laws help to check what it says.
+q nzinga | cause | A Portuguese governor offered Njinga no chair. What did she want to show by sitting on a servant's back? | That she was his equal and would not look up to him | That she was tired after her long journey | That people in her land did not have any chairs | The story comes from European reports and pictures. It fits a queen who negotiated and fought for almost 40 years.
+q nightingale | change | What did Florence Nightingale's charts show? | More soldiers died of illness than of wounds | Most of the soldiers were older than forty | Women were better doctors than men | A picture made it clear at one glance. Clean water, air and drains saved lives.
+q curie | compare | What had nobody done before Marie Curie? | Win Nobel Prizes in two different sciences | Win a Nobel Prize at the age of twenty | Refuse a Nobel Prize to help her husband | She won in physics and in chemistry. The committee had first wanted to leave her out of the physics prize.
+
+@africa
+idea: Africa had powerful states, great traders and famous cities long before Europeans drew borders across it.
+myth: Africa had no history before the Europeans came. | Kush ruled Egypt, Aksum minted gold coins and Mali had libraries. Much of this was known, and some people chose to ignore it.
+do: Draw a map of Africa from memory, then compare it with a real one. Which places had you forgotten?
+talk: Why do you think these kingdoms are missing from so many school books?
+q kush | change | What was special about the time around 730 BCE? | Kings from Sudan ruled over Egypt as well | Egypt was ruled by the Roman emperor | The first pyramids of all were built in Sudan | They saw themselves as protectors of the old Egyptian religion and built pyramids of their own.
+q aksum | evidence | What do the gold coins of Aksum tell us? | It traded with places that knew the value of gold | Its people were not allowed to use silver | It had no farmers and lived only from mining | You mint coins to trade. Many carry Greek writing, the language of Red Sea merchants.
+q mali-constitution | evidence | The rules of the Mali Empire were not written down at first. How do we know them? | Singers called griots passed them on by heart | They were carved on the walls of a pyramid | A film was made about them at the time | The versions we have were written down much later, so scholars discuss which parts are old.
+q asante | matter | Why was the Golden Stool so important that a war was fought over it? | It stood for the soul of the whole nation | It was the only piece of gold in the country | It was the seat of the British governor | In 1900 a British governor demanded to sit on it. Yaa Asantewaa led the fight against him.
+q adwa | cause | Italy and Ethiopia had signed a treaty. How did it lead to war? | The Italian text said something different from the Ethiopian one | Neither side had been able to read the treaty, so nobody knew what it said | Ethiopia had promised to become a part of Italy | In the Italian version Ethiopia became a protectorate. Menelik had agreed to no such thing, and his army won.
+
+@americas
+idea: Millions of people had built cities, farms and roads in the Americas long before 1492.
+myth: Columbus discovered an empty land. | Tens of millions of people lived there. Tenochtitlan was larger than almost any city in Europe.
+do: Tie knots in a string to record your week, as the Inca did: one knot for each hour of sleep, sport or homework.
+talk: Can you discover a place where people already live?
+q caral | compare | What was happening in Egypt when people built the pyramids of Caral in Peru? | Pyramids were being built there as well | Cleopatra was ruling over the country | People had not yet begun to farm | The two never knew of each other. City life began on its own in several parts of the world.
+q maya-classic | evidence | How did scientists find 60,000 hidden Maya buildings? | Lasers from a plane looked through the forest | Farmers cut down the forest and found the walls | A Spanish map from 1550 showed where they stood | The laser pulses slip between the leaves. A computer then removes the trees from the picture.
+q inca | compare | How did the Inca keep records without letters? | With knots in coloured strings | With drawings on the walls of caves | With notches in the horns of cattle | The strings are called quipu. The knots show numbers, and some may hold more than numbers.
+q cahokia | matter | Cahokia was the largest city north of Mexico. Why have so few people heard of it? | Its buildings were of earth and wood, and much was destroyed | Nobody had ever found any bones, pots or tools at the place | It was built only a hundred years ago as a park | Stone lasts, earth does not. Roads and suburbs were built over a large part of the city.
+q aztec-fall | cause | How could Cortés defeat a mighty empire with a few hundred Spaniards? | Tens of thousands of local allies and a deadly disease helped him | The Aztecs believed that he was a god and gave up without any fighting at all | He had more soldiers and more ships than the Aztecs had | Peoples such as the Tlaxcalans hated paying tribute to the Aztecs. Smallpox arrived in 1520.
+
+@planet
+idea: The Earth has always changed our history, and now we change the Earth.
+myth: The climate has always changed, so today's warming is nothing special. | It has changed before, but rarely so fast. This time measurements show that people are the cause.
+do: Write down the weather at the same time each day for two weeks. What can you say about the weather, and what not yet about the climate?
+talk: Which is the bigger danger: something sudden like a volcano, or something slow like warming?
+q dinosaurs-end | evidence | What is the clue that an asteroid hit the Earth 66 million years ago? | A thin layer with a rare metal, found all over the world | A piece of the asteroid that still glows in a crater in Arizona today | The bones of dinosaurs that were burned by the heat | The metal iridium is rare on Earth but common in asteroids. Later the crater was found in Mexico.
+q last-glacial-max | cause | Why was the sea 120 metres lower during the Ice Age? | The water was frozen in huge sheets of ice on land | The sun had dried up a large part of the oceans | People used the water for their farms | People could walk from Asia to America and from France to England.
+q thera | evidence | How do scientists try to date the eruption of Thera? | With an olive branch that was buried by the ash | With a newspaper from the following day | With the names of the kings who are buried there | The tree stopped growing when the ash fell. Scientists still argue about a few decades.
+q tambora | change | A volcano erupted in Indonesia in 1815. What happened in Europe a year later? | It stayed cold in summer, and harvests failed | The volcanoes of Italy and Iceland erupted as well | A great wave reached the coasts of Spain and France | Fine dust and sulphur high in the air dimmed the sun. Bread became dear, and people went hungry.
+q ozone | matter | What does the story of the ozone layer show? | Countries can solve a problem together | Holes in the sky always close by themselves | One country can save the air on its own | Every member of the United Nations signed. The layer is healing slowly.
+
+@faiths
+idea: Religions grew in real places and times, and they changed as they travelled.
+myth: Every religion has always been the way it is today. | All of them changed over centuries, split into branches and took in the customs of new places.
+do: Find three festivals that people near you celebrate. What does each remember?
+talk: What rules do many religions share, and why might that be?
+care: Speak of what people believe with respect: “Muslims believe”, “Christians believe”. Nobody has to explain or defend their own faith in front of the class.
+q buddha | evidence | Why do historians not know exactly when the Buddha lived? | The first texts were written long after his death | He asked his students never to speak about him | All of his books were lost in a fire | Students passed his words on by reciting them together. A pillar put up by Ashoka marks the place of his birth.
+q constantine | change | What did the agreement of 313 change in the Roman Empire? | People could follow any religion without fear | Every Roman had to become a Christian at once | All the temples were turned into markets | Christianity became the religion of the state only later, near the end of that century.
+q islam | matter | Why does the Muslim calendar begin in 622? | Muhammad and his followers moved to Medina and formed a community | Muhammad was born in that year in the city of Mecca, according to tradition | The Quran was printed as a book for the first time | The journey is called the Hijra. The Muslim year follows the Moon, so it is about eleven days shorter.
+q sikh | compare | In a Sikh kitchen, the langar, everybody sits on the floor and eats the same. What does it show? | That all people are equal | That food must never be wasted | That guests have to be tested first | Guru Nanak lived at a time of strict caste rules. Eating together was a strong statement.
+q luther | cause | Others had criticised the Church before Luther. Why did his ideas spread so far? | Printers made thousands of copies in a few weeks | He was the first monk who could read | The pope asked every church to read them out | The printing press was about 70 years old. His short texts in German could be bought by many.
+
+@war-peace
+idea: Wars have causes that can be studied, and peace is something people have to build.
+myth: Wars break out because people are simply evil. | There are usually many causes, such as fear, land, money, pride and mistakes. That is also why some wars can be prevented.
+do: Two groups want the same small island. Write a treaty with five points that both can sign.
+talk: What makes a peace last?
+q kadesh | evidence | In Egypt Ramesses II claimed that he had won at Kadesh. Why do historians doubt it? | The Hittites wrote down a different story | Ramesses II was never a real person | No battle has ever been fought with chariots | Neither side won clearly. If two enemies both left a report, we can compare them.
+q nagashino | change | How did guns change the wars of the samurai? | Farmers with little training could stop riders who had trained all their lives | Samurai were no longer allowed to own swords and had to work as farmers from then on | Battles were from then on fought only at sea | Later rulers controlled guns strictly, and Japan had more than 200 years of peace.
+q red-cross | cause | What gave Henry Dunant the idea for the Red Cross? | He saw thousands of wounded people left without help | He had been a doctor in the army of Napoleon and was wounded | He had read about it in an old book of laws | After the battle of Solferino in 1859 he organised help from the villages and wrote a book about it.
+q versailles-treaty | cause | How did the peace of 1919 help to prepare the next war? | Many Germans felt humiliated, and the Nazis used their anger | It gave Germany far more land and money than it had ever had before | It forbade all countries to trade with each other | It was not the only cause. The economic crisis after 1929 and many people's choices mattered as well.
+q un-charter | matter | What can the United Nations do, and what not? | It can bring countries together, but it cannot force the powerful | It can make laws for every person on Earth, but it cannot talk to governments | It can order any government in the world to resign | Five countries can block decisions in the Security Council. Its work on health, food and refugees reaches many people.
+
+@south-kingdoms
+idea: South India was one of the great meeting places of the ancient world, with its own cities, poets, sailors and scientists.
+myth: The history of India happened in the north. | Tamil poems are about 2,000 years old, Chola ships reached Indonesia, and mathematicians in Kerala were ahead of Europe.
+do: Bring a pinch of pepper and a coin to class. Act out a deal between a merchant from Muziris and a sailor from Roman Egypt.
+talk: Why were temples in the south much more than places to pray?
+q keeladi | evidence | What do pots with scratched names at Keeladi tell us? | Ordinary people there could write | The pots had been bought in Rome | The town was ruled by a poet | The names are in an early script for Tamil. Experts still discuss how old the lowest layers are.
+q muziris | evidence | A papyrus found in Egypt mentions Muziris. What was it about? | A loan for a ship's cargo | A recipe with a lot of pepper | A letter from the king of Kerala | It shows how rich the trade was. One cargo was worth a fortune.
+q uthiramerur | compare | How did the village of Uthiramerur choose its committees 1,100 years ago? | Names were drawn from a pot | The strongest men fought for the seats | The king sent officials from his palace | Those who had not shown their accounts were banned. But only some men of the village could take part.
+q dom-in-2 | evidence | How do we know the names of dancers who worked in Thanjavur 1,000 years ago? | They were carved into the walls of the temple | They were found in the diary of one of the dancers | They were passed on by heart in the families | The walls list about 400 dancers with their streets and house numbers.
+q kerala-maths | matter | What did Madhava find out about 200 years before Europeans did? | How to add up endless series of numbers | How to write numbers with the sign zero | How to build a machine that can count | His students taught it in Malayalam and Sanskrit. For a long time hardly anyone outside Kerala knew of it.
+
+@south-resists
+idea: Long before 1857, rulers, farmers and soldiers in the south fought the Company, but mostly each on their own.
+myth: The first big revolt against the British was in 1857. | Puli Thevar fought from the 1750s, the Marudhu brothers called for unity in 1801, and Vellore rose in 1806.
+do: You are a chief in 1799. The Company demands tax. Write its letter and your answer, then swap with a partner.
+talk: Why was it so hard for them to win together?
+care: Several of these people were hanged. Talk about why the Company used public punishment, not about the details.
+q puli-thevar | cause | Why did Puli Thevar refuse to pay? | He did not accept that others had a right to tax his land | He had already paid twice in the same year and had nothing left | He wanted to join the Company as a partner | The Nawab of Arcot had borrowed money from the Company and let it collect taxes for him.
+q colachel | change | A captured Dutch officer stayed in Travancore. What did he do there? | He trained the king's army | He opened the first newspaper | He became the next king | Eustachius De Lannoy served for more than 30 years. His grave is at Udayagiri Fort.
+q marudhu | matter | What was new about the proclamation of the Marudhu brothers in 1801? | It called on people of all communities to act together | It asked the king of France to send soldiers and rule over India | It was the first text ever written in Tamil | It was put on the wall of the fort at Tiruchirappalli, where everybody could see it.
+q vellore-mutiny | cause | What pushed the soldiers of Vellore to rebel in 1806? | New rules on dress that hurt their faith | An order to sail to Europe and fight in France | A plan to pay them in salt and rice | There were older reasons too. In 1857 the Company again ignored what its soldiers believed.
+q velu-nachiyar | evidence | How sure are we about Kuyili, who is said to have blown up the powder store? | Her story was passed on by word of mouth | The British took a photograph of her | She wrote a book about her own life | Ballads can keep real memories, but details change. A good historian says how sure we can be.
+
+@south-freedom
+idea: Freedom was won not only in Delhi, but by a shipping company, a walk for salt and a town that moved out.
+myth: The freedom struggle was the work of a few famous leaders. | Clerks, weavers, farmers, students and poets took the risk. Many went to prison, and few got a statue.
+do: Plan a peaceful protest for something in your school or town. What do you want, who can decide it, and how will you stay peaceful?
+talk: Which is braver: to fight back, or to refuse to fight back?
+care: Some of these stories contain deaths and violence between communities. Read them yourself first.
+q voc-ship | cause | Why did V. O. Chidambaram Pillai start a shipping line? | To take business away from the British line | To carry pilgrims to the river Ganges | To move to Ceylon together with his family | It was protest by business. The British company cut its prices and even gave away umbrellas, and he was put in prison.
+q gandhi-madurai | matter | Why did Gandhi begin to wear only a simple cloth? | Many poor people could not afford more | The doctors in Madurai had told him to | It was too hot to wear anything else | He had seen them from the train. He wore it even when he met the British king.
+q chirala | cause | The people of Chirala left their own town. What was the idea? | A town cannot be taxed when nobody lives in it | They wanted to look for work in a bigger city | They were afraid of a great flood from the sea | They lived in huts for months. Their leader was Duggirala Gopalakrishnayya.
+q vedaranyam | compare | What did the march to Vedaranyam have in common with Gandhi's march to Dandi? | People broke the salt law on purpose and in peace | Both ended with a battle between marchers and the army | Both were led by Gandhi himself | C. Rajagopalachari led it. Villagers fed the marchers although they had been threatened with prison.
+q isur | evidence | What did the village of Isur do in 1942? | It declared itself free and stopped paying taxes | It hid the soldiers of a foreign army in its houses | It asked the British to build a new school | The Quit India movement reached small villages as well. Five men of Isur were later hanged.
+
+@equal-india
+idea: Being free from Britain was not enough. People also had to become free from caste.
+myth: Caste ended when the constitution forbade untouchability. | The law of 1950 was a giant step. Unfair treatment did not vanish with it, and people still work against it.
+do: Give half of the class a coloured dot. For ten minutes only they may sit on chairs. Then talk about how it felt on both sides.
+talk: Can a law change what people think?
+care: Do not ask pupils about their own caste or family. Stop the dot game at once if somebody is upset.
+q basava | compare | What was unusual about the meetings that Basava held 850 years ago? | People of every trade and both sexes sat together | Only men who knew all the holy books were allowed in | Everybody had to stay silent for a whole year | A cobbler, a boatman and a woman poet such as Akka Mahadevi all took part.
+q channar | matter | Why was a simple blouse so important in Travancore? | Clothes showed who was allowed to have dignity | Cotton was more expensive there than anywhere else | The king had ordered everybody to wear white | Women were attacked for it and did not give in. It took more than 40 years.
+q ayyankali | cause | Ayyankali bought a cart and rode down the main road. Why was that a protest? | People like him were forbidden to use that road | It was the first cart ever seen in the country | He had taken the cart from the king | He later led farm workers in a strike so that their children could go to school.
+q vaikom | change | What did people at Vaikom do for 603 days? | They sat in peace by a road they were not allowed to use | They built a new temple beside the old one with their own hands | They refused to eat until the king spoke to them | Most of the roads were opened in 1925. The temples of Travancore followed in 1936.
+q dom-in-5 | matter | B. R. Ambedkar led the drafting of the constitution. Why is that remarkable? | As a boy he had to sit apart from others at school | He had never been to a school and had learned to read by himself | He was only seventeen years old at the time | He had felt untouchability himself, and the constitution forbade it.
+
+@india-freedom
+idea: Britain ruled India with the help of many Indians. When enough people stopped helping, it could not go on.
+myth: Britain conquered India with a huge British army. | Most soldiers of the Company were Indians, and it often won by bribes, loans and treaties.
+do: Make a list of ten things you use every day. Which could you give up for a boycott, and for how long?
+talk: Did peaceful protest or the threat of revolt matter more? Collect reasons for both.
+care: The division of India in 1947 still hurts many families. Leave room for the stories that pupils bring from home.
+q plassey | cause | How did a small army win at Plassey in 1757? | The Nawab's general had been bribed | It had the first tanks in the world | The Nawab's soldiers had all fallen ill | Mir Jafar held back his troops and was made Nawab. Money decided the day.
+q sepoy | compare | The events of 1857 have been called a mutiny and a war of independence. Why two names? | The name shows whose side the speaker takes | There were two different wars in that year | One of the names is a mistake in printing | The word uprising is a try at a fair name. Watch out for words that already contain a judgement.
+q swadeshi | matter | Why was burning foreign cloth a strong protest? | Everybody could take part, not only politicians | The smoke and the fires drove the British soldiers away | Cloth from Britain was dangerous to wear in the heat | British factories lived from selling cloth to India. Indian weavers had lost their work to them.
+q jallianwala | change | How did the shooting in Amritsar change Indian politics? | Many who had trusted Britain now wanted full independence | The British gave up and left India before the year was over | People were so afraid that protests stopped for ever | Rabindranath Tagore gave back his British title. Gandhi soon called on people not to cooperate.
+q salt-march | cause | Why did Gandhi choose salt? | Everybody needs it, and the tax hit the poorest | It was the most expensive thing that India sold to Britain | It could be found only on the beach near his house | A pinch of salt was easy to understand, all over India and all over the world.
+q india-independence | evidence | Why do estimates of the deaths at Partition differ so much? | Nobody was able to count during the chaos | The numbers are kept in a secret book | Nobody has ever asked the survivors | Historians give a range from several hundred thousand to two million. An honest range is better than a false exact number.
+
+@africa-resists
+idea: People in Africa resisted conquest from the first day, with armies, letters, strikes and courts.
+myth: Africans simply accepted colonial rule. | There was resistance almost everywhere. Ethiopia won on the battlefield, and three kings from Botswana won with words.
+do: You are a king in 1895 and want to keep your land. Write a speech for a town hall in Britain.
+talk: Why do we know more about the winners than about those who lost?
+care: These stories deal with racism and violence. Read out no insults, even when a source contains them.
+q khama | compare | How did three kings from Botswana defend their land in 1895? | They travelled to Britain and won over the public | They bought cannons from Italy and won three battles | They gave half of their land to a mining company | They spoke in churches and town halls. Newspapers were on their side, and the minister gave in.
+q majimaji | evidence | How did students in Tanzania collect the story of the Maji Maji war? | They asked old people who could still remember it | They found a film that had been made at the time by Germans | They copied everything from one German school book | The files were written by the German rulers. The interviews of the 1960s added the other side.
+q maumau | evidence | For decades files about the war in Kenya were kept secret. What happened when they came out? | Survivors went to court, and Britain paid some of them | They were found to be empty, because all the pages had been burned | It turned out that the war had never happened | In 2013 Britain said that it regretted what had been done. Archives can change what we know.
+q soweto | cause | What did the pupils of Soweto protest against in 1976? | Lessons in the language of those who ruled over them | Longer holidays for the children of white families | The price of tickets for a football match | Afrikaans was only the spark. Their schools were poor on purpose, because apartheid did not want them to learn much.
+
+@decolonise
+idea: In about 30 years most colonies became free, but new countries began with borders and debts that others had made.
+myth: The empires gave their colonies freedom as a present. | They left because people organised, went on strike or fought, and because the world wars had made Europe weak.
+do: Find out when the oldest person you know was born. Which countries did not exist yet?
+talk: What does a new country need first: schools, roads, a flag or an army?
+q bandung | matter | What did the countries that met at Bandung want? | To decide for themselves and not follow either superpower | To join together into one large country with a single government | To start a new war against the Soviet Union | Most of them had been colonies a few years earlier. Now they spoke with a voice of their own.
+q ghana-independence | cause | Why did Ghana's independence matter to people far away? | It showed that a colony could win its freedom | It was the first country ever to have a flag | It made all other colonies free on the same day | Martin Luther King was a guest at the celebration. In 1960 seventeen African countries followed.
+q guinea-non | change | Guinea voted no to France in 1958. What did France do? | It left at once and took almost everything with it | It gave the country a large present in money | It asked Guinea to take over some of its cities | Files, telephones and even light bulbs are said to have been taken away. Freedom had a price.
+q timor-1999 | evidence | How did the world learn what was happening in East Timor? | A journalist filmed in secret and smuggled the film out | The Indonesian army published all of its reports in the newspapers | A satellite sent pictures of every village | The film was made in 1991. Eight years later people could vote.
+
+@pacific-islands
+idea: For people of the Pacific, the ocean is not empty space. It is a road.
+myth: The islands were settled by boats that got lost. | Sailors crossed thousands of kilometres on purpose, with plants, animals and families on board, and found their way back.
+do: Hide something in the playground. Guide a friend to it using only the sun, the wind and landmarks, not words such as left and right.
+talk: What would you take with you if your island had to be given up?
+q polynesia | evidence | What shows that Polynesians reached South America? | Sweet potatoes and DNA that had travelled across the sea | A Polynesian ship that was found on a beach in Peru | A letter from an Inca king who had met them | The sweet potato comes from the Americas but grew in Polynesia long before Columbus.
+q lapita | evidence | Why are broken pots so useful for following the Lapita people? | Their patterns are the same on islands far apart | They were made of a clay that is found only on one island | They have the names of the sailors on them | Pots break and are thrown away, but clay does not rot. A pattern is like a signature.
+q roi-mata | matter | What did the grave of Roi Mata teach historians? | Stories told aloud can stay true for centuries | Stories told aloud change so much that they are useless | Only written texts can tell us where to dig | The families had known the place all along. It had taken a long time for others to listen.
+q moai | evidence | How did scientists test whether the statues could have walked? | They rocked a copy forward with ropes | They asked a robot to carry one | They found a drawing of a walking statue | It worked with 18 people. That shows that it was possible, not that it really was done like this.
+q tuvalu-speech | cause | Why did a minister give his speech standing in the sea? | To show that his country is losing its land | To invite more tourists to the beaches of the islands | To protest against a new law on fishing | Tuvalu adds hardly anything to global warming, but it is among the first to be hit.
+
+@caribbean
+idea: The Caribbean was shaped by great cruelty, and its people made something new out of it: languages, music, books and nations.
+myth: The first people of the Caribbean died out completely. | Most died after 1492, but their descendants live on, for example the Kalinago in Dominica and the Garifuna in Central America.
+do: Make an instrument out of something that would have been thrown away. Find out how to get three different notes.
+talk: How should a country remember a painful past: with statues, holidays, museums or lessons?
+care: Slavery is a painful subject. Say enslaved people, not slaves, and never act out scenes of slavery.
+q montesinos | evidence | We have the famous sermon of Montesinos only through Las Casas. Why should we keep that in mind? | He wrote it down later and may have changed the words | He was against the sermon and wanted to make it look foolish | He wrote only in Latin and made mistakes | It is still our best source. The laws that followed in 1512 show that the sermon really caused a stir.
+q morant-bay | cause | Slavery had ended in Jamaica in 1838. Why did people still protest in 1865? | They were poor, had no land and got no fair trials | They wanted Jamaica to become a part of the United States | Nobody had told them yet that slavery had ended | Freedom without land, pay or a vote is hard to live on. Paul Bogle walked 70 kilometres to complain and was not heard.
+q steelpan | cause | Why did young people in Trinidad begin to make music on metal barrels? | Their drums had been banned | The radio had asked them to do it | Wood does not grow in the Caribbean | They tried pans, tins and then oil drums, and learned to hammer notes into them. Today it is the national instrument.
+q walcott | compare | What did Derek Walcott do with Homer's old heroes? | He made them fishermen on a Caribbean island | He turned them into astronauts on the Moon | He proved that they had really lived there | Great stories belong to everyone. His long poem is called Omeros.
+
+@steppe
+idea: The grasslands of Asia were not an empty middle, but the place where horses, goods, ideas and empires crossed.
+myth: Nomads were wild people who only destroyed. | Some conquests were terrible. But herders also bred horses, protected trade routes and kept huge poems alive.
+do: You have to move your whole home in one hour. Draw what you pack and how you carry it.
+talk: What can people who move learn that people who stay cannot, and the other way round?
+q horses | change | What did riding change for the people of the steppe? | They could look after bigger herds and travel farther | They could stop herding animals and live only from hunting | They began to live in towns with tall stone walls | Bones and DNA show that most horses of today come from one herd near the Volga and Don.
+q han-expedition | cause | Why did the Chinese emperor send Zhang Qian west? | He was looking for allies against a common enemy | He wanted to sell silk to the Romans without merchants | He was to find a way to the Indian Ocean | He found no allies, but his report on lands and markets opened the way for trade.
+q timur | compare | Timur is a hero in one place and a horror in another. How can that be? | He built great cities and destroyed others | There were two rulers with the same name | People there have never heard of each other | In Uzbekistan he has statues. In Delhi, Damascus and Baghdad he is remembered for massacres.
+q manas | matter | Why did scholars hurry to write down the epic of Manas? | It lived only in the memory of singers | The paper was about to be forbidden | The hero Manas had asked them to do it | A poem known by heart disappears if nobody learns it. Singers still perform it today.
+q aral-sea | cause | Why did the Aral Sea dry out? | Its rivers were used to water cotton fields | An earthquake opened a hole in its floor | Whales drank most of the water | It was once one of the largest lakes on Earth. A dam has brought part of the northern side back.
+
+@rome-arc
+idea: Rome did not fall in a day, and half of it did not fall at all in 476.
+myth: The Roman Empire ended in 476. | Only its western half did. The east, with its capital Constantinople, lived on until 1453 and kept Roman law.
+do: Draw a line for the years from 500 BCE to 1453. Colour in how long Rome was a republic, an empire and an eastern empire.
+talk: How would people notice that their empire is falling?
+q roman-republic | cause | Why did the Romans elect two consuls and only for one year? | So that nobody could become a king again | So that one could rest while the other worked | Because the city had two halves | They had driven out their last king. Each consul could stop the other.
+q augustus-empire | evidence | Augustus wrote down his own great deeds and had them carved in stone. How should we read that? | As a useful source that leaves out his mistakes | As a complete and fair report on everything he had done | As a joke that nobody took seriously | Always ask who is speaking and why. He does not mention how many opponents he had killed.
+q fall-of-rome | compare | What went on in Constantinople after 476? | Emperors ruled there for almost another thousand years | The city was left empty and was forgotten for a thousand years | People gave up Roman law and chose a new king | They called themselves Romans. The name Byzantium for their empire was made popular by scholars much later.
+
+@ottoman-ascent
+idea: A small state on a border became an empire by using what others were good at.
+myth: The Ottomans forced everyone to become Muslim. | Christians and Jews could mostly keep their faith and run their own schools, though they paid an extra tax and did not have equal rights.
+do: Compare two pictures: the Hagia Sophia and a mosque by the architect Sinan. Find three things that are alike and three that are different.
+talk: What makes an empire last for 600 years?
+q ottoman-founding | evidence | Hardly any texts survive from the time of Osman, the first ruler. What can historians use instead? | Coins and reports by his neighbours | A long diary that Osman wrote himself | Paintings that were made at his court | The stories about him were written down more than a century later, so they are a mix of memory and legend.
+q fall-of-constantinople | change | What did the siege of 1453 show about old city walls? | They could not stop large cannons for long | They were strong enough to last for ever | They were useful only against floods | The walls had held for a thousand years. After this, forts had to be built low and thick.
+q suleiman-ottoman | matter | Europeans called Suleiman “the Magnificent”. Turks call him “the Lawgiver”. Why the two names? | Each side remembers what it saw of him most | One of the names was a mistake by a translator | He changed his name after he had lost a war | Visitors saw the splendour of his court. At home it mattered that he put the laws in order.
+
+@golden-inquiry
+idea: Science grows when people translate, question and improve what others found out.
+myth: Baghdad's scholars only kept Greek books safe. | They translated them, found mistakes and added much of their own, from algebra to optics.
+do: Make a dark box with a tiny hole and tracing paper at the back. Why is the picture upside down?
+talk: What happens to knowledge when a language dies?
+q house-of-wisdom | cause | Why did rulers in Baghdad pay for translations from Greek, Persian and Sanskrit? | They wanted useful knowledge on medicine, stars and numbers | They wanted to hide these books from other rulers and from the people | They had no scholars and no ideas of their own | Christians, Muslims, Jews and others worked on them. Historians still discuss how the House of Wisdom was organised.
+q ibn-al-haytham | evidence | How did Ibn al-Haytham test his ideas about light? | With lamps, dark rooms and small holes | By asking the oldest man in the city | By reading the same book many times | He wrote that a seeker of truth should also doubt the books of the old masters.
+q cai-lun-paper | compare | Paper reached Baghdad about 650 years after Cai Lun. Why did it help scholars so much? | It was cheaper than animal skin and easier to make | It did not burn or get wet, so books lasted for ever | It could be made only from cotton, which was cheap | A single book on parchment needed the skins of many animals.
+
+@renaissance-awakening
+idea: Artists and scientists began to trust their own eyes, and the printing press let them share what they saw.
+myth: The Renaissance came out of nowhere after a thousand dark years. | It built on medieval universities, trade and Arabic science. Many medieval people were curious and inventive.
+do: Draw your own hand twice: once from memory and once while looking at it carefully. What is different?
+talk: Is it better to have one genius or a hundred people who share their ideas?
+q renaissance-florence | cause | Why did so much great art come from Florence? | Rich bankers and guilds paid artists and competed | The city had forbidden all other kinds of work | The sunlight was better there than elsewhere | Money alone does not make art, but it buys time, marble and paint.
+q copernicus-heliocentric | matter | Copernicus put the Sun at the centre. Did he prove it? | No, it was a strong idea that others tested later | Yes, he had seen the planets move through his telescope | Yes, and everybody agreed with him in the same year | The telescope came 66 years later. Galileo and Kepler found better evidence.
+q galileo-telescope | change | What did the telescope change about arguing over the sky? | Others could look through it and check for themselves | Nobody argued any more, because everybody saw the same thing | Only the pope was allowed to look at the Moon | Galileo printed what he saw within weeks. That made it possible to test it.
+
+@silk-to-global
+idea: The world was connected step by step, and each new link brought both riches and harm.
+myth: Europeans sailed west because the Ottomans had closed the Silk Road. | Trade went on after 1453. Portugal and Spain wanted to buy spices without paying the middlemen, and had been exploring earlier.
+do: Play a chain of five merchants. Each buys a bag of spice and sells it for a little more. What does the last buyer pay?
+talk: Which connection between people today will seem most important in 500 years?
+q silk-road | compare | What travelled along the Silk Road besides silk? | Religions, inventions and diseases | Only gold from the kings of Europe | Railway tracks and telephones | Buddhism and paper went this way, and so did the plague.
+q mongol-pax | matter | The Mongols destroyed many cities. How could their empire still help trade? | One power kept the long road safe | They gave every merchant a palace | They stopped using horses | A period can be terrible for some and useful for others. Good history mentions both.
+q columbus-1492 | cause | What was Columbus looking for when he sailed west? | A sea route to Asia | A continent that nobody knew | The North Pole | He believed that the Earth was smaller than it is, and thought until his death that he had reached Asia.
+
+@alexandria-to-web
+idea: Shared rules let strangers build on each other's work, from geometry to the web.
+myth: The internet and the web are the same thing. | The internet is the network of cables and computers. The web is one thing that runs on it, invented 20 years later.
+do: Write instructions for drawing a house, with no pictures. Give them to a friend. Which rule was missing?
+talk: Should knowledge be free for everybody?
+q euclid-elements | matter | What was so powerful about Euclid's method? | From a few simple rules you can prove many others | You could look up every answer without having to think | You only had to believe what the teacher said | You do not have to trust Euclid. You can follow each step yourself.
+q faraday-electricity | cause | How did Faraday make electricity with a magnet? | He moved it through a coil of wire | He heated it until it began to glow | He buried it in the ground for a year | Movement is the key. Most power stations still work like this.
+q world-wide-web | change | Tim Berners-Lee and CERN did not charge money for the web. What followed? | Anybody could build a website | Only scientists were able to use it | The web was closed again after a year | In 1993 it was given to everyone. If it had cost money, there might be many small webs that do not fit together.
+
+@wars-turning-points
+idea: Wars of the last century were decided in factories, laboratories and kitchens as well as on battlefields.
+myth: One clever person broke the Enigma. | Polish mathematicians broke it first in 1932. Thousands of people, most of them women, worked at Bletchley Park.
+do: Shift each letter by three places to write a secret message. How long does your partner need to break it?
+talk: When, if ever, is a war right?
+care: Many families have their own memories of war or have fled from one. Nobody has to tell.
+q world-war-1 | cause | Why did a murder in Sarajevo grow into a world war? | Countries had promised to help each other fight | Everybody had loved the archduke very much | The killers ruled over most of Europe | The alliances were like a row of dominoes. Fear, ambition and army plans had set them up.
+q enigma-bletchley | matter | Why was it kept secret for so long that Enigma had been broken? | The Germans would have changed their machine | The codebreakers were ashamed of their work | Nobody had noticed that it was important | Even after the war thousands of people said nothing for about 30 years.
+q d-day-normandy | cause | Before D-Day the Allies put up rubber tanks in the wrong part of England. Why? | To make the enemy expect a landing somewhere else | To let the soldiers practise how to swim ashore with tanks | To save money, because real tanks were expensive | It worked. German troops waited at Calais while the landing took place in Normandy.
+q cuban-missile-crisis | evidence | We know today how close the world came to nuclear war in 1962. How? | Secret tapes and files were opened later | Everybody was told the full truth at the time | A film director had invented it | On a Soviet submarine the officer Vasily Arkhipov said no to firing a nuclear torpedo. That was learned decades later.
+
+@forging-nations
+idea: Nations are not as old as they feel. People made them with wars, votes, treaties and stories.
+myth: Countries have always had the borders they have now. | Most of today's countries are younger than 200 years, and many are younger than your grandparents.
+do: Invent a country for your class: a name, a flag, three laws and a holiday. What was the hardest thing to agree on?
+talk: What makes people feel that they belong to the same country?
+q germany-unification | cause | What pushed the German states to unite in 1871? | Wars led by Prussia and growing trade | A vote by all the people of the German states | An order from the king of France | A customs union had already joined their markets. Bismarck used three wars to do the rest.
+q australia-federation | compare | How did Australia become one country? | Voters in the colonies said yes in referendums | After a long war between Sydney and Melbourne | A Dutch captain drew the borders | Aboriginal people mostly had no say, and one of the first laws kept out people who were not white.
+q uae-union-1971 | compare | How did the United Arab Emirates begin? | Six small states agreed to unite, and a seventh joined soon after | One of them had conquered all the others in a war that lasted ten years | They had been bought one after another by an oil company | British troops were leaving the Gulf, and alone each state would have been weak.
+
+@trade-arteries
+idea: Trade routes, banks and canals decide who gets rich, and also who pays the price.
+myth: Shares and stock markets are a modern invention. | People in Amsterdam bought and sold shares in ships more than 400 years ago.
+do: Found a class company to send one ship to sea. Sell ten shares. Roll a die: on a one the ship sinks. Who still wants a share?
+talk: Who should own a canal that the whole world needs?
+q dutch-stock-exchange | cause | Why did merchants in Amsterdam sell shares in their voyages? | If a ship sank, nobody lost everything | The law forbade them to own a whole ship | They wanted to give their money away | Many people each carried a small part of the risk. The company also used violence, above all in the Spice Islands.
+q suez-canal | change | What did the canal change for ships between London and Bombay? | They no longer had to sail round Africa | They could travel without using any fuel | They had to stop at the North Pole | The way became about 40 percent shorter. Egypt, whose people had dug it, soon lost control of it.
+q bretton-woods | cause | Why did 44 countries meet to talk about money while the war was still going on? | They wanted to prevent another crisis like the one of the 1930s | They wanted to introduce one single coin that could be used in the whole world | They had run out of gold and paper for new banknotes | They founded the International Monetary Fund and the World Bank. The United States had the strongest voice.
+
+@masterpieces-culture
+idea: Great works are made by many hands and mix ideas from many places.
+myth: A masterpiece belongs to only one culture. | The Taj Mahal joins Persian, Central Asian and Indian art. The Hagia Sophia has been a church, a mosque and a museum.
+do: Look at one building near you. Find something in it that came from another country or time.
+talk: Who does a work of art belong to: the maker, the owner, the country or everybody?
+q taj-mahal | evidence | How do we know who worked on the Taj Mahal? | Court records and marks that masons left on the stones | A long letter in which the queen named every one of them | A sign with all their names beside the front door | Thousands of people worked on it. A story that their hands were cut off afterwards is a legend without any proof.
+q hagia-sophia | compare | Why does the dome of the Hagia Sophia seem to float? | A ring of windows lets in light below it | It is filled with hot air like a balloon | It hangs from ropes that are hard to see | Part of it fell in 558 after earthquakes, and it was rebuilt a little higher.
+q hangul-korea | matter | Why were some nobles against King Sejong's new alphabet? | If everybody could read, they would lose their advantage | It had more letters than Chinese and took even longer to learn | It could be written only by people who knew Japanese | Learning thousands of Chinese characters took years, and only the rich had the time.
+
+@medicine-lifesavers
+idea: Big discoveries often began with an accident, but only prepared people noticed them.
+myth: Fleming found penicillin and could cure people the next day. | It took more than ten years and a team in Oxford, with Florey, Chain and Heatley, to turn the mould into a medicine.
+do: Leave three slices of bread in closed bags in different places. Draw what you see after a week, and do not open the bags.
+talk: Should the inventor of a medicine be allowed to become rich?
+q ibn-sina-canon | matter | Why was Ibn Sina's book used for about 600 years? | It put the medical knowledge of its time in clear order | Everything that he had written in it turned out to be true | Rulers did not allow anybody to write a newer book | Some of it was wrong. But a clear textbook helps students everywhere, in Arabic and in Latin.
+q penicillin | cause | What did Fleming notice on his forgotten dish? | No bacteria grew around the mould | The mould had turned into gold | The bacteria had grown much faster than before | Others might have washed the dish. He asked why.
+q dna-structure | evidence | Rosalind Franklin's X-ray picture was important for finding the shape of DNA. What was unfair? | It was shown to others without her knowing | She was not allowed to take any pictures | Her picture was stolen from a museum | Watson, Crick and Wilkins got the Nobel Prize in 1962. She had died four years earlier.
+
+@rule-of-law
+idea: A right becomes strong when it is written down and people insist on it.
+myth: The Cyrus Cylinder is the first declaration of human rights. | It praises King Cyrus in the way that Babylonian kings had always been praised. It does not speak of rights for everyone.
+do: Choose one article of the Universal Declaration of Human Rights. Say it in your own words and draw it.
+talk: What is a right worth if nobody protects it?
+q cyrus-cylinder | evidence | Who had the text of the Cyrus Cylinder written? | The side that had just conquered Babylon | The people of Babylon who had lost the war | A traveller who had come from Greece | It is a royal message, so it shows Cyrus at his best. That is not useless, but we must read it with care.
+q ashoka-edicts | cause | Why did Ashoka have his messages carved into rocks all over his empire? | He wanted many people to learn about his new way to rule | He wanted to mark the borders of the land that he had taken | He wanted to show how many enemies he had defeated in his wars | He wrote that the suffering in the war against Kalinga had changed him. Officials read the texts aloud.
+q french-revolution | compare | The Declaration of 1789 spoke of the rights of man. What did Olympe de Gouges do? | She wrote a declaration of the rights of woman | She said that there should be no rights at all | She became queen of France | She was executed in 1793. French women got the vote only in 1944.
+
+@digital-computing
+idea: Computers grew out of old ideas: step by step rules, switches that are on or off, and teamwork.
+myth: Computers were invented by men alone. | Ada Lovelace wrote about programs in 1843, six women programmed the ENIAC, and Grace Hopper helped computers to understand words.
+do: Send a message with a torch, using only on and off. How many signs do you need for the whole alphabet?
+talk: What should a computer never decide?
+q transistor-1947 | change | Why was the transistor better than the glass tubes used before? | It was smaller, used less power and rarely broke | It was made of gold and never needed any power | It was larger and could be seen from far away | ENIAC had about 18,000 tubes and filled a hall. A phone now holds billions of transistors.
+q enigma-bletchley | compare | What did the machines at Bletchley Park do that people could not? | They tried out thousands of settings at great speed | They understood German and could write a translation | They listened to the enemy's telephones day and night | People had the clever ideas, and machines did the boring work fast. We still share the work like that.
+q al-khwarizmi-algebra | matter | What does an app on a phone have to do with al-Khwarizmi? | It follows clear steps, as he taught for solving sums | He invented the first machine that could show pictures | He drew the first keyboard with letters and numbers on it | Such a list of steps is called an algorithm, a word that comes from his name. A recipe is one too.
+
+@southern-pacific
+idea: Every country that changed fast had to decide what to take from others and what to keep.
+myth: The Treaty of Waitangi says the same in both languages. | In English the chiefs give up sovereignty. In Māori they agree to something closer to governorship and keep their own authority.
+do: Translate one sentence into another language with a partner or an app, and then back again. What changed?
+talk: What would you never want your country to give up in order to become modern?
+q nz-treaty-waitangi | evidence | Why do people still argue about a treaty from 1840? | Its two versions do not say the same thing | Both of the versions were lost in a fire long ago | Only the British side ever signed it | Most chiefs signed the Māori text. A special court, the Waitangi Tribunal, has looked into broken promises since 1975.
+q meiji-restoration | cause | Why did Japan change so quickly after 1868? | It feared that stronger countries would take control of it | The samurai had taken power and wanted to go to war with Europe | It had lost a long war against China | It had seen what happened to China in the Opium Wars. Students and ministers travelled the world to learn.
+q singapore-independence | change | Singapore had no oil and little land. What did it build on? | Its harbour, schools and factories | Gold mines in the city centre | Large farms that sold fruit to all of Asia | Incomes rose very fast. Critics point to the limits on free speech.
