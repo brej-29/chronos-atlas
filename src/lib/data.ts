@@ -1,4 +1,5 @@
 import raw from '../data/core.json'
+import { shardOf } from './shard.ts'
 
 export type Domain = 'power' | 'science' | 'arts' | 'trade' | 'people' | 'nature'
 export type Region = 'americas' | 'europe' | 'africa' | 'mideast' | 'southasia' | 'eastasia' | 'pacific'
@@ -10,7 +11,10 @@ export type Country = { cc: string; n: string; r: Region; num: string | null; ca
 export type Route = { id: string; title: string; domain: Domain; start: number; end: number; story: string; carried?: string; paths: [number, number][][] }
 export type Series = [number, number][]
 export type Credit = { title?: string; artist?: string; license?: string; licenseUrl?: string; page?: string }
+export type Film = { src: string; poster: string; secs: number; text: string; by: string; license: string; page: string }
+export type Show = { id: string; domain: Domain; title: string; question: string; routes: string[]; after: string; points: [year: number, lat: number, lon: number, label: string, event?: string][]; steps: [year: number, lat: number, lon: number, dist: number, text: string][] }
 export type Detail = {
+  sources?: [title: string, url: string][]; film?: Film
   story?: string[]; why?: string[]; kid?: string; fun?: string; evidence?: string; figures?: { name: string; role: string }[]; wiki: string; img?: Credit
   books?: { title: string; author: string; year: string; note: string }[]
   chain?: { cause: string; turn: string; ripple: string; from?: string; to?: string }
@@ -32,10 +36,10 @@ export type Play = {
 }
 
 const core = raw as unknown as {
-  events: Ev[]; eras: Era[]; threads: Journey[]; journeys: Journey[]; countries: Country[]; routes: Route[]; borderYears: number[]
+  events: Ev[]; eras: Era[]; threads: Journey[]; journeys: Journey[]; countries: Country[]; routes: Route[]; shows: Show[]; borderYears: number[]
   pop: { years: number[]; world: number[]; regions: Record<Region, number[]> }
 }
-export const { events, eras, threads, journeys, countries, routes, borderYears, pop } = core
+export const { events, eras, threads, journeys, countries, routes, shows, borderYears, pop } = core
 export const eventById = new Map(events.map((e) => [e.id, e]))
 export const countryByCc = new Map(countries.map((c) => [c.cc, c]))
 export const journeyById = new Map([...threads, ...journeys].map((j) => [j.id, j]))
@@ -51,6 +55,8 @@ export function load<T>(file: string): Promise<T> {
   if (!cache.has(file)) cache.set(file, fetch(`./${file}`).then((r) => { if (!r.ok) throw new Error(`${file}: ${r.status}`); return r.json() }).catch((e) => { cache.delete(file); throw e }))
   return cache.get(file) as Promise<T>
 }
-export const loadDetails = () => load<Record<string, Detail>>('data/details.json')
+export const showById = new Map(shows.map((s) => [s.id, s]))
+export const loadDetail = (id: string) => load<Record<string, Detail>>(`data/d/${shardOf(id)}.json`).then((d) => d[id] as Detail | undefined)
+export const loadCredits = () => load<[id: string, artist: string, license: string, page: string][]>('data/credits.json')
 export const loadCountryDetails = () => load<Record<string, CountryDetail>>('data/countries.json')
 export const loadPlay = () => load<Play>('data/play.json')

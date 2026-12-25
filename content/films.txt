@@ -1,0 +1,49 @@
+# id|Commons file|caption. The app streams these from Wikimedia Commons, only when someone presses play.
+moon-forms|NASA supercomputer simulation on how the Moon formed.webm|NASA simulates the crash that made the Moon.
+lucy|Cast of the skeleton of Lucy at MHNG-0001-0500.ogv|Walk around a cast of Lucy's skeleton.
+fire|How (and when) did humans first make fire.webm|How and when did people first make fire?
+chauvet|Replica of Prehistoric Cave Opens in Franc.webm|Inside the replica of the painted cave.
+carthage|Carthage, Phoenician metropolis, TerraX (English redub).webm|Carthage rebuilt on a computer.
+dom-iran-1|Persepolis, capital of Persia (TerraX, English redub).webm|Persepolis rebuilt on a computer.
+roman-republic|Roman Empire map.ogv|A thousand years of Roman growth and decline in one map.
+notre-dame|Notre-Dame of Paris - A Sketch of the Contruction Sequence.webm|How the cathedral grew, step by step.
+lalibela|The monolithic rock-hewn churches of Lalibela, Terra X (English redub).webm|How to carve a church out of solid rock.
+magna-carta|Four surviving Magna Carta to be brought together for the first time in history.webm|The four copies of 1215 meet again.
+galileo-telescope|Apollo 15 feather and hammer drop.ogv|An astronaut tests Galileo's idea on the Moon: a feather and a hammer fall together.
+lisbon|Tsunami Forecast Model Animation- Lisbon 1755.webm|A computer model of the wave that crossed the Atlantic.
+siam|Konungens af Siam landstigning vid Logårdstrappan 1897.webm|King Chulalongkorn steps ashore in Stockholm in 1897. Real film.
+light-bulb|Light-Bulb-Filament-engineerguy.ogv|How the glowing wire in a bulb works.
+eiffel|Vue Lumière No 992 - Panorama pendant l'ascension de la Tour Eiffel (1898).ogv|Riding the lift up the Eiffel Tower in 1898.
+cinema|L'arrivée d'un train à La Ciotat (1895) - frères Lumière.webm|The famous train of the Lumière brothers.
+wright-brothers|First flights in aviation history.ogv|The first years of flying.
+titanic|Titanic Disaster - Genuine Footage (1911-1912).webm|Newsreel from 1912.
+world-war-1|The Battle of the Somme (1916).webm|The British film of the Somme that millions went to see in 1916. It shows wounded and dead soldiers.
+ford|Ford Model T Assembly Line(1919).webm|The assembly line in 1919.
+bollywood|Raja Harishchandra- 1913- India's First Silent Film.webm|What is left of India's first feature film.
+versailles-treaty|The signing of the peace treaty of Versailles.webm|Leaders arrive to sign the treaty in 1919.
+harlem|Study of negro artists.ogv|Artists of the Harlem Renaissance at work. The title uses a word that was normal then and is not now.
+salt-march|Salt March.ogv|Gandhi and the marchers on the way to the sea in 1930.
+quit-india|Quit India Movement.ogv|Scenes from the protests of 1942.
+dom-ru-5|Stalingrad- The Campaign -Y7HeYmR7M0.webm|The campaign explained with maps and film.
+hiroshima|President Harry S. Truman on the Atomic Bombing of Hiroshima (1945).webm|President Truman announces the bomb in 1945.
+bikini|Military Effects Studies on Operation Castle (1954).webm|A US military film about the tests of 1954.
+sputnik|1957-10-07 New Moon.ogv|The newsreel of October 1957.
+gagarin|1961-04-19 First Pictures-Yuri Gagarin-selection.ogv|The first pictures of Gagarin that the West saw.
+algeria-1962|1962-03-22 Algeria tense cease fire.ogv|Newsreel of the ceasefire in March 1962.
+march-washington|The March (1964 film).webm|A film about the day of the march.
+apollo-11|Apollo 11 Landing - first steps on the moon.ogv|The first steps on the Moon.
+rubik|Erik Akkersdijk is solving a 3×3×3 Rubik's Cube in 10.50s.ogv|Solved in ten and a half seconds.
+venezuela-sistema|Sistema de orquestas y coros juveniles e infantiles del Zulia, Venezuela.ogv|A youth orchestra of El Sistema plays.
+iran-1979|Part of the marching of the people during the Iranian Revolution 1979.webm|Crowds in the streets in 1979.
+people-power|1986 Inaugural of Corazon Cojuangco Cory Aquino, 11th President of the Republic of the Philippines - February 25.webm|Corazon Aquino takes the oath.
+ozone|Retrospective video on the Montreal Protocol.ogv|How the world agreed to save the ozone layer.
+berlin-wall|Grenzöffnung November 1989 - Selmsdorf (DDR) - Lübeck-Schlutup.webm|Cars from East Germany cross the open border in November 1989.
+nine-eleven|Address to the Nation by President George W. Bush on September 11, 2001.webm|The president speaks to the nation that evening.
+tsunami-2004|Tsunami wavefield for the 2004 Sumatra-Andaman earthquake.webm|How the wave crossed the Indian Ocean.
+aral-sea|Shrinking Aral Sea 2000-2018.webm|Satellites watch the sea disappear.
+paris-climate|Paris agreement signed.webm|The signing of the agreement.
+gravitational-waves|Warped Space and Time Around Colliding Black Holes (Courtesy Caltech-MIT-LIGO Laboratory, produced by SXS project).webm|What two colliding black holes do to space.
+covid|WHO EN 3 Working Together 03Mar2021.webm|The World Health Organization on working together.
+webb|James-Webb-Space-Telescope-Deployment-Sequence- Nominal.webm|How the telescope unfolded in space.
+hunga-tonga|January 15, 2022 Tonga volcano-generated tsunami propagation.webm|How the wave spread around the Pacific.
+chandrayaan|Chandrayaan-3 Pragyan rapid deployment of the ramp and rover solar panel.webm|The rover gets ready to roll onto the Moon.

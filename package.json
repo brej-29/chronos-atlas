@@ -1,7 +1,7 @@
 {
   "name": "chronos-atlas",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "module",
   "license": "GPL-3.0-or-later",
   "description": "Dig through 4.5 billion years of history on an interactive globe.",

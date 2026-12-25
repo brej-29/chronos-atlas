@@ -1,11 +1,12 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, MotionConfig, motion } from 'motion/react'
-import { BookOpenText, Compass, Globe2, Minus, Pause, Play, Plus, Search as SearchIcon, Stamp, Trophy, WholeWord, Rows3, Flag as FlagIcon } from 'lucide-react'
-import { DOMAINS, countryByCc, eventById, events, journeyById, routes, type Domain, type Ev } from './lib/data'
+import { BookOpenText, Compass, Globe2, Minus, Pause, Play, Plus, Search as SearchIcon, GraduationCap, Stamp, Trophy, Volume2, VolumeX, WholeWord, Rows3, Flag as FlagIcon } from 'lucide-react'
+import { DOMAINS, countryByCc, eventById, events, journeyById, routes, showById, type Domain, type Ev } from './lib/data'
 import { depth, eraAt, formatYear, parseYear, splitYear, yearAtDepth } from './lib/time'
 import { applyTheme, domainColors, THEMES } from './lib/theme'
 import { get, go, reduced, set, toggle, useStore } from './lib/store'
-import { Globe, type Pin } from './globe/Globe'
+import type { Globe, Pin } from './globe/Globe'
+import { playEra } from './lib/sound'
 import { DomainIcon, iconSvg, preload } from './ui/bits'
 import { SoilCore, stepEvent } from './ui/SoilCore'
 import { Search } from './ui/Search'
@@ -15,10 +16,11 @@ import { JourneyPlayer } from './views/JourneyPlayer'
 import { Spot } from './views/Spot'
 
 const Wall = lazy(() => import('./views/Wall')), Journeys = lazy(() => import('./views/Journeys')), Countries = lazy(() => import('./views/Countries')), CountryPage = lazy(() => import('./views/CountryPage'))
-const Compare = lazy(() => import('./views/Compare')), Games = lazy(() => import('./views/Games')), Detective = lazy(() => import('./views/Detective')), Passport = lazy(() => import('./views/Passport')), Reference = lazy(() => import('./views/Reference'))
+const Compare = lazy(() => import('./views/Compare')), Games = lazy(() => import('./views/Games')), Detective = lazy(() => import('./views/Detective')), Passport = lazy(() => import('./views/Passport')), Reference = lazy(() => import('./views/Reference')), ShowPlayer = lazy(() => import('./views/Show'))
+const Class = lazy(() => import('./views/Class')), SharedQuiz = lazy(() => import('./views/Class').then((m) => ({ default: m.SharedQuiz })))
 
 const NAV = [['', 'Globe', Globe2], ['wall', 'Same time', Rows3], ['journeys', 'Journeys', Compass], ['countries', 'Countries', FlagIcon], ['play', 'Play', Trophy]] as const
-const PAGES = new Set(['wall', 'journeys', 'countries', 'play', 'passport', 'compare', 'glossary', 'about'])
+const PAGES = new Set(['wall', 'journeys', 'countries', 'play', 'passport', 'compare', 'glossary', 'about', 'class', 'quiz'])
 
 export const pinOf = (e: Ev, rank: number, extra?: Partial<Pin>): Pin => ({ id: e.id, lat: e.lat, lon: e.lon, label: e.t, year: formatYear(e.y, e.a), color: domainColors(THEMES[eraAt(get().year).id])[e.d], img: e.i ? `./thumb/${e.id}.webp` : undefined, icon: iconSvg(e.d), rank, ...extra })
 const nearby = (year: number, domains: Domain[]) => {
@@ -33,35 +35,47 @@ export default function App() {
   const [ready, setReady] = useState(false), [tip, setTip] = useState<{ x: number; y: number; n: string; s: string } | null>(null), [spot, setSpot] = useState<{ lat: number; lon: number } | null>(null), [find, setFind] = useState(false), [failed, setFailed] = useState(false)
   const isPage = PAGES.has(view) && !(view === 'play' && arg === 'detective')
   const ev = view === 'e' ? eventById.get(arg) : undefined, journey = view === 'j' ? journeyById.get(arg) : undefined, step = Math.min(Math.max(0, +(arg2 || 0) || 0), (journey?.stops.length ?? 1) - 1), country = view === 'c' ? countryByCc.get(arg) : undefined
-  const detective = view === 'play' && arg === 'detective'
+  const detective = view === 'play' && arg === 'detective', show = view === 'watch' ? showById.get(arg) : undefined
+  const sound = useStore((s) => s.sound)
 
   // the page takes the pigments of the year you are in
   useEffect(() => { applyTheme(era.id); globe.current?.setTheme(era.id) }, [era.id, ready])
 
   useEffect(() => {
-    let g: Globe
-    try { g = new Globe(host.current!, overlay.current!) } catch { setFailed(true); return }
+    let g: Globe | undefined, gone = false
+    // three.js is big, so the page is already readable while it loads
+    import('./globe/Globe').then((m) => {
+    if (gone) return
+    g = new m.Globe(host.current!, overlay.current!)
     globe.current = g
     if (import.meta.env.DEV) Object.assign(window, { globe: g })
     g.setTheme(eraAt(get().year).id)
-    g.onPick = (id) => { const p = get().path; if (p[0] === 'j') { const k = journeyById.get(p[1])?.stops.indexOf(id) ?? -1; if (k >= 0) return go(`j/${p[1]}/${k}`) } go(`e/${id}`) }
+    g.onPick = (id) => { const p = get().path; if (p[0] === 'j') { const k = journeyById.get(p[1])?.stops.indexOf(id) ?? -1; if (k >= 0) return go(`j/${p[1]}/${k}`) } if (eventById.has(id)) go(`e/${id}`) }
     g.onHover = (h) => setTip(h && { x: h.x, y: h.y, n: h.polity.n, s: h.polity.s !== h.polity.n ? h.polity.s : '' })
     g.ready.then(() => { setReady(true); preload() })
-    return () => g.destroy()
+    }).catch(() => setFailed(true))
+    return () => { gone = true; g?.destroy() }
   }, [])
+  // sound follows the era. After a reload it waits for the first touch, as browsers require
+  useEffect(() => {
+    if (!sound) return playEra(null)
+    const go = () => playEra(eraAt(get().year).id)
+    if (navigator.userActivation?.hasBeenActive ?? true) return go()
+    addEventListener('pointerdown', go, { once: true }); return () => removeEventListener('pointerdown', go)
+  }, [sound, era.id])
   useEffect(() => { globe.current?.setRunning(!isPage); if (isPage) setTip(null) }, [isPage, ready])
   useEffect(() => { globe.current?.setYear(year) }, [year, ready])
   useEffect(() => { globe.current?.setBorders(borders && !detective) }, [borders, ready, detective])
-  useEffect(() => { globe.current?.setRoutes(showRoutes && !journey && !detective ? routes.filter((r) => year >= r.start && year <= r.end && domains.includes(r.domain)) : [], (r) => domainColors(THEMES[era.id])[r.domain]) }, [year, showRoutes, journey, detective, domains, ready, era.id])
+  useEffect(() => { globe.current?.setRoutes(show ? routes.filter((r) => show.routes.includes(r.id) && year >= r.start) : showRoutes && !journey && !detective ? routes.filter((r) => year >= r.start && year <= r.end && domains.includes(r.domain)) : [], (r) => domainColors(THEMES[era.id])[r.domain]) }, [year, showRoutes, journey, detective, show, domains, ready, era.id])
   useEffect(() => { globe.current && (globe.current.onGround = detective ? globe.current.onGround : (lat, lon) => { setTip(null); setSpot({ lat, lon }) }) }, [detective, ready])
 
   // open panels push the globe to the side
   const [panel, setPanel] = useState(true)
-  const hasPanel = !isPage && !intro && (panel || !!ev || !!journey || !!country || !!spot || detective)
+  const hasPanel = !isPage && !intro && (panel || !!ev || !!journey || !!country || !!spot || detective || !!show)
   useEffect(() => {
-    const fit = () => { const m = innerWidth < 820; if (intro && !view) return globe.current?.setShift(m ? 0 : -innerWidth * 0.2, m ? innerHeight * 0.21 : 0); globe.current?.setShift(m || !hasPanel ? 0 : Math.min(country ? 300 : 215, innerWidth * 0.2) - 40, m && hasPanel ? innerHeight * (ev || journey || country ? 0.28 : 0.2) : m ? 20 : 0) }
+    const fit = () => { const m = innerWidth < 820; if (intro && !view) return globe.current?.setShift(m ? 0 : -innerWidth * 0.2, m ? innerHeight * 0.21 : 0); globe.current?.setShift(m || !hasPanel ? 0 : Math.min(country ? 300 : 215, innerWidth * 0.2) - 40, m && hasPanel ? innerHeight * (ev || journey || country || show ? 0.28 : 0.2) : m ? 20 : 0) }
     fit(); addEventListener('resize', fit); return () => removeEventListener('resize', fit)
-  }, [hasPanel, !!country, ready, intro, view])
+  }, [hasPanel, !!country, !!show, ready, intro, view])
 
   // where to look
   useEffect(() => { if (ev) { setSpot(null); set({ year: ev.y, playing: false }); toggle('visited', ev.id, true); globe.current?.goTo(ev.lat, ev.lon, 3.1) } }, [ev?.id, ready])
@@ -76,15 +90,15 @@ export default function App() {
   useEffect(() => { const g = globe.current; if (!g) return; void g.setCountry(country?.num ?? null); if (country) { setSpot(null); g.goTo(country.ll[0], country.ll[1], country.area > 3e6 ? 4.4 : country.area > 3e5 ? 3.3 : 2.5) } }, [country?.cc, ready])
 
   const pins = useMemo<Pin[]>(() => {
-    if (detective || intro) return []
+    if (detective || show || intro) return []
     if (journey) return journey.stops.map((id, i) => pinOf(eventById.get(id)!, Math.abs(i - step), { big: Math.abs(i - step) < 2 }))
     if (country) return events.filter((e) => e.cc === country.cc).map((e) => pinOf(e, Math.abs(depth(e.y) - depth(year))))
     const list = nearby(year, domains)
     if (ev && !list.includes(ev)) list.unshift(ev)
     return list.map((e, i) => pinOf(e, i))
-  }, [year, domains, journey, step, country, ev, detective, era.id, intro])
-  // the detective game places its own pins
-  useEffect(() => { if (!detective) globe.current?.setPins(pins, ev?.id ?? journey?.stops[step]) }, [pins, ev, journey, step, ready, detective])
+  }, [year, domains, journey, step, country, ev, detective, show, era.id, intro])
+  // the detective game and the moving maps place their own pins
+  useEffect(() => { if (!detective && !show) globe.current?.setPins(pins, ev?.id ?? journey?.stops[step]) }, [pins, ev, journey, step, ready, detective, show])
 
   // play: drift upward through the layers
   useEffect(() => {
@@ -100,7 +114,7 @@ export default function App() {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); setFind(true); return }
       if (typing || e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return
       if (e.key === '/') { e.preventDefault(); setFind(true) }
-      else if (e.key === 'Escape') { setSpot(null); if (['e', 'c', 'j'].includes(get().path[0])) go('') }
+      else if (e.key === 'Escape') { setSpot(null); if (['e', 'c', 'j', 'watch'].includes(get().path[0])) go('') }
       else if (get().path[0] === undefined && !get().intro) { if (e.key === 'ArrowDown') stepEvent(-1, get().year); else if (e.key === 'ArrowUp') stepEvent(1, get().year); else if (e.key === ' ' && e.target === document.body) { e.preventDefault(); set({ playing: !get().playing }) } }
     }
     addEventListener('keydown', k); return () => removeEventListener('keydown', k)
@@ -110,7 +124,7 @@ export default function App() {
   useEffect(() => { const g = globe.current; if (!g || !ready) return; if (intro && !view) { g.goTo(18, 20, 5.2, 0); g.setSpin(4) } else g.setSpin(0) }, [intro, ready, view])
   useEffect(() => { if (view && intro) set({ intro: false }) }, [view, intro])
 
-  const side = country ? 'c' : journey ? 'j' : ev ? 'e' : detective ? 'd' : spot ? 's' : panel ? 'm' : ''
+  const side = country ? 'c' : journey ? 'j' : ev ? 'e' : detective ? 'd' : show ? 'w' : spot ? 's' : panel ? 'm' : ''
   return (
     <MotionConfig reducedMotion="user" transition={{ type: 'spring', duration: 0.5, bounce: 0 }}>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to content</a>
@@ -121,10 +135,12 @@ export default function App() {
 
         <header className="top">
           <button type="button" className="brand" onClick={() => { go(''); setSpot(null) }}><Mark /><span>Chronos Atlas</span></button>
-          <nav aria-label="Main">{NAV.map(([id, name, Icon]) => { const on = (view ?? '') === id || (id === '' && view === 'e') || (id === 'journeys' && view === 'j') || (id === 'countries' && (view === 'c' || view === 'compare')); return <a key={id} href={`#/${id}`} aria-current={on ? 'page' : undefined}><Icon size={18} aria-hidden /><span>{name}</span></a> })}</nav>
+          <nav aria-label="Main">{NAV.map(([id, name, Icon]) => { const on = (view ?? '') === id || (id === '' && view === 'e') || (id === 'journeys' && (view === 'j' || view === 'watch')) || (id === 'play' && (view === 'class' || view === 'quiz')) || (id === 'countries' && (view === 'c' || view === 'compare')); return <a key={id} href={`#/${id}`} aria-current={on ? 'page' : undefined}><Icon size={18} aria-hidden /><span>{name}</span></a> })}</nav>
           <div className="tools">
             <button type="button" onClick={() => setFind(true)} aria-label="Search" title="Search (Ctrl K)"><SearchIcon size={18} /></button>
             <SimpleToggle />
+            <SoundToggle />
+            <a className="wide" href="#/class" aria-label="Classroom" title="Classroom: lessons, worksheets, quizzes"><GraduationCap size={18} /></a>
             <a href="#/glossary" aria-label="Glossary" title="Glossary"><BookOpenText size={18} /></a>
             <a href="#/passport" aria-label="Your passport" title="Your passport"><Stamp size={18} /></a>
           </div>
@@ -133,7 +149,7 @@ export default function App() {
         {!isPage && !(intro && !view) && <>
           <SoilCore />
           {!detective && <Readout />}
-          {!detective && <Controls panel={panel} setPanel={setPanel} zoom={(k) => globe.current?.zoom(k)} plain={side === 'm' || side === ''} />}
+          {!detective && !show && <Controls panel={panel} setPanel={setPanel} zoom={(k) => globe.current?.zoom(k)} plain={side === 'm' || side === ''} />}
         </>}
 
         <main id="main" tabIndex={-1}>
@@ -141,14 +157,14 @@ export default function App() {
             {intro && !view && <Intro key="intro" ready={ready || failed} start={start} />}
             {!isPage && !(intro && !view) && side && (
               <motion.aside key={side} className="panel" data-kind={side} initial={{ opacity: 0, x: 36 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 14, transition: { duration: 0.16 } }}>
-                {country ? <Suspense fallback={<Loading />}><CountryPage c={country} /></Suspense> : journey ? <JourneyPlayer j={journey} step={step} /> : ev ? <Reader ev={ev} /> : detective ? <Suspense fallback={<Loading />}><Detective globe={globe.current} /></Suspense>
+                {country ? <Suspense fallback={<Loading />}><CountryPage c={country} /></Suspense> : journey ? <JourneyPlayer j={journey} step={step} /> : ev ? <Reader ev={ev} /> : detective ? <Suspense fallback={<Loading />}><Detective globe={globe.current} /></Suspense> : show ? <Suspense fallback={<Loading />}><ShowPlayer key={show.id} show={show} globe={globe.current} /></Suspense>
                   : spot ? <Spot {...spot} close={() => setSpot(null)} /> : <Moment close={() => setPanel(false)} />}
               </motion.aside>
             )}
             {isPage && (
               <motion.div key={view} className="page" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, transition: { duration: 0.12 } }}>
                 <Suspense fallback={<Loading />}>
-                  {view === 'wall' ? <Wall /> : view === 'journeys' ? <Journeys /> : view === 'countries' ? <Countries /> : view === 'compare' ? <Compare a={arg} b={arg2} /> : view === 'play' ? <Games game={arg} /> : view === 'passport' ? <Passport /> : <Reference tab={view} />}
+                  {view === 'wall' ? <Wall /> : view === 'journeys' ? <Journeys /> : view === 'countries' ? <Countries /> : view === 'compare' ? <Compare a={arg} b={arg2} /> : view === 'play' ? <Games game={arg} /> : view === 'passport' ? <Passport /> : view === 'class' ? <Class /> : view === 'quiz' ? <SharedQuiz key={path.join('/')} k={arg ?? ''} age={arg2 ?? ''} seed={path[3] ?? ''} /> : <Reference tab={view} />}
                 </Suspense>
               </motion.div>
             )}
@@ -167,6 +183,10 @@ const Mark = () => <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="
 function SimpleToggle() {
   const on = useStore((s) => s.simple)
   return <button type="button" aria-pressed={on} onClick={() => set({ simple: !on, toast: { text: on ? 'Full stories are on' : 'Simple words are on', k: Date.now() } })} aria-label="Simple words" title="Simple words for younger readers"><WholeWord size={18} /></button>
+}
+function SoundToggle() {
+  const on = useStore((s) => s.sound)
+  return <button type="button" aria-pressed={on} onClick={() => set({ sound: !on, toast: { text: on ? 'Sound is off' : 'Sound is on. It changes with every era', k: Date.now() } })} aria-label="Era sounds" title="Soft sounds for each era">{on ? <Volume2 size={18} /> : <VolumeX size={18} />}</button>
 }
 function Toast() {
   const t = useStore((s) => s.toast)

@@ -4,6 +4,8 @@ import { feature } from 'topojson-client'
 import { loadEvents, loadCountries, loadLegacy, COUNTRIES, WORLD, LEGACY_CC, resolveId, clean } from './lib.mjs'
 import { toShapes, polityAt } from '../src/lib/geo.ts'
 import { ERAS, THREADS, ROUTES } from '../content/world.mjs'
+import { SHOWS } from '../content/shows.mjs'
+import { shardOf, SHARDS } from '../src/lib/shard.ts'
 
 const regionOf = (c) => {
   if (!c) return 'europe'
@@ -18,6 +20,7 @@ const regionOf = (c) => {
 const byCc = Object.fromEntries(WORLD.map((c) => [c.cca2, c]))
 const read = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)) : d)
 const w = loadLegacy(), events = loadEvents(), images = clean(read('content/images.json', {})), capitals = read('content/capitals.json', {})
+const sources = clean(read('content/sources.json', {})), films = clean(read('content/films.json', {}))
 const ids = new Set(events.map((e) => e.id)), yearOf = Object.fromEntries(events.map((e) => [e.id, e.year]))
 const fail = (m) => { throw new Error(m) }
 
@@ -30,7 +33,7 @@ const details = Object.fromEntries(events.map((e) => {
   const c = e.chain && { cause: e.chain.cause, turn: e.chain.turningPoint, ripple: e.chain.ripple,
     from: ids.has(resolveId(e.chain.causeEventId)) ? resolveId(e.chain.causeEventId) : undefined, to: ids.has(resolveId(e.chain.rippleEventId)) ? resolveId(e.chain.rippleEventId) : undefined }
   const { file, artist, license, licenseUrl, page } = images[e.id] || {}
-  return [e.id, { story: e.story, why: e.why, kid: e.kid, fun: e.fun, evidence: e.evidence, figures: e.figures, books: e.books, chain: c, life: e.life, wiki: e.wiki, img: file && { artist, license, licenseUrl, page } }]
+  return [e.id, { story: e.story, why: e.why, kid: e.kid, fun: e.fun, evidence: e.evidence, figures: e.figures, books: e.books, chain: c, life: e.life, wiki: e.wiki, sources: sources[e.id], film: films[e.id], img: file && { artist, license, licenseUrl, page } }]
 }))
 
 // ---------- threads and journeys share one shape
@@ -101,8 +104,24 @@ const play = {
 }
 const routes = [...ROUTES, ...w.CHRONO_ROUTES.filter((r) => r.id !== 'polynesian-waka-voyages').map((r) => ({ id: r.id, title: r.title, domain: legacyDomain[r.domain] || 'trade', start: r.start, end: r.end, story: r.story, carried: r.carried, paths: [r.waypoints] }))]
 
-fs.mkdirSync('src/data', { recursive: true }); fs.mkdirSync('public/data', { recursive: true })
+// ---------- moving maps
+const eventBy = Object.fromEntries(events.map((e) => [e.id, e])), routeIds = new Set(routes.map((r) => r.id)), journeyIds = new Set([...threads, ...journeys].map((j) => j.id))
+const shows = SHOWS.map((s) => {
+  const points = s.points.map((p) => {
+    if (Array.isArray(p)) return p
+    const m = p.match(/^([A-Z]{2}):(\d+)$/), c = m && countries.find((c) => c.cc === m[1])
+    if (c) return [+m[2], ...c.ll, c.n]
+    const e = eventBy[resolveId(p)] || fail(`show ${s.id}: ${p}`)
+    return [e.year, e.lat, e.lon, e.title, e.id]
+  }).sort((a, b) => a[0] - b[0])
+  s.routes.forEach((r) => routeIds.has(r) || fail(`show ${s.id}: route ${r}`))
+  const [kind, id] = s.after.split('/'); (kind === 'e' ? ids : journeyIds).has(id) || fail(`show ${s.id}: ${s.after}`)
+  return { ...s, points }
+})
+
+fs.mkdirSync('src/data', { recursive: true }); fs.rmSync('public/data', { recursive: true, force: true }); fs.mkdirSync('public/data/d', { recursive: true })
 const out = (f, d) => { const s = JSON.stringify(d); if (/—/.test(s)) fail('em dash in ' + f); fs.writeFileSync(f, s); console.log(f, (s.length / 1024).toFixed(0) + 'KB') }
-out('src/data/core.json', { events: core, eras: ERAS, threads, journeys, countries, routes, borderYears, pop: { years: stats.years, world: stats.world, regions: stats.regions } })
-out('public/data/details.json', details); out('public/data/countries.json', deep); out('public/data/play.json', play)
+out('src/data/core.json', { events: core, eras: ERAS, threads, journeys, countries, routes, shows, borderYears, pop: { years: stats.years, world: stats.world, regions: stats.regions } })
+for (let i = 0; i < SHARDS; i++) out(`public/data/d/${i}.json`, Object.fromEntries(Object.entries(details).filter(([id]) => shardOf(id) === i)))
+out('public/data/credits.json', Object.entries(details).filter(([, d]) => d.img).map(([id, d]) => [id, d.img.artist, d.img.license, d.img.page])); out('public/data/countries.json', deep); out('public/data/play.json', play)
 console.log(`${core.length} events, ${countries.length} countries, ${countries.flatMap((c) => c.ms).length} milestones, ${threads.length + journeys.length} journeys, ${Object.keys(images).length} images`)

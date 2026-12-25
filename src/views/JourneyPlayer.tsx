@@ -1,22 +1,36 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { ArrowLeft, ArrowRight, X } from 'lucide-react'
-import { eventById, loadPlay, type Journey } from '../lib/data'
+import { ArrowLeft, ArrowRight, Pause, Play, X } from 'lucide-react'
+import { eventById, loadDetail, loadPlay, type Journey } from '../lib/data'
 import { formatYear } from '../lib/time'
 import { go, set, toggle, useStore } from '../lib/store'
+import { duck } from '../lib/sound'
+import { say } from '../lib/voice'
 import { QuizCard, useData } from '../ui/bits'
 import { Story } from './Reader'
 
 const gap = (a: number, b: number) => { const y = b - a; return y >= 1e6 ? `${Math.round(y / 1e6).toLocaleString('en')} million years later` : y > 1 ? `${Math.round(y).toLocaleString('en')} years later` : y === 1 ? 'A year later' : 'The same year' }
 
 export function JourneyPlayer({ j, step }: { j: Journey; step: number }) {
-  const ref = useRef<HTMLDivElement>(null), dir = useRef(1), last = useRef(step), [end, setEnd] = useState(false)
+  const ref = useRef<HTMLDivElement>(null), dir = useRef(1), last = useRef(step), [end, setEnd] = useState(false), [tour, setTour] = useState(false), simple = useStore((s) => s.simple)
   const { data } = useData(loadPlay), quiz = data?.journeyQuiz[j.id], done = useStore((s) => s.done.includes(j.id))
   if (last.current !== step) { dir.current = step > last.current ? 1 : -1; last.current = step }
   const ev = eventById.get(j.stops[step])!, prev = step > 0 ? eventById.get(j.stops[step - 1]) : undefined
   const to = (i: number) => { setEnd(false); go(`j/${j.id}/${i}`) }
   const finish = () => { setEnd(true); if (!done) { toggle('done', j.id, true); set({ toast: { text: `Journey finished: ${j.title}`, k: Date.now() } }) } }
   useEffect(() => { ref.current?.scrollTo(0, 0) }, [step, end])
+  // the guided tour reads each stop aloud, then flies on
+  useEffect(() => {
+    if (!tour || end) return
+    let stop = () => {}, live = true
+    duck(true)
+    loadDetail(ev.id).catch(() => undefined).then((d) => {
+      if (!live) return
+      const bridge = j.bridges?.[ev.id] ?? (prev ? `${gap(prev.y, ev.y)}.` : j.question)
+      stop = say([bridge, ev.t, simple && d?.kid ? d.kid : ev.s, simple ? '' : d?.story?.[0]].filter(Boolean).map((x) => x!.replace(/[.\s]*$/, /[?!]$/.test(x!) ? '' : '.')).join(' '), () => { if (step < j.stops.length - 1) to(step + 1); else { setTour(false); finish() } })
+    })
+    return () => { live = false; stop(); duck(false) }
+  }, [tour, step, end, j.id]) // eslint-disable-line
   useEffect(() => {
     const k = (e: KeyboardEvent) => { if ((e.target as HTMLElement).closest('input,[role=slider]')) return; if (e.key === 'ArrowRight') step < j.stops.length - 1 ? to(step + 1) : finish(); if (e.key === 'ArrowLeft' && step > 0) to(step - 1) }
     addEventListener('keydown', k); return () => removeEventListener('keydown', k)
@@ -34,6 +48,6 @@ export function JourneyPlayer({ j, step }: { j: Journey; step: number }) {
         </motion.div>
       </AnimatePresence>
     </div>
-    <div className="jnav"><button type="button" className="btn" disabled={step === 0} onClick={() => to(end ? step : step - 1)}><ArrowLeft size={17} /> Back</button><span>{end ? 'Finished' : `${step + 1} of ${j.stops.length}`}</span>{!end && <button type="button" className="btn main" onClick={() => (step < j.stops.length - 1 ? to(step + 1) : finish())}>{step < j.stops.length - 1 ? 'Next' : 'Finish'} <ArrowRight size={17} /></button>}</div>
+    <div className="jnav"><button type="button" className="btn" disabled={step === 0} onClick={() => to(end ? step : step - 1)}><ArrowLeft size={17} /> Back</button>{end ? <span>Finished</span> : <button type="button" className="btn quiet" aria-pressed={tour} onClick={() => setTour(!tour)} title="Reads each stop aloud and moves on">{tour ? <Pause size={17} /> : <Play size={17} />}{tour ? 'Pause tour' : 'Guided tour'}</button>}{!end && <button type="button" className="btn main" onClick={() => (step < j.stops.length - 1 ? to(step + 1) : finish())}>{step < j.stops.length - 1 ? 'Next' : 'Finish'} <ArrowRight size={17} /></button>}</div>
   </>
 }

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { countries, events, loadDetails, loadPlay } from '../lib/data'
+import { countries, events, loadCredits, loadPlay, eventById } from '../lib/data'
 import { useData } from '../ui/bits'
 
 export default function Reference({ tab }: { tab: string }) { return tab === 'about' ? <About /> : <Glossary /> }
@@ -20,18 +20,18 @@ function Glossary() {
   )
 }
 function About() {
-  const { data } = useData(loadDetails)
+  const { data } = useData(loadCredits)
   return (
     <div className="wrap prose">
       <h1>About this atlas</h1>
       <p className="lead">Chronos Atlas is a free, open source way to explore the history of the whole world.</p>
-      <p>It holds {events.length} illustrated events and timelines for {countries.length} countries. The texts were written with the help of AI, and dates were compared with Wikipedia by a script. Mistakes are still possible, so check important facts with a second source.</p>
+      <p>It holds {events.length} illustrated events and timelines for {countries.length} countries. The texts were written with the help of AI, and years were compared with Wikipedia by a script. Mistakes are still possible. That is why every story ends with “Check it yourself”, links to encyclopedias, museums, UNESCO, research papers, books or newspapers. Those links lead to further reading. They were not used line by line to write the text.</p>
       <h2>What to keep in mind</h2>
       <ul><li>Early dates are estimates. Anything marked “about” may be off by decades, centuries or, for the deep past, much more.</li><li>Historical borders were rarely sharp lines, and the maps are approximate. Modern maps show who controls the land in practice, which is not a judgement about who should.</li><li>Events are placed in the country that exists there today.</li></ul>
       <h2>Sources</h2>
-      <ul><li>Historical borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noreferrer">historical-basemaps</a> by André Ourednik, GPL-3.0, with corrected labels. Present-day borders: Natural Earth</li><li>Population, life expectancy and output: <a href="https://ourworldindata.org" target="_blank" rel="noreferrer">Our World in Data</a>, from HYDE, the UN, the Human Mortality Database and the Maddison Project, CC BY 4.0</li><li>Relief: <a href="https://www.naturalearthdata.com" target="_blank" rel="noreferrer">Natural Earth</a>, public domain. Satellite colour and night lights: NASA, public domain</li><li>Pictures: <a href="https://commons.wikimedia.org" target="_blank" rel="noreferrer">Wikimedia Commons</a>, credited below and next to each story</li></ul>
+      <ul><li>Historical borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noreferrer">historical-basemaps</a> by André Ourednik, GPL-3.0, with corrected labels. Present-day borders: Natural Earth</li><li>Population, life expectancy and output: <a href="https://ourworldindata.org" target="_blank" rel="noreferrer">Our World in Data</a>, from HYDE, the UN, the Human Mortality Database and the Maddison Project, CC BY 4.0</li><li>Relief: <a href="https://www.naturalearthdata.com" target="_blank" rel="noreferrer">Natural Earth</a>, public domain. Satellite colour and night lights: NASA, public domain</li><li>Pictures: <a href="https://commons.wikimedia.org" target="_blank" rel="noreferrer">Wikimedia Commons</a>, credited below and next to each story. Archive films are streamed from there too</li><li>Further reading: chosen by a script from <a href="https://www.wikidata.org" target="_blank" rel="noreferrer">Wikidata</a> identifiers and from the references of the matching Wikipedia article, with a few added by hand</li><li>Sound: made live in your browser, no recordings</li></ul>
       <h2>Image credits</h2>
-      <ul className="credits">{data && events.filter((e) => data[e.id]?.img).map((e) => { const c = data[e.id].img!; return <li key={e.id}><a href={c.page} target="_blank" rel="noreferrer">{e.t}</a>: {c.artist || 'unknown author'}, {c.license}</li> })}</ul>
+      <ul className="credits">{data?.map(([id, by, license, page]) => <li key={id}><a href={page} target="_blank" rel="noreferrer">{eventById.get(id)?.t}</a>: {by || 'unknown author'}, {license}</li>)}</ul>
     </div>
   )
 }

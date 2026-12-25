@@ -11,7 +11,7 @@ import { THEMES } from '../lib/theme.ts'
 import { reduced } from '../lib/store.ts'
 import { haloFrag, haloVert, surfaceFrag, surfaceVert } from './shaders.ts'
 
-export type Pin = { id: string; lat: number; lon: number; label: string; year: string; color: string; img?: string; icon: string; rank: number; big?: boolean; num?: number }
+export type Pin = { id: string; lat: number; lon: number; label: string; year: string; color: string; img?: string; icon: string; rank: number; big?: boolean; num?: number; pulse?: boolean }
 type Snap = { year: number; shapes: Shape[]; lines: Float32Array }
 type LL = [number, number] // lon, lat
 
@@ -160,7 +160,7 @@ export class Globe {
         this.pins.set(pin.id, p)
       }
       p.pin = pin
-      p.el.style.setProperty('--c', pin.color)
+      p.el.style.setProperty('--c', pin.color); p.el.toggleAttribute('data-pulse', !!pin.pulse)
       p.el.setAttribute('aria-label', `${pin.label}, ${pin.year}`)
       const face = p.el.querySelector<HTMLElement>('.pin-face')!, tip = p.el.querySelector<HTMLElement>('.pin-tip')!
       const html = pin.num ? `<b>${pin.num}</b>` : pin.img ? `<img src="${pin.img}" alt="" width="44" height="44" draggable="false">` : pin.icon

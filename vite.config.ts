@@ -15,7 +15,7 @@ export default defineConfig(({ mode }) => ({
         icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,woff2}', 'data/*.json', 'tex/*-sm.webp'],
+        globPatterns: ['**/*.{js,css,html,woff2}', 'data/**/*.json', 'tex/*-sm.webp'],
         maximumFileSizeToCacheInBytes: 5e6,
         runtimeCaching: [{ urlPattern: /\/(img|thumb|borders|flags|tex|geo)\//, handler: 'CacheFirst', options: { cacheName: 'atlas-assets', expiration: { maxEntries: 2500 } } }],
       },

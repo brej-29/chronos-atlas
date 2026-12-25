@@ -7,6 +7,8 @@ registerHooks({ load: (url, ctx, next) => url.endsWith('.json') ? { format: 'mod
 const { depth, yearAtDepth, formatYear, parseYear, bands, popShare, worldPop } = await import('../src/lib/time.ts')
 const { events, threads, journeys, countries, eventById, eras } = await import('../src/lib/data.ts')
 const { THEMES, domainColors } = await import('../src/lib/theme.ts')
+const { SHARDS } = await import('../src/lib/shard.ts')
+const { makeQuestions, topicOf } = await import('../src/lib/quiz.ts')
 
 test('time scale is monotonic and round-trips', () => {
   let last = -1
@@ -38,4 +40,18 @@ test('every pigment theme is readable (WCAG AA)', () => {
     for (const [k, [a, b]] of Object.entries(pairs)) if (cr(a, b) < 4.5) bad.push(`${id} ${k} ${cr(a, b).toFixed(2)}`)
   }
   assert.deepEqual(bad, [])
+})
+test('every story has depth, evidence and an outside source', () => {
+  const all = Object.assign({}, ...Array.from({ length: SHARDS }, (_, i) => JSON.parse(fs.readFileSync(`public/data/d/${i}.json`, 'utf8'))))
+  const words = (d) => d.story.join(' ').split(/\s+/).length, bad = events.filter((e) => { const d = all[e.id]; return !d || words(d) < 75 || !d.evidence || !d.sources?.length }).map((e) => e.id)
+  assert.deepEqual(bad, [])
+  assert.deepEqual(countries.filter((c) => !events.some((e) => e.cc === c.cc)).map((c) => c.n), [])
+})
+test('a quiz link always gives the same sound questions', () => {
+  for (const key of ['j.south-freedom', 'c.IN', 'a.bronze']) for (const age of ['a', 'b', 'c']) {
+    const { evs } = topicOf(key), qs = makeQuestions(evs, age, 7, 8)
+    assert.deepEqual(qs, makeQuestions(evs, age, 7, 8)); assert.ok(qs.length >= 6, key + age)
+    for (const q of qs) { assert.ok(q.options.length > 1 && q.options[q.correctIndex], q.question); assert.equal(new Set(q.options).size, q.options.length, q.question) }
+  }
+  assert.equal(topicOf('j.nothing'), null)
 })

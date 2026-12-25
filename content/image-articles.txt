@@ -110,7 +110,7 @@ columbus-1492|Santa María (ship);Christopher Columbus
 homo-sapiens|Jebel Irhoud;Omo remains
 dogs|Wolf
 palmares|Zumbi;Zumbi dos Palmares
-caral|Caral–Supe civilization;Sacred City of Caral-Supe
+caral|File:Mayor Pyramid and circular enclosure. Caral, Peru.jpg
 dinosaurs-end|Tyrannosaurus;Cretaceous–Paleogene extinction event
 indus|Mohenjo-daro
 songhai|Tomb of Askia
@@ -186,3 +186,65 @@ great-dying|File:Lystrosaurus BW.jpg
 copernicus-heliocentric|File:Jan Matejko-Astronomer Copernicus-Conversation with God.jpg
 dolly|File:Dollyscotland (crop).jpg
 eight-billion|File:Crowd in street.jpg
+oklo|Uraninite;Gabon
+dilmun|Qal'at al-Bahrain;Dilmun Burial Mounds
+san-marino|Guaita;San Marino
+armenian-alphabet|Mesrop Mashtots;Matenadaran
+cowries|Cypraea moneta;Monetaria moneta;Cowrie
+ragusa-quarantine|Lazzarettos of Dubrovnik;Walls of Dubrovnik;Dubrovnik
+brunei|Omar Ali Saifuddien Mosque;Kampong Ayer
+talikota|Hampi;Virupaksha Temple, Hampi
+geodesic|French Geodesic Mission;Charles Marie de La Condamine;Chimborazo
+fedon|Fédon's rebellion;Grenada;St. George's, Grenada
+amara-sullia|Madikeri Fort;Madikeri;Mangalore
+channar|Ayya Vaikundar;Kanyakumari;Nagercoil
+congress-1885|Allan Octavian Hume;W. C. Bonnerjee
+rokeya|Begum Rokeya;Bengal Presidency
+bohr|Niels Bohr
+manas|Sayakbay Karalaev;Manaschi;Epic of Manas
+samoa-mau|Mau movement;Tupua Tamasese Lealofi III;Samoa
+temple-entry|Padmanabhaswamy Temple;Chithira Thirunal Balarama Varma
+vidurashwatha|Gauribidanur;Nagaraja;Flag of India;Ficus religiosa
+kayyur|E. K. Nayanar;Chandragiri Fort, Kerala;Kasaragod district
+gandhi-madurai|Mahatma Gandhi
+puducherry-1954|Puducherry (city);White Town, Puducherry;Promenade Beach
+bikini|Castle Bravo;Operation Crossroads;Bikini Atoll
+achebe|Chinua Achebe;Chinweizu;Onitsha
+guinea-non|Ahmed Sékou Touré;Conakry Grand Mosque;Conakry
+thumba|Vikram Sarabhai;Thumba Equatorial Rocket Launching Station;Nike Apache
+anti-hindi|C. N. Annadurai;Tamil language
+black-arts|Black Arts Movement;Amiri Baraka;Festac Town
+biafra|C. Odumegwu Ojukwu;Enugu
+marquez|Gabriel García Márquez;Aracataca
+venezuela-sistema|José Antonio Abreu;Gustavo Dudamel;El Sistema
+greenbelt|Wangari Maathai
+zimbabwe-1980|Robert Mugabe;Harare
+grameen|Muhammad Yunus;Grameen Bank
+liechtenstein|Vaduz Castle;Vaduz
+people-power|Corazon Aquino;EDSA Shrine
+kerala-literacy|Kozhikode;Mananchira;Kerala
+india-1991|Manmohan Singh
+nollywood|Lagos;Lagos Island
+eritrea|Asmara;Fiat Tagliero Building
+nk-famine|Pyongyang;Food and Agriculture Organization
+al-jazeera|Al Jazeera Media Network;Al Jazeera English;Doha
+tuvalu-speech|Funafuti;Tuvalu
+hunga-tonga|Hunga Tonga–Hunga Haʻapai;Tonga
+tassili|File:Running Horned Woman, 6,000–4,000 B.C.E., pigment on rock, Tassili n’Ajjer, Algeria.jpg
+valdivia|File:Valdivia Female Figurine 2600-1500 BCE Brooklyn Museum.jpg
+delhi-sultanate|Qutb Minar;Qutb Minar complex
+kerala-maths|Nilakantha Somayaji;Yuktibhāṣā;Irinjalakuda
+vijayanagara|Vittala Temple, Hampi;Hampi (town);Virupaksha Temple, Hampi
+madras-famine|File:The famine in India natives waiting for relief at Bangalore from the Illustrated London News 1877.jpg
+girmit|File:Girmitiyas, Indentured labour.jpg
+swadeshi|Lal Bal Pal;Bipin Chandra Pal
+hyderabad-1948|Mir Osman Ali Khan;Chowmahalla Palace
+malabar-1921|Variyan Kunnathu Kunjahammed Haji;Tirurangadi;Malappuram
+berbice|Cuffy (person);1763 Monument;Georgetown, Guyana
+black-july|Jaffna Public Library;Nallur Kandaswamy temple
+seed-vault|Longyearbyen;Svalbard
+tirukkural|Thiruvalluvar Statue;Valluvar
+malagasy|Avenue of the Baobabs;Outrigger boat
+cambodia-1975|Choeung Ek;Tuol Sleng Genocide Museum
+bengal-famine|Zainul Abedin;Howrah Bridge
+isur|Jog Falls

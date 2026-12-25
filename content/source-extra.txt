@@ -1,0 +1,40 @@
+# Extra further reading for events whose own article lists no trustworthy source.
+# id|title|url  (each link was opened and checked)   or   id|@Wikipedia article  (use that article's encyclopedia, museum and UNESCO identifiers)
+dabous|The Dabous giraffes, Bradshaw Foundation|https://www.bradshawfoundation.com/giraffe
+dabous|Ancient Masterpieces Found in the Sahara, Archaeology Magazine, 1999|https://archive.archaeology.org/9901/newsbriefs/giraffe.html
+coins|The Coins of Sardis, Archaeological Exploration of Sardis, Harvard|https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis
+coins|@Lydia
+anuradhapura|@Anuradhapura
+ohrid|@Ohrid
+ohrid|@Clement of Ohrid
+uthiramerur|Ancient inscription on elections, Tamil Nadu State Election Commission|https://tnsec.tn.gov.in/tnsec_static/historical_perspective/hp_epigraphical_inscription_e.php
+song-economy|First paper money, Guinness World Records|https://www.guinnessworldrecords.com/world-records/first-paper-money/
+song-economy|@Song dynasty
+dom-es-2|@Toledo, Spain
+haamonga|@Tonga
+medici|@House of Medici
+dom-tur-4|@Bursa
+montenegro-press|@Cetinje
+montesinos|@Bartolomé de las Casas
+puli-thevar|A Benighted Presidency?, Open Magazine|https://openthemagazine.com/cover-stories/a-benighted-presidency
+narasimha-reddy|The chief who led Andhra's now-forgotten first mass rebellion, Telangana Today|https://telanganatoday.com/the-chief-who-led-andhras-now-forgotten-first-mass-rebellion
+lithuania-books|How book smugglers kept Lithuanian language alive, LRT (Lithuanian public broadcaster)|https://www.lrt.lt/en/news-in-english/19/1366010/how-book-smugglers-kept-lithuanian-language-alive
+barons|The Cabinet of Folksongs, UNESCO Memory of the World|https://media.unesco.org/sites/default/files/webform/mow001/dainu_skapis_-_cabinet_of_folksongs.pdf
+barons|Latvian folksongs, Latvian Cultural Canon|https://kulturaskanons.lv/en/archive/latvju-dainas/
+finland-vote|115 years of women in the parliament of Finland, Library of Congress|https://blogs.loc.gov/law/2022/05/115-years-of-women-being-members-of-parliament-in-finland/
+dom-iran-5|@Abadan, Iran
+potti-sreeramulu|Potti Sriramulu, Indian Culture Portal, Government of India|https://indianculture.gov.in/node/2796636
+potti-sreeramulu|Potti Sriramulu, who gave India Andhra Pradesh, The Print|https://theprint.in/theprint-profile/nehru-couldnt-ignore-potti-sriramulu-who-gave-india-andhra-pradesh-by-fasting-till-death/875442/
+dom-uae-3|@Emirate of Abu Dhabi
+dom-nl-4|@Rotterdam
+dom-sg-5|Hawker culture in Singapore, UNESCO Living Heritage|https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568
+dom-ca-5|Patriation of the Constitution, The Canadian Encyclopedia|https://www.thecanadianencyclopedia.ca/en/article/patriation-of-the-constitution
+liechtenstein|Women's suffrage, Historical Lexicon of Liechtenstein (in German)|https://historisches-lexikon.li/Frauenstimmrecht
+nollywood|@Cinema of Nigeria
+gandhi-madurai|How Madurai inspired Gandhi's loincloth, mkgandhi.org|https://www.mkgandhi.org/articles/how-Madurai-Inspired-Gandhis-loincloth-attire.php
+gandhi-madurai|Re-Dressing Bapu, Duke University|https://sites.duke.edu/bisforbapu/learn-more/re-dressing-bapu/
+chirala|The Chirala-Perala movement, The Hans India|https://thehansindia.com/life-style/chirala-perala-movement-was-led-by-the-pride-of-andhra-duggirala-gopalakrishnayya-815807
+amara-sullia|The Amara Sullia uprising, 20 years before 1857, Deccan Herald|https://www.deccanherald.com/india/karnataka/the-amara-sullia-uprising-20-years-before-1857-873485.html
+vidurashwatha|Vidurashwatha: the forgotten Jallianwala Bagh of Karnataka, Deccan Herald|https://www.deccanherald.com/india/karnataka/vidurashwatha-the-forgotten-jallianwala-bagh-of-karnataka-1135487.html
+kayyur|History is being rewritten by Kerala too: on the Kayyur uprising, Onmanorama, 2023|https://www.onmanorama.com/news/kerala/2023/09/04/e-chandrasekharan-on-kayyur-uprising-and-kerala-government.html
+nollywood|From Nollywood to New Nollywood, The Conversation, 2015|https://theconversation.com/from-nollywood-to-new-nollywood-the-story-of-nigerias-runaway-success-47959

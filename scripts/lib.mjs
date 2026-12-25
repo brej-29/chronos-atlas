@@ -51,7 +51,28 @@ export function loadEvents() {
       out.push({ id, year: +y.replace('~', ''), approx: y[0] === '~', domain, cc, lat, lon, place, title, wiki, summary, why: [why], kid })
     }
   }
+  const byId = new Map(out.map((e) => [e.id, e]))
+  for (const [id, s] of Object.entries(loadStories())) {
+    if (!byId.has(id)) throw new Error('story without event: ' + id)
+    Object.assign(byId.get(id), s)
+  }
   return out.sort((a, b) => a.year - b.year)
+}
+
+// content/stories: "@id", then paragraphs. "? " how we know, "! " fun fact, "+ " Name: role; Name: role
+export function loadStories() {
+  const all = {}
+  let s
+  for (const f of fs.readdirSync('content/stories')) for (const line of fs.readFileSync('content/stories/' + f, 'utf8').split(/\r?\n/)) {
+    if (!line.trim() || line[0] === '#') continue
+    if (line[0] === '@') { const id = line.slice(1).trim(); if (all[id]) throw new Error('two stories: ' + id); s = all[id] = { story: [] }; continue }
+    const rest = line.slice(2).trim()
+    if (line.startsWith('? ')) s.evidence = rest
+    else if (line.startsWith('! ')) s.fun = rest
+    else if (line.startsWith('+ ')) s.figures = rest.split('; ').map((x) => { const i = x.indexOf(': '); if (i < 0) throw new Error('bad figure: ' + x); return { name: x.slice(0, i), role: x.slice(i + 2) } })
+    else s.story.push(line.trim())
+  }
+  return all
 }
 function findCc(e) {
   const c = WORLD.find((c) => c.name.common === e.country || c.altSpellings.includes(e.country))

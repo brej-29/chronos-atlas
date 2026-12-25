@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
-import { countryName, eventById, load, loadPlay, type Credit, type Domain, type Ev, type Play, type Quiz, type Series } from '../lib/data'
+import { countryName, eventById, load, loadPlay, type Credit, type Domain, type Ev, type Film, type Play, type Quiz, type Series } from '../lib/data'
 import { formatYear, people } from '../lib/time'
 import { go, set, toggle, useStore } from '../lib/store'
+import { canSpeak, say } from '../lib/voice'
+import { duck } from '../lib/sound'
 
 const PATHS: Record<Domain, string> = {
   power: '<path d="M3 7l4.5 5L12 5l4.5 7L21 7l-2 12H5z"/>',
@@ -14,10 +16,10 @@ const PATHS: Record<Domain, string> = {
 export const iconSvg = (d: Domain) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${PATHS[d]}</svg>`
 export const DomainIcon = ({ d, size = 18 }: { d: Domain; size?: number }) => <span className="dicon" style={{ width: size, height: size, color: `var(--${d})` }} dangerouslySetInnerHTML={{ __html: iconSvg(d) }} />
 
-export function useData<T>(loader: () => Promise<T>) {
-  const [data, setData] = useState<T | null>(null), [error, setError] = useState(false), [n, setN] = useState(0)
-  useEffect(() => { let on = true; setError(false); loader().then((d) => on && setData(d), () => on && setError(true)); return () => { on = false } }, [n]) // eslint-disable-line
-  return { data, error, retry: () => setN((x) => x + 1) }
+export function useData<T>(loader: () => Promise<T>, key = '') {
+  const [got, setGot] = useState<{ key: string; data: T } | null>(null), [error, setError] = useState(false), [n, setN] = useState(0)
+  useEffect(() => { let on = true; setError(false); loader().then((data) => on && setGot({ key, data }), () => on && setError(true)); return () => { on = false } }, [n, key]) // eslint-disable-line
+  return { data: got?.key === key ? got.data : null, error, retry: () => setN((x) => x + 1) }
 }
 
 /** Picture with a drawn fallback, so a card is never an empty box. */
@@ -110,13 +112,10 @@ export function QuizCard({ q, onDone }: { q: Quiz; onDone?: (right: boolean) => 
 
 export function Speak({ text }: { text: string }) {
   const [on, setOn] = useState(false)
-  useEffect(() => () => speechSynthesis?.cancel(), [text])
-  if (!('speechSynthesis' in window)) return null
-  return <button type="button" className="btn quiet" aria-pressed={on} onClick={() => {
-    speechSynthesis.cancel()
-    if (on) return setOn(false)
-    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; u.rate = 0.95; u.onend = u.onerror = () => setOn(false); speechSynthesis.speak(u); setOn(true)
-  }}>{on ? 'Stop reading' : 'Read aloud'}</button>
+  useEffect(() => { setOn(false) }, [text])
+  useEffect(() => { if (!on) return; duck(true); const stop = say(text, () => setOn(false)); return () => { stop(); duck(false) } }, [on]) // eslint-disable-line
+  if (!canSpeak) return null
+  return <button type="button" className="btn quiet" aria-pressed={on} onClick={() => setOn(!on)}>{on ? 'Stop reading' : 'Read aloud'}</button>
 }
 export function SaveButton({ id }: { id: string }) {
   const on = useStore((s) => s.saved.includes(id))
@@ -144,4 +143,20 @@ export function WikiMore({ title }: { title: string }) {
     </section>
   )
 }
-export const preload = () => { load('data/details.json').catch(() => {}); load('data/play.json').catch(() => {}) }
+/** Archive film, streamed from Wikimedia Commons only after a click. */
+export function FilmBox({ film: f }: { film: Film }) {
+  const [on, setOn] = useState(false), [bad, setBad] = useState(false)
+  useEffect(() => { setOn(false); setBad(false) }, [f])
+  const long = f.secs >= 100 ? `${Math.round(f.secs / 60)} minutes` : `${f.secs} seconds`
+  return (
+    <section className="film">
+      <h3>Watch</h3>
+      {on && !bad ? <video src={f.src} controls autoPlay playsInline onError={() => setBad(true)} aria-label={f.text} />
+        : <button type="button" className="still" onClick={() => setOn(true)} disabled={bad} aria-label={`Play film: ${f.text}`}><img src={f.poster} alt="" loading="lazy" onError={(e) => { e.currentTarget.style.visibility = 'hidden' }} /><i aria-hidden="true" /></button>}
+      <p>{f.text}</p>
+      {bad && <p role="alert">The film could not be played here. <a className="link" href={f.page} target="_blank" rel="noreferrer">Watch it on Wikimedia Commons</a></p>}
+      <p className="credit">{long}, {f.by || 'unknown author'}, {f.license}, streamed from <a href={f.page} target="_blank" rel="noreferrer">Wikimedia Commons</a></p>
+    </section>
+  )
+}
+export const preload = () => { load('data/play.json').catch(() => {}) }

@@ -177,7 +177,7 @@ small { font-size: 14px }
 
 /* story */
 .hero { aspect-ratio: 16 / 11; overflow: hidden; background: var(--raise) }
-.hero img { animation: hero 1.1s var(--out) }
+.hero img { object-position: 50% 14%; animation: hero 1.1s var(--out) }
 @keyframes hero { from { scale: 1.09 } }
 .meta { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 16px }
 .meta span:last-child { margin-left: auto; color: var(--ink) }
@@ -349,6 +349,34 @@ input[type=search], .pick select { min-height: 46px; padding: 0 16px; border-rad
 .savedlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 4px 28px; margin-top: 10px }
 .gloss { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-bottom: 30px } .gloss > div { background: var(--surface); border-radius: 12px; padding: 16px 19px } .gloss dt { font: 20px var(--serif); margin-bottom: 4px } .gloss em { display: block; font-style: normal; color: var(--muted); margin-top: 7px }
 
+/* ---------- moving maps, film, sources */
+.pin[data-pulse] .pin-in::before { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 5px solid var(--c); opacity: 0; animation: burst 1.8s var(--out) 2 }
+@keyframes burst { from { scale: 1; opacity: 1 } to { scale: 5; opacity: 0 } }
+.panel[data-kind=w] { top: auto; max-height: calc(100% - var(--top) - 28px) }
+.show .caption { font: 24px/1.36 var(--serif); margin-top: 8px; animation: rise .5s var(--out) }
+.lit { margin-top: 20px; display: grid; gap: 5px } .lit li { display: grid; grid-template-columns: 92px 1fr; gap: 10px; animation: rise .4s var(--out) } .lit small { color: var(--muted) } .lit a { text-decoration-color: var(--accent); text-underline-offset: 3px }
+.count { margin-top: 16px; color: var(--muted) } .count b { font: 34px var(--serif); color: var(--accent) }
+.mini { height: 148px; width: 100%; background: var(--raise); padding: 12px } .mini circle { fill: currentColor; opacity: .3 }
+.watch:hover .mini circle, .watch:focus-visible .mini circle { animation: lit 4.6s var(--out) infinite }
+@keyframes lit { 0%, 4% { opacity: .15 } 9%, 80% { opacity: 1 } 100% { opacity: .15 } }
+.film video, .still { width: 100%; aspect-ratio: 16 / 10; border-radius: 12px; background: #000; display: block; overflow: hidden; position: relative } .film p { margin-top: 9px } .film .credit { margin-top: 4px }
+.still img { width: 100%; height: 100%; object-fit: contain } .still i { position: absolute; left: 50%; top: 50%; width: 66px; height: 66px; translate: -50% -50%; border-radius: 50%; background: var(--accent); transition: scale .25s var(--out) } .still:hover i { scale: 1.1 } .still i::after { content: ''; position: absolute; left: 26px; top: 20px; border: 13px solid transparent; border-left: 21px solid var(--onAccent); border-right: 0 }
+.srcs { display: grid; gap: 9px } .srcs li { padding-left: 20px; position: relative; line-height: 1.4; overflow-wrap: anywhere } .srcs li::before { content: ''; position: absolute; left: 2px; top: .5em; width: 8px; height: 8px; border-radius: 2px; background: var(--accent) } .srcs a { text-decoration-color: var(--line); text-underline-offset: 3px } .srcs a:hover { color: var(--accent) }
+
+/* ---------- classroom: the preview is the page that prints */
+.cform { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px; margin-top: 28px } .cform > * > span { display: block; color: var(--muted); margin-bottom: 6px } .cform select, .cform input[readonly] { width: 100%; min-height: 46px; padding: 0 14px; border-radius: 11px; border: 1.5px solid var(--line); background: var(--surface); text-overflow: ellipsis } .cform .check { display: flex; align-items: center; gap: 10px; align-self: end; min-height: 46px } .check input { width: 20px; height: 20px; accent-color: var(--accent) }
+.acts.center { justify-content: center }
+.papers { display: grid; gap: 26px; margin-top: 30px }
+.paper { background: #fff; color: #17130f; border-radius: 6px; padding: 46px clamp(20px, 5vw, 60px); max-width: 860px; width: 100%; margin: 0 auto; font-size: 16px; line-height: 1.45; box-shadow: 0 10px 40px #0003 }
+.paper h2 { font-size: 32px; margin: 6px 0 4px } .paper h3 { font-size: 19px; margin: 24px 0 6px } .paper p + p { margin-top: 8px }
+.phd { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 14.5px; color: #55493c } .big { font: 21px/1.35 var(--serif) } .small { font-size: 13.5px; color: #55493c; margin-top: 22px; overflow-wrap: anywhere }
+.paper ul:not(.cut), .paper ol { padding-left: 1.3em } .paper ul:not(.cut) { list-style: disc } .paper ol { list-style: decimal } .paper li { margin-top: 5px }
+.paper th { text-align: left; white-space: nowrap; padding: 6px 18px 6px 0; vertical-align: top } .paper td { padding: 6px 0 }
+.cut { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px } .cut li { display: grid; grid-template-columns: 52px 1fr 34px; gap: 11px; align-items: center; border: 1.5px dashed #9b8d7c; border-radius: 8px; padding: 6px 10px 6px 6px; margin: 0; line-height: 1.25 } .cut .pic { width: 52px; height: 52px; border-radius: 5px } .box { width: 34px; height: 34px; border: 1.5px solid #17130f; border-radius: 5px }
+.match { display: grid; grid-template-columns: 1.6fr 1fr; gap: 90px; margin-top: 10px } .match ul { list-style: none !important; padding: 0 !important; display: grid; gap: 8px; align-content: space-between }
+.mc > li { margin-top: 13px !important; break-inside: avoid } .mc ul { list-style: none !important; display: grid; grid-template-columns: 1fr 1fr; gap: 3px 22px; padding-left: 0 !important; margin-top: 5px } .mc ul li { display: flex; gap: 9px; margin: 0 } .ring { flex: none; width: 15px; height: 15px; margin-top: 4px; border: 1.5px solid #17130f; border-radius: 50% }
+.rule { display: block; height: 32px; border-bottom: 1px solid #9b8d7c } .draw-box { height: 250px; border: 1.5px solid #17130f; border-radius: 8px; margin-top: 10px }
+
 /* ---------- search, toast */
 .search { width: min(640px, calc(100vw - 28px)); max-height: min(640px, 80dvh); margin: 9dvh auto auto; padding: 0; border: 0; border-radius: 18px; background: var(--surface); color: var(--ink); overflow: hidden; box-shadow: 0 24px 90px #0008; opacity: 0; scale: .98; transition: opacity .16s, scale .3s var(--out), display .16s allow-discrete, overlay .16s allow-discrete }
 .search[open] { display: flex; flex-direction: column; opacity: 1; scale: 1 } @starting-style { .search[open] { opacity: 0; scale: .98 } }
@@ -369,14 +397,21 @@ input[type=search], .pick select { min-height: 46px; padding: 0 16px; border-rad
   .stage::after { background: linear-gradient(var(--bg) 70px, transparent 210px) } .app[data-intro] .stage::after { background: linear-gradient(transparent 32%, var(--bg) 54%) }
   .readout { left: 58px; top: calc(var(--top) + 2px) } .year span, .year[data-long] span { font-size: 46px } .year small { font-size: 16px } .era { font-size: 16px; margin-top: 0 } .readout input { width: 230px; font-size: 34px } .pigment { left: 20px; top: 170px }
   .controls { left: 52px; right: 10px; bottom: calc(74px + env(safe-area-inset-bottom)); gap: 7px; max-width: none !important } .app[data-panel] .controls { bottom: calc(44dvh + 70px) } .play { width: 46px; height: 46px } .zoom, .app[data-panel] .controls [aria-label='Map layers'] { display: none } .controls .chips { gap: 4px } .controls .chips button { padding: 0 9px; min-height: 38px } .controls [aria-label='Map layers'] button { padding: 0 13px }
-  .panel, .panel[data-kind=c] { left: 0; right: 0; width: auto; top: auto; bottom: calc(60px + env(safe-area-inset-bottom)); height: 44dvh; border-radius: 18px 18px 0 0 } .panel[data-kind=e], .panel[data-kind=c], .panel[data-kind=j] { height: 60dvh } .app:has(.panel:is([data-kind=e], [data-kind=c], [data-kind=j])) .controls { display: none } .app:has(.panel:is([data-kind=e], [data-kind=c], [data-kind=j])) .core { bottom: calc(60dvh + 70px) }
+  .panel, .panel[data-kind=c] { left: 0; right: 0; width: auto; top: auto; bottom: calc(60px + env(safe-area-inset-bottom)); height: 44dvh; border-radius: 18px 18px 0 0 } .panel[data-kind=e], .panel[data-kind=c], .panel[data-kind=j], .panel[data-kind=w] { height: 60dvh } .panel[data-kind=w] { height: 48dvh; max-height: none } .app:has(.panel:is([data-kind=e], [data-kind=c], [data-kind=j], [data-kind=w])) .controls { display: none } .app:has(.panel:is([data-kind=e], [data-kind=c], [data-kind=j], [data-kind=w])) .core { bottom: calc(60dvh + 70px) }
   .page { bottom: calc(60px + env(safe-area-inset-bottom)) } .wrap { padding-top: 16px }
   .intro { left: 20px; right: 20px; width: auto; top: auto; bottom: calc(80px + env(safe-area-inset-bottom)); translate: none } .intro > p { font-size: 17.5px; margin-top: 12px } .cta { margin-top: 18px } .cta .btn { min-height: 48px; padding: 0 17px; font-size: 16.5px } .intro .introyear { margin-top: 16px; font-size: 19px }
   .two, .picks { grid-template-columns: 1fr } .cmp { grid-template-columns: 1fr 1fr } .cmp > span { display: none } .cmp h4 { grid-column: 1 / -1 } .duo li { width: calc(50% - 16px); padding: 9px 11px; font-size: 15.5px } .duo li[data-side='0']::after { right: -26.500px } .duo li[data-side='1']::after { left: -26.500px }
   .draw { grid-template-columns: 110px 1fr } .draw .pic { height: 100%; min-height: 140px } .draw > div:last-child { padding: 16px } .draw h2 { font-size: 21px } .layers li { grid-template-columns: 128px 1fr 66px; gap: 10px; font-size: 15px } .stamps { gap: 14px; justify-content: center }
   .wtop { padding: 4px 14px 10px } .wtop h1 { font-size: 23px } .wtop p { font-size: 15px } .wtop .chips button span:not(.dicon) { display: none } .whead, .wrow { grid-template-columns: 104px repeat(7, 210px) } .wyear { padding: 12px 6px 12px 8px; border-left-width: 6px } .wyear b { font-size: 17px }
+  .tools .wide { display: none } .cform, .cut, .mc ul { grid-template-columns: 1fr } .match { gap: 24px } .show .caption { font-size: 20px } .jnav .btn { padding: 0 13px }
   .toasts { bottom: 84px; width: max-content; max-width: 90vw } input[type=search] { min-width: 0; width: 100% }
 }
 @media (max-height: 620px) and (min-width: 821px) { .year span, .year[data-long] span { font-size: 54px } .intro h1 { font-size: 48px } .tube text { font-size: 12px } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important } }
-@media print { .top, .core, .controls, .stage { display: none } }
+@media print {
+  @page { margin: 14mm }
+  .top, .core, .controls, .stage, .noprint, .toasts, .skip { display: none !important }
+  html, body, #root { height: auto } body { overflow: visible; background: #fff }
+  .app, .page { position: static !important; overflow: visible !important; background: none !important; transform: none !important; opacity: 1 !important }
+  .wrap { padding: 0; max-width: none } .papers { display: block; margin: 0 } .paper { box-shadow: none; border-radius: 0; padding: 0; max-width: none; font-size: 11.5pt; break-after: page } .paper:last-child { break-after: auto } .paper section, .cut li, .paper tr { break-inside: avoid } .paper .mc { break-inside: auto } .paper section:has(.mc) { break-inside: auto }
+}

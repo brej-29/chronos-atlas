@@ -1,6 +1,6 @@
 [package]
 name = "chronos-atlas"
-version = "2.0.0"
+version = "2.1.0"
 description = "Dig through 4.5 billion years of history on an interactive globe."
 license = "GPL-3.0-or-later"
 edition = "2021"

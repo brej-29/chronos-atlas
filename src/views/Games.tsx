@@ -4,8 +4,8 @@ import { countryName, countries, events, loadCountryDetails, REGION_IDS, type Ev
 import { formatYear } from '../lib/time'
 import { get, go, set, toggle, useStore } from '../lib/store'
 import { Pic, QuizCard, useData } from '../ui/bits'
+import { shuffle } from '../lib/quiz'
 
-const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]] } return b }
 export const record = (key: string, score: number) => { const { best } = get(); if (score > (best[key] ?? 0)) set({ best: { ...best, [key]: score } }) }
 
 export default function Games({ game }: { game?: string }) {
@@ -22,6 +22,9 @@ export default function Games({ game }: { game?: string }) {
       <h1>Play with history</h1>
       <p className="lead">Three games that use every corner of the atlas.</p>
       <div className="ggrid">{list.map(([to, name, text, key, pics]) => <button key={to} type="button" className="jcard game" onClick={() => go(to)}><span className="strip">{pics.split(' ').map((id) => events.find((e) => e.id === id)).filter((e): e is Ev => !!e).map((e) => <Pic key={e.id} ev={e} />)}</span><strong>{name}</strong><span>{text}</span><small>{best[key] ? `Your best: ${best[key]}` : 'Not played yet'}</small></button>)}</div>
+      <h2>For teachers</h2>
+      <p>Lesson plans, worksheets to print and quiz links for the whole class.</p>
+      <div className="acts"><button type="button" className="btn main" onClick={() => go('class')}>Open the classroom</button></div>
     </div>
   )
 }

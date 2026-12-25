@@ -2,7 +2,7 @@
 
 Dig through 4.5 billion years of history on a living globe, and see what the whole world was doing at the same moment.
 
-**[Open the web app](https://chronos-atlas.brejesh-bala.workers.dev)** · **[Download for Windows](https://github.com/brej-29/chronos-atlas/releases/latest)**
+**[Open the web app](https://chronos-atlas.brejesh-bala.workers.dev)** · **[Download for Windows, Mac or Linux](https://github.com/brej-29/chronos-atlas/releases/latest)**
 
 ![Chronos Atlas showing the world in 2560 BCE](docs/globe.jpg)
 
@@ -12,16 +12,20 @@ Dig through 4.5 billion years of history on a living globe, and see what the who
 | --- | --- |
 | Globe | Drag the soil sample on the left to dig through time. Borders, trade routes and events change with the year. Click any spot to see everyone who has ruled it. |
 | Same time | A wall chart of seven world regions side by side, with each region's share of all people alive. |
-| Journeys | 36 guided stories, such as how writing, medicine, money or music evolved. The globe flies from stop to stop. |
+| Journeys | 46 guided stories, such as how writing, medicine or money evolved, or how South India won its freedom. The globe flies from stop to stop, and a guided tour can read them aloud. |
+| Watch it happen | 10 moving maps: the years run, borders shift and places light up, for the Silk Road, the Black Death, the Mongols, the fight for freedom in South India and more. |
 | Countries | A timeline, rulers, charts and turning points for 197 countries, and a page to compare any two. |
 | Play | Put events in order, find a mystery place from clues, or take a fresh ten-question quiz. |
+| Classroom | Lesson plans, worksheets to print and quiz links for three age groups, on any journey, country or era. No accounts. |
 | Passport | Keeps the events, countries and journeys you have explored, only on your device. |
 
-It also has simple words for younger readers, read aloud, a glossary, full keyboard control and reduced motion support. Parts you have visited also open offline.
+It also has simple words for younger readers, read aloud, a quiet soundscape for each era, a glossary, full keyboard control and reduced motion support. Parts you have visited also open offline.
 
 | Content | Count |
 | --- | --- |
-| Illustrated events | 540, from the birth of the Earth to today |
+| Illustrated events | 780, from the birth of the Earth to today, with at least one in each of 197 countries |
+| Links to check a story | 3,238, to encyclopedias, museums, UNESCO, papers and books |
+| Events with film | 48, streamed from Wikimedia Commons only when you press play |
 | Country milestones | 1,674 |
 | Border maps | 55 snapshots, 123,000 BCE to today |
 | Domains | Power, science, arts, trade, people, planet |
@@ -56,8 +60,10 @@ The web app is plain static files. `npx wrangler deploy` publishes `dist/` to Cl
 Everything readable is in `content/`, in plain text files:
 
 - `content/events/*.txt`: one event per line
+- `content/stories/*.txt`: the full story of each event and how we know it
 - `content/countries.txt`: one country per line with its milestones
 - `content/world.mjs`: eras, journeys and routes
+- `content/shows.mjs`: the moving maps
 
 `npm run data` merges these with the open datasets into the files the app loads. The other scripts in `scripts/` rebuild borders, relief, capitals and pictures from their sources.
 
