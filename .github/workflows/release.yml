@@ -28,4 +28,4 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ github.ref_name }}' }
         run: |
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --draft --title "Chronos Atlas ${TAG#v}" --notes "Installers are being built." || true
-          find src-tauri/target -path '*/release/bundle/*' -type f \( -name '*-setup.exe' -o -name '*.dmg' -o -name '*.deb' -o -name '*.AppImage' \) -print0 | xargs -0 gh release upload "$TAG" --clobber
+          find src-tauri/target -path '*/release/bundle/*' -type f \( -name 'Chronos*-setup.exe' -o -name 'Chronos*.dmg' -o -name 'Chronos*.deb' -o -name 'Chronos*.AppImage' \) -print0 | xargs -0 gh release upload "$TAG" --clobber
